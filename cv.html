@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-i18n-title="cv.meta.title" data-i18n-desc="cv.meta.desc">
 
 <head>
     <meta charset="utf-8">
@@ -66,6 +66,7 @@
     <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.purged.css">
     <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;family=Exo+2:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/cv-styles.css">
+    <link rel="stylesheet" href="assets/css/lgs-i18n.css">
 </head>
 
 <body style="background: var(--bs-body-color);">
@@ -76,10 +77,8 @@
                 <img src="assets/img/nature/LGSTUDIO2_sim_870x100.webp" alt="Long Gil Studio" class="brand-logo" width="296" height="34" decoding="async">
             </a>
             <div class="d-flex align-items-center d-lg-none">
-                <button class="btn language-toggle me-2" onclick="toggleLanguage()" id="langToggleMobile">
-                    🌐 VI
-                </button>
-                <button data-bs-toggle="collapse" class="navbar-toggler collapsed" data-bs-target="#navbarNav"><span
+                <div class="me-2" data-lgs-switcher></div>
+                <button data-bs-toggle="collapse" class="navbar-toggler collapsed" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" data-i18n-aria="nav.toggle_aria"><span
                         class="visually-hidden">Toggle navigation</span><span
                         class="navbar-toggler-icon"></span></button>
             </div>
@@ -87,28 +86,23 @@
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html"
                             style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
+                            data-i18n="nav.home">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="https://gilongworld.com/"
-                            style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="GilongWorld" data-en="GilongWorld">GilongWorld</a></li>
+                            style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);">GilongWorld</a></li>
                     <li class="nav-item"><a class="nav-link active" href="cv.html"
                             style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Giới thiệu" data-en="About me">Giới thiệu</a></li>
+                            data-i18n="nav.about">About me</a></li>
                     <li class="nav-item"><a class="nav-link" href="hire-me.html"
                             style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
+                            data-i18n="nav.contact">Contact</a></li>
                 </ul>
-                <!-- Desktop language toggle - outside of mobile collapse menu -->
-                <div class="d-none d-lg-block ms-3">
-                    <button class="btn language-toggle" onclick="toggleLanguage()" id="langToggleDesktop">
-                        🌐 VI
-                    </button>
-                </div>
+                <!-- Desktop language switcher -->
+                <div class="d-none d-lg-block ms-3" data-lgs-switcher></div>
             </div>
         </div>
     </nav>
     <main class="page cv-page">
-        <h1 class="visually-hidden" data-vi="Huỳnh Long Gil — Nhà sáng lập Long Gil Studio" data-en="Huynh Long Gil — Founder of Long Gil Studio">Huynh Long Gil — Founder of Long Gil Studio</h1>
+        <h1 class="visually-hidden" data-i18n="cv.h1">Huynh Long Gil — Founder of Long Gil Studio</h1>
         <section class="portfolio-block block-intro"
             style="margin-top: 0px;padding-top: 0px;padding-right: 0px;padding-bottom: 0px;">
             <div class="container"
@@ -118,13 +112,9 @@
                 </div>
                 <div class="about-me">
                     <p style="color: var(--bs-gray-100);font-family: 'Exo 2', 'Segoe UI', 'Open Sans', 'Roboto', sans-serif;font-weight: 500;font-size: 22px;letter-spacing: 0.3px;line-height: 1.6;text-shadow: 0px 0px 10px var(--bs-primary);"
-                        data-vi="Xin chào! Tôi là &lt;strong&gt;Huỳnh Long Gil&lt;/strong&gt;, còn được biết đến với tên &lt;strong&gt;Gil Huynh Long&lt;/strong&gt;. Tôi là nhà phát triển khoa học máy tính và game tại Việt Nam."
-                        data-en="Hello! I'm &lt;strong&gt;Huynh Long Gil&lt;/strong&gt;, also known as &lt;strong&gt;Gil Huynh Long&lt;/strong&gt;. I'm a computer science and game developer from Vietnam.">
-                        Xin chào! Tôi là <strong>Huỳnh Long Gil</strong>, còn được biết đến với tên <strong>Gil Huynh
-                            Long</strong>. Tôi là nhà phát triển khoa học máy tính và game tại Việt Nam.
-                    </p><a class="btn" role="button" href="hire-me.html"
+                        data-i18n-html="cv.hero.intro">Hello! I'm <strong>Huynh Long Gil</strong>, also known as <strong>Gil Huynh Long</strong>. I'm a computer science and game developer from Vietnam.</p><a class="btn" role="button" href="hire-me.html"
                         style="font-family: Alatsi, sans-serif;background: linear-gradient(135deg, #1e3c72, #2a5298);color: white;border: 2px solid #4a90e2;box-shadow: 0px 0px 15px rgba(74, 144, 226, 0.5);text-shadow: 0px 0px 5px rgba(0,0,0,0.3);transition: all 0.3s ease;padding: 8px 24px;font-size: 16px;font-weight: 500;border-radius: 25px;min-width: auto;"
-                        data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+                        data-i18n="nav.contact">Contact</a>
                 </div>
             </div>
         </section>
@@ -135,8 +125,8 @@
                     <div class="row" style="color: var(--bs-border-color-translucent);">
                         <div class="col-md-6" style="background: var(--bs-border-color-translucent);">
                             <div class="skills portfolio-info-card">
-                                <h2 style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);width: 150px;color: var(--bs-white);font-size: 32px;text-shadow: 0px 0px 10px var(--bs-primary);"
-                                    data-vi="Kỹ năng" data-en="Skills">Kỹ năng</h2>
+                                <h2 style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);width: fit-content;padding-right: 12px;color: var(--bs-white);font-size: 32px;text-shadow: 0px 0px 10px var(--bs-primary);"
+                                    data-i18n="cv.skills.heading">Skills</h2>
                                 <h3
                                     style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);width: 61px;color: var(--bs-white);">
                                     C#
@@ -165,8 +155,8 @@
                         </div>
                         <div class="col-md-6" style="background: var(--bs-border-color-translucent);">
                             <div class="contact-info portfolio-info-card">
-                                <h2 style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);width: 150px;color: var(--bs-white);font-size: 32px;text-shadow: 0px 0px 10px var(--bs-primary);"
-                                    data-vi="Thông tin" data-en="Information">Thông tin</h2>
+                                <h2 style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);width: fit-content;padding-right: 12px;color: var(--bs-white);font-size: 32px;text-shadow: 0px 0px 10px var(--bs-primary);"
+                                    data-i18n="cv.info.heading">Information</h2>
                                 <div class="row">
                                     <div class="col-1"><svg class="icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"/></svg></div>
                                     <div class="col-9"><span
@@ -204,8 +194,7 @@
                     <div class="heading" style="background: var(--bs-border-color-translucent);">
                         <h2 class="text-center"
                             style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);color: var(--bs-white);text-shadow: 0px 0px 10px var(--bs-primary);"
-                            data-vi="🛠️ KINH NGHIỆM LÀM VIỆC" data-en="🛠️ WORK EXPERIENCE">🛠️ KINH NGHIỆM LÀM VIỆC
-                        </h2>
+                            data-i18n="cv.work.heading">🛠️ WORK EXPERIENCE</h2>
                     </div>
                     <div class="item" style="background: var(--bs-border-color-translucent);">
                         <div class="row">
@@ -221,52 +210,36 @@
                             <div class="col-md-6 text-md-end" style="padding-right: 50px; padding-left: 50px;">
                                 <span class="period"
                                     style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);color: var(--bs-white);"
-                                    data-vi="📅 05/2022 – Hiện tại" data-en="📅 05/2022 – Present">📅 05/2022 – Hiện tại
-                                </span>
+                                    data-i18n="cv.work.period">📅 05/2022 – Present</span>
                             </div>
                         </div>
                         <p class="text-muted content-text"
                             style="background: var(--bs-border-color-translucent);text-shadow: 0px 0px 5px var(--bs-primary);padding-left: 35px;padding-right: 35px;"
-                            data-vi="Chủ động học hỏi, nâng cao kỹ năng lập trình thông qua việc nghiên cứu và phát triển một số dự án game nhỏ. Có kinh nghiệm sử dụng Asset Store, làm việc với Unity Editor và các hệ thống gameplay cơ bản."
-                            data-en="Proactively learning and improving programming skills through researching and developing small game projects. Experienced in using Asset Store, working with Unity Editor and basic gameplay systems.">
-                            Chủ động học hỏi, nâng cao kỹ năng lập trình thông qua việc nghiên cứu và phát triển một số
-                            dự án game nhỏ. Có kinh nghiệm sử dụng Asset Store, làm việc với Unity Editor và các hệ
-                            thống gameplay cơ bản.
-                        </p>
+                            data-i18n="cv.work.desc">Proactively learning and improving programming skills through researching and developing small game projects. Experienced in using Asset Store, working with Unity Editor and basic gameplay systems.</p>
                     </div>
                 </div>
                 <div class="education group"
-                    style="background: url(&quot;assets/img/Background_avatar2.svg&quot;) center / cover no-repeat, var(--bs-border-color-translucent);min-height: 300px;margin-top: 10px;box-shadow: 0px 0px 10px var(--bs-gray-400);">
+                    style="background: url(&quot;assets/img/Background_avatar2.svg&quot;) center / cover no-repeat, var(--bs-border-color-translucent);min-height: 300px;margin-top: 10px;box-shadow: 0px 0px 10px 0px var(--bs-gray-400);">
                     <div class="heading">
                         <h2 class="text-center"
                             style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);color: var(--bs-white);text-shadow: 0px 0px 10px var(--bs-primary);"
-                            data-vi="🎓 GIÁO DỤC" data-en="🎓 EDUCATION">🎓 GIÁO DỤC
-                        </h2>
+                            data-i18n="cv.edu.heading">🎓 EDUCATION</h2>
                     </div>
                     <div class="item">
                         <div class="row">
                             <div class="col-md-6" style="padding-left: 50px;">
                                 <h3 style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);color: var(--bs-white);"
-                                    data-vi="Đại Học Cần Thơ" data-en="Can Tho University">Đại Học Cần Thơ
-                                </h3>
-                                <h4 class="organization" data-vi="Khoa học máy tính" data-en="Computer Science">
-                                    Khoa học máy tính
-                                </h4>
+                                    data-i18n="cv.edu.school">Can Tho University</h3>
+                                <h4 class="organization" data-i18n="cv.edu.major">Computer Science</h4>
                             </div>
                             <div class="col-md-6 text-md-end" style="padding-right: 50px; padding-left: 50px;">
                                 <span class="period"
-                                    style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);color: var(--bs-white);"
-                                    data-vi="📅 2021 – 2025" data-en="📅 2021 – 2025">📅 2021 – 2025
-                                </span>
+                                    style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);color: var(--bs-white);">📅 2021 – 2025</span>
                             </div>
                         </div>
                         <p class="text-muted content-text"
                             style="background: var(--bs-border-color-translucent);text-shadow: 0px 0px 5px var(--bs-primary);padding-left: 35px;padding-right: 35px;"
-                            data-vi="Được trang bị kiến thức nền tảng về lập trình, trí tuệ nhân tạo (AI), giải thuật, cơ sở dữ liệu,… Đồng thời rèn luyện các kỹ năng giải quyết vấn đề, tư duy logic và làm việc nhóm."
-                            data-en="Equipped with fundamental knowledge in programming, artificial intelligence (AI), algorithms, databases, etc. Also trained in problem-solving skills, logical thinking, and teamwork.">
-                            Được trang bị kiến thức nền tảng về lập trình, trí tuệ nhân tạo (AI), giải thuật, cơ sở dữ
-                            liệu,… Đồng thời rèn luyện các kỹ năng giải quyết vấn đề, tư duy logic và làm việc nhóm.
-                        </p>
+                            data-i18n="cv.edu.desc">Equipped with fundamental knowledge in programming, artificial intelligence (AI), algorithms, databases, etc. Also trained in problem-solving skills, logical thinking, and teamwork.</p>
                     </div>
                 </div>
                 <div class="hobbies group"
@@ -274,16 +247,11 @@
                     <div class="heading" style="background: var(--bs-border-color-translucent);">
                         <h2 class="text-center"
                             style="font-family: Alatsi, sans-serif;background: var(--bs-border-color-translucent);color: var(--bs-white);text-shadow: 0px 0px 10px var(--bs-primary);"
-                            data-vi="🎮 SỞ THÍCH" data-en="🎮 HOBBIES">🎮 SỞ THÍCH
-                        </h2>
+                            data-i18n="cv.hobbies.heading">🎮 HOBBIES</h2>
                     </div>
                     <p class="text-center text-muted content-text"
                         style="background: var(--bs-border-color-translucent);padding-bottom: 0px;text-shadow: 0px 0px 5px var(--bs-primary);padding-left: 35px;padding-right: 35px;"
-                        data-vi="Yêu thích chơi game, đặc biệt là các thể loại RPG và AAA. Ngoài ra còn đam mê đá bóng, thích tìm hiểu cách các trò chơi được tạo ra từ ý tưởng đến thành phẩm."
-                        data-en="Love playing games, especially RPG and AAA genres. Also passionate about football and interested in understanding how games are created from concept to final product.">
-                        Yêu thích chơi game, đặc biệt là các thể loại RPG và AAA. Ngoài ra còn đam mê đá bóng, thích tìm
-                        hiểu cách các trò chơi được tạo ra từ ý tưởng đến thành phẩm.
-                    </p>
+                        data-i18n="cv.hobbies.desc">Love playing games, especially RPG and AAA genres. Also passionate about football and interested in understanding how games are created from concept to final product.</p>
                 </div>
             </div>
         </section>
@@ -292,11 +260,10 @@
         <div class="container">
             <div class="links"><a href="hire-me.html"
                     style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="Liên hệ" data-en="Contact">Liên hệ</a><a href="#"
+                    data-i18n="nav.contact">Contact</a><a href="#"
+                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;">Huynh Long Gil</a><a href="cv.html"
                     style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="Huỳnh Long Gil" data-en="Huynh Long Gil">Huỳnh Long Gil</a><a href="cv.html"
-                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="CV" data-en="CV">CV</a></div>
+                    data-i18n="footer.cv">CV</a></div>
             <div class="social-icons" style="display: flex; justify-content: center; align-items: center;"><a
                     href="https://www.facebook.com/LongGilStudio" target="_blank" aria-label="Facebook"
                     style="background: rgb(5,10,48); display: inline-flex; align-items: center; justify-content: center; vertical-align: middle;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/></svg></a><a
@@ -314,39 +281,7 @@
         </div>
     </footer>
     <script src="assets/bootstrap/js/bootstrap.min.js" defer></script>
-    <script>
-        let currentLanguage = 'vi'; function toggleLanguage() {
-            currentLanguage = currentLanguage === 'vi' ? 'en' : 'vi';
-
-            // Update all elements with data-vi and data-en attributes
-            const elements = document.querySelectorAll('[data-vi][data-en]');
-            elements.forEach(element => {
-                const newText = element.getAttribute(`data-${currentLanguage}`);
-                if (newText) {
-                    element.innerHTML = newText;
-                }
-            });
-
-            // Update both toggle buttons (mobile and desktop)
-            const toggleBtnMobile = document.getElementById('langToggleMobile');
-            const toggleBtnDesktop = document.getElementById('langToggleDesktop');
-            const buttonText = currentLanguage === 'vi' ? '🌐 VI' : '🌐 EN';
-
-            if (toggleBtnMobile) toggleBtnMobile.innerHTML = buttonText;
-            if (toggleBtnDesktop) toggleBtnDesktop.innerHTML = buttonText;
-
-            // Save language preference
-            localStorage.setItem('preferredLanguage', currentLanguage);
-        }
-
-        // Load saved language preference immediately
-        (function () {
-            const savedLanguage = localStorage.getItem('preferredLanguage') || 'en';
-            if (savedLanguage !== currentLanguage) {
-                toggleLanguage();
-            }
-        })();
-    </script>
+    <script src="assets/js/lgs-i18n.js" defer></script>
 </body>
 
 </html>

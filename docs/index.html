@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-i18n-title="docs.meta.title">
 
 <head>
     <meta charset="utf-8">
@@ -19,6 +19,7 @@
     <link rel="stylesheet" href="/assets/bootstrap/css/bootstrap.purged.css">
     <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;family=Exo+2:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/index-styles.css">
+    <link rel="stylesheet" href="/assets/css/lgs-i18n.css">
 </head>
 
 <body style="background: #050a30; color: #f8f9fa; font-family: 'Exo 2', sans-serif;">
@@ -26,7 +27,7 @@
         <div class="lgs-promo-banner" id="lgsPromoBanner" role="region" aria-label="GilongWorld Steam Announcement">
             <div class="lgs-promo-inner">
                 <span class="lgs-promo-badge">★ STEAM</span>
-                <span class="lgs-promo-text">GilongWorld (Steam App ID: 4615990) — Our homegrown Sci-Fi Action RPG is officially on Steam!</span>
+                <span class="lgs-promo-text" data-i18n="banner.dev">GilongWorld (Steam App ID: 4615990) — Our homegrown Sci-Fi Action RPG is officially on Steam!</span>
                 <a class="lgs-banner-cta"
                     href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=docs_banner&amp;utm_campaign=steam_wishlist"
                     target="_blank" rel="noopener noreferrer">
@@ -37,7 +38,7 @@
                     <span>Wishlist GilongWorld on Steam →</span>
                 </a>
             </div>
-            <button type="button" class="lgs-promo-close" id="lgsPromoClose" aria-label="Dismiss announcement" onclick="dismissPromoBanner()">&times;</button>
+            <button type="button" class="lgs-promo-close" id="lgsPromoClose" aria-label="Dismiss announcement" data-i18n-aria="banner.dismiss_aria" onclick="dismissPromoBanner()">&times;</button>
         </div>
         <nav class="navbar navbar-dark navbar-expand-lg bg-white portfolio-navbar gradient"
             style="background: url(&quot;/assets/img/nature/Banner%20(3).svg&quot;);box-shadow: 0px 0px 10px 7px #050a30;">
@@ -45,17 +46,21 @@
                 <a class="navbar-brand logo" href="/index.html">
                     <img src="/assets/img/nature/LGSTUDIO2_sim_870x100.webp" alt="Long Gil Studio" class="brand-logo" width="296" height="34" decoding="async">
                 </a>
-                <button data-bs-toggle="collapse" class="navbar-toggler collapsed d-lg-none" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+                <div class="d-flex align-items-center d-lg-none">
+                    <div class="me-2" data-lgs-switcher></div>
+                    <button data-bs-toggle="collapse" class="navbar-toggler collapsed" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" data-i18n-aria="nav.toggle_aria">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link" href="/index.html" style="font-weight: bold;font-family: Alatsi, sans-serif;">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="/developers" style="font-weight: bold;font-family: Alatsi, sans-serif;">Developers</a></li>
-                        <li class="nav-item"><a class="nav-link active" href="/docs" style="font-weight: bold;font-family: Alatsi, sans-serif;">API Docs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/index.html" style="font-weight: bold;font-family: Alatsi, sans-serif;" data-i18n="nav.home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/developers" style="font-weight: bold;font-family: Alatsi, sans-serif;" data-i18n="nav.developers">Developers</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="/docs" style="font-weight: bold;font-family: Alatsi, sans-serif;" data-i18n="nav.api_docs">API Docs</a></li>
                         <li class="nav-item"><a class="nav-link" href="/openapi.json" style="font-weight: bold;font-family: Alatsi, sans-serif;">OpenAPI</a></li>
                         <li class="nav-item"><a class="nav-link" href="/llms.txt" style="font-weight: bold;font-family: Alatsi, sans-serif;">llms.txt</a></li>
                     </ul>
+                    <div class="d-none d-lg-block ms-3" data-lgs-switcher></div>
                 </div>
             </div>
         </nav>
@@ -63,17 +68,17 @@
 
     <main class="container lgs-doc-main">
         <header class="mb-4">
-            <h1 style="font-family: Alatsi, sans-serif; color: var(--bs-cyan);">Long Gil Studio REST API v1 Documentation</h1>
-            <p style="font-size: 1.15rem; color: var(--bs-gray-300);">
+            <h1 style="font-family: Alatsi, sans-serif; color: var(--bs-cyan);" data-i18n="docs.h1">Long Gil Studio REST API v1 Documentation</h1>
+            <p style="font-size: 1.15rem; color: var(--bs-gray-300);" data-i18n-html="docs.intro">
                 Complete reference for the Long Gil Studio REST API v1 (<code>https://longgilstudio.com/v1</code>), OpenAPI 3.1 schema, authentication, rate-limit headers, and CLI tool. Visit the <a href="/developers" style="color: var(--bs-cyan);">Developer Portal (/developers)</a> for the interactive sandbox explorer.
             </p>
         </header>
 
         <section class="lgs-dev-callout mb-4" aria-label="GilongWorld on Steam">
             <div class="lgs-dev-callout-copy">
-                <span class="lgs-dev-callout-tag">★ Official Store &amp; Developer Ecosystem</span>
-                <h2 class="lgs-dev-callout-title">Explore GilongWorld on Steam</h2>
-                <p class="lgs-dev-callout-desc">Support Long Gil Studio's flagship Sci-Fi Action RPG (<code>app/4615990</code>) on Steam or test endpoints live in our Developer Sandbox.</p>
+                <span class="lgs-dev-callout-tag" data-i18n="docs.callout.tag">★ Official Store &amp; Developer Ecosystem</span>
+                <h2 class="lgs-dev-callout-title" data-i18n="docs.callout.title">Explore GilongWorld on Steam</h2>
+                <p class="lgs-dev-callout-desc" data-i18n-html="docs.callout.desc">Support Long Gil Studio's flagship Sci-Fi Action RPG (<code>app/4615990</code>) on Steam or test endpoints live in our Developer Sandbox.</p>
             </div>
             <div class="lgs-dev-callout-actions">
                 <a class="lgs-steam-cta"
@@ -88,17 +93,17 @@
                     </svg>
                     <span>Wishlist GilongWorld on Steam</span>
                 </a>
-                <a class="lgs-secondary-pill" href="/developers">Interactive Sandbox →</a>
+                <a class="lgs-secondary-pill" href="/developers" data-i18n="docs.callout.sandbox_btn">Interactive Sandbox →</a>
             </div>
         </section>
 
         <section class="mb-4 p-4" style="background: rgba(255,255,255,0.04); border: 1px solid var(--bs-cyan); border-radius: 12px;">
-            <h2 style="font-family: Alatsi, sans-serif; color: var(--bs-yellow);">Authentication</h2>
+            <h2 style="font-family: Alatsi, sans-serif; color: var(--bs-yellow);" data-i18n="docs.s1.title">Authentication</h2>
             <p>Public read-only endpoints require no authentication (<code>auth: none</code>). For sandbox testing, pass <code>X-API-Key: lgs_sandbox_demo_key_v1</code> or <code>Authorization: Bearer lgs_sandbox_demo_key_v1</code>.</p>
         </section>
 
         <section class="mb-4 p-4" style="background: rgba(255,255,255,0.04); border: 1px solid var(--bs-cyan); border-radius: 12px;">
-            <h2 style="font-family: Alatsi, sans-serif; color: var(--bs-yellow);">Endpoints &amp; Example Requests</h2>
+            <h2 style="font-family: Alatsi, sans-serif; color: var(--bs-yellow);" data-i18n="docs.s2.title">Endpoints &amp; Example Requests</h2>
             <h3 style="font-size: 1.15rem; color: var(--bs-cyan);">1. <code>GET /v1/studio.json</code> — Studio Metadata</h3>
             <pre style="background: #02051a; color: #0dcaf0; padding: 15px; border-radius: 8px; overflow-x: auto;"><code>curl -sS https://longgilstudio.com/v1/studio.json \
   -H "Accept: application/json" \
@@ -123,13 +128,14 @@ brew install longgilstudio/tap/lgs</code></pre>
         </section>
 
         <section class="mb-4 p-4" style="background: rgba(255,255,255,0.04); border: 1px solid var(--bs-cyan); border-radius: 12px;">
-            <h2 style="font-family: Alatsi, sans-serif; color: var(--bs-yellow);">Rate Limit &amp; Versioning Headers</h2>
+            <h2 style="font-family: Alatsi, sans-serif; color: var(--bs-yellow);" data-i18n="docs.s3.title">Rate Limit &amp; Versioning Headers</h2>
             <p class="mb-0">
                 Responses include <code>RateLimit-Limit: 60</code>, <code>RateLimit-Remaining: 59</code>, <code>RateLimit-Reset: 60</code>, <code>RateLimit-Policy: 60;w=60</code>, <code>X-API-Version: v1</code>, and <code>Deprecation: false</code> (plus <code>Retry-After: 60</code> on HTTP <code>429</code>).
             </p>
         </section>
     </main>
     <script src="/assets/bootstrap/js/bootstrap.min.js" defer></script>
+    <script src="/assets/js/lgs-i18n.js" defer></script>
     <script>
         const BANNER_DISMISSED_KEY = 'lgs_steam_banner_dismissed_v1';
 

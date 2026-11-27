@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-i18n-title="contact.meta.title" data-i18n-desc="contact.meta.desc">
 
 <head>
     <meta charset="utf-8">
@@ -53,6 +53,7 @@
     <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.purged.css">
     <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;family=Exo+2:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/hire-me-styles.css">
+    <link rel="stylesheet" href="assets/css/lgs-i18n.css">
 </head>
 
 <body style="background: var(--bs-body-color);">
@@ -63,10 +64,8 @@
                 <img src="assets/img/nature/LGSTUDIO2_sim_870x100.webp" alt="Long Gil Studio" class="brand-logo" width="296" height="34" decoding="async">
             </a>
             <div class="d-flex align-items-center d-lg-none">
-                <button class="btn language-toggle me-2" onclick="toggleLanguage()" id="langToggleMobile">
-                    🌐 VI
-                </button>
-                <button data-bs-toggle="collapse" class="navbar-toggler collapsed" data-bs-target="#navbarNav"><span
+                <div class="me-2" data-lgs-switcher></div>
+                <button data-bs-toggle="collapse" class="navbar-toggler collapsed" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" data-i18n-aria="nav.toggle_aria"><span
                         class="visually-hidden">Toggle navigation</span><span
                         class="navbar-toggler-icon"></span></button>
             </div>
@@ -74,78 +73,70 @@
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html"
                             style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
+                            data-i18n="nav.home">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="https://gilongworld.com/"
-                            style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="GilongWorld" data-en="GilongWorld">GilongWorld</a></li>
+                            style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);">GilongWorld</a></li>
                     <li class="nav-item"><a class="nav-link" href="cv.html"
                             style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Giới thiệu" data-en="About me">Giới thiệu</a></li>
+                            data-i18n="nav.about">About me</a></li>
                     <li class="nav-item"><a class="nav-link active" href="hire-me.html"
                             style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
+                            data-i18n="nav.contact">Contact</a></li>
                 </ul>
-                <!-- Desktop language toggle - outside of mobile collapse menu -->
-                <div class="d-none d-lg-block ms-3">
-                    <button class="btn language-toggle" onclick="toggleLanguage()" id="langToggleDesktop">
-                        🌐 VI
-                    </button>
-                </div>
+                <!-- Desktop language switcher -->
+                <div class="d-none d-lg-block ms-3" data-lgs-switcher></div>
             </div>
         </div>
     </nav>
     <main class="page hire-me-page">
-        <h1 class="visually-hidden" data-vi="Liên hệ Long Gil Studio" data-en="Contact Long Gil Studio">Contact Long Gil Studio</h1>
+        <h1 class="visually-hidden" data-i18n="contact.h1">Contact Long Gil Studio</h1>
         <section class="portfolio-block hire-me" style="padding-top: 50px;">
             <div class="container">
                 <div class="heading" style="margin-bottom: 60px;">
                     <h2 style="color: var(--bs-white);text-shadow: 0px 0px 10px var(--bs-primary);font-family: Alatsi, sans-serif;"
-                        data-vi="Liên hệ" data-en="Contact">Liên hệ</h2>
+                        data-i18n="contact.heading">Contact</h2>
                 </div>
                 <form
                     style="background: url(&quot;assets/img/nature/Banner%20(3).svg&quot;);box-shadow: 0px 0px 10px var(--bs-gray-400);"
                     id="contactForm" onsubmit="sendEmail(event)">
                     <div class="mb-3"><label class="form-label" for="subject"
                             style="color: var(--bs-white);text-shadow: 0px 0px 10px var(--bs-primary);font-family: Alatsi, sans-serif;"
-                            data-vi="Chủ đề" data-en="Subject">Chủ đề</label><select class="form-select" id="subject">
+                            data-i18n="contact.subject.label">Subject</label><select class="form-select" id="subject">
                             <optgroup label="Long Gil Studio">
-                                <option value="Cá nhân" selected="" data-vi="Cá nhân" data-en="Personal">Cá nhân
-                                </option>
-                                <option value="Công khai" data-vi="Công khai" data-en="Public">Công khai</option>
-                                <option value="Công việc" data-vi="Công việc" data-en="Work">Công việc</option>
-                                <option value="Gilong Game" data-vi="Gilong Game" data-en="Gilong Game">Gilong Game
-                                </option>
-                                <option value="Feedback" data-vi="Feedback" data-en="Feedback">Feedback</option>
-                                <option value="Khác" data-vi="Khác" data-en="Other">Khác</option>
+                                <option value="Cá nhân" selected="" data-i18n="contact.subject.personal">Personal</option>
+                                <option value="Công khai" data-i18n="contact.subject.public">Public</option>
+                                <option value="Công việc" data-i18n="contact.subject.work">Work</option>
+                                <option value="Gilong Game" data-i18n="contact.subject.game">Gilong Game</option>
+                                <option value="Feedback" data-i18n="contact.subject.feedback">Feedback</option>
+                                <option value="Khác" data-i18n="contact.subject.other">Other</option>
                             </optgroup>
                         </select></div>
                     <div class="mb-3"><label class="form-label" for="email"
                             style="color: var(--bs-white);text-shadow: 0px 0px 10px var(--bs-primary);font-family: Alatsi, sans-serif;"
-                            data-vi="Email" data-en="Email">Email</label><input class="form-control" type="email"
+                            data-i18n="contact.email.label">Email</label><input class="form-control" type="email"
                             id="email" required></div>
                     <div class="mb-3"><label class="form-label" for="message"
                             style="color: var(--bs-white);text-shadow: 0px 0px 10px var(--bs-primary);font-family: Alatsi, sans-serif;"
-                            data-vi="Nội dung" data-en="Message">Nội dung</label><textarea class="form-control"
+                            data-i18n="contact.message.label">Message</label><textarea class="form-control"
                             id="message" required></textarea></div>
                     <div class="mb-3">
                         <div class="row">
                             <div class="col-md-6"><label class="form-label" for="hire-date"
                                     style="color: var(--bs-white);text-shadow: 0px 0px 10px var(--bs-primary);font-family: Alatsi, sans-serif;"
-                                    data-vi="Thời gian" data-en="Time">Thời gian</label><input class="form-control"
+                                    data-i18n="contact.time.label">Time</label><input class="form-control"
                                     id="hire-date" type="date"></div>
                             <div class="col-md-6 button"><button class="btn d-block w-100" type="submit"
                                     style="background: linear-gradient(135deg, #1e3c72, #2a5298); border: 2px solid #4a90e2; border-radius: 25px; color: white; padding: 10px 20px; font-size: 16px; font-weight: 600; transition: all 0.3s ease; text-decoration: none; box-shadow: 0px 4px 8px rgba(74, 144, 226, 0.2); font-family: 'Exo 2', sans-serif; text-shadow: 0px 0px 10px rgba(0,0,0,0.3);"
-                                    data-vi="Gửi" data-en="Send"
+                                    data-i18n="contact.submit"
                                     onmouseover="this.style.background='linear-gradient(135deg, #2a5298, #1e3c72)'; this.style.borderColor='#5aa3f0'; this.style.transform='translateY(-2px)'; this.style.boxShadow='0px 6px 12px rgba(74, 144, 226, 0.4)'"
-                                    onmouseout="this.style.background='linear-gradient(135deg, #1e3c72, #2a5298)'; this.style.borderColor='#4a90e2'; this.style.transform='translateY(0px)'; this.style.boxShadow='0px 4px 8px rgba(74, 144, 226, 0.2)'">Gửi</button>
+                                    onmouseout="this.style.background='linear-gradient(135deg, #1e3c72, #2a5298)'; this.style.borderColor='#4a90e2'; this.style.transform='translateY(0px)'; this.style.boxShadow='0px 4px 8px rgba(74, 144, 226, 0.2)'">Send</button>
                             </div>
                         </div>
                     </div>
                 </form>
                 <div class="text-center" style="margin-top: 40px; margin-bottom: 20px;">
                     <p style="color: var(--bs-gray-400); font-family: Alatsi, sans-serif; font-size: 16px; margin-bottom: 5px;"
-                        data-vi="Hoặc liên hệ trực tiếp qua Email:" data-en="Or contact us directly via Email:">Hoặc
-                        liên hệ trực tiếp qua Email:</p>
+                        data-i18n="contact.direct_email">Or contact us directly via Email:</p>
                     <h4
                         style="color: var(--bs-cyan); font-family: 'Exo 2', sans-serif; font-weight: bold; text-shadow: 0px 0px 10px rgba(6,182,212,0.5); font-size: 20px;">
                         <a href="mailto:info@longgilstudio.com"
@@ -159,11 +150,10 @@
         <div class="container">
             <div class="links"><a href="hire-me.html"
                     style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="Liên hệ" data-en="Contact">Liên hệ</a><a href="#"
+                    data-i18n="nav.contact">Contact</a><a href="#"
+                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;">Huynh Long Gil</a><a href="cv.html"
                     style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="Huỳnh Long Gil" data-en="Huynh Long Gil">Huỳnh Long Gil</a><a href="cv.html"
-                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="CV" data-en="CV">CV</a></div>
+                    data-i18n="footer.cv">CV</a></div>
             <div class="social-icons" style="display: flex; justify-content: center; align-items: center;"><a
                     href="https://www.facebook.com/LongGilStudio" target="_blank" aria-label="Facebook"
                     style="background: rgb(5,10,48); display: inline-flex; align-items: center; justify-content: center; vertical-align: middle;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/></svg></a><a
@@ -207,7 +197,7 @@
             window.location.href = mailtoLink;
 
             // Thông báo thành công
-            alert('Email đang được mở trong ứng dụng mail của bạn!');
+            alert(window.LGS_I18N ? window.LGS_I18N.t('contact.alert_mailto') : 'Email is being opened in your default mail app!');
 
             // Reset form
             document.getElementById('contactForm').reset();
@@ -218,46 +208,8 @@
             // Focus về ô Email để tiện nhập liệu mới
             document.getElementById('email').focus();
         }
-
-        // Language toggle functionality
-        let currentLanguage = 'vi';
-
-        function toggleLanguage() {
-            currentLanguage = currentLanguage === 'vi' ? 'en' : 'vi';
-
-            // Update all elements with data-vi and data-en attributes
-            const elements = document.querySelectorAll('[data-vi][data-en]');
-            elements.forEach(element => {
-                const newText = element.getAttribute(`data-${currentLanguage}`);
-                if (newText) {
-                    if (element.tagName === 'OPTION') {
-                        element.textContent = newText;
-                    } else {
-                        element.innerHTML = newText;
-                    }
-                }
-            });
-
-            // Update both toggle buttons (mobile and desktop)
-            const toggleBtnMobile = document.getElementById('langToggleMobile');
-            const toggleBtnDesktop = document.getElementById('langToggleDesktop');
-            const buttonText = currentLanguage === 'vi' ? '🌐 VI' : '🌐 EN';
-
-            if (toggleBtnMobile) toggleBtnMobile.innerHTML = buttonText;
-            if (toggleBtnDesktop) toggleBtnDesktop.innerHTML = buttonText;
-
-            // Save language preference
-            localStorage.setItem('preferredLanguage', currentLanguage);
-        }
-
-        // Load saved language preference immediately
-        (function () {
-            const savedLanguage = localStorage.getItem('preferredLanguage') || 'en';
-            if (savedLanguage !== currentLanguage) {
-                toggleLanguage();
-            }
-        })();
     </script>
+    <script src="assets/js/lgs-i18n.js" defer></script>
 </body>
 
 </html>

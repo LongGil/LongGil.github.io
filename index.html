@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-i18n-title="home.meta.title" data-i18n-desc="home.meta.desc">
 
 <head>
     <meta charset="utf-8">
@@ -13,6 +13,22 @@
     <meta name="robots" content="index, follow">
     <meta name="googlebot" content="index, follow">
     <link rel="canonical" href="https://longgilstudio.com/">
+    <link rel="alternate" hreflang="x-default" href="https://longgilstudio.com/">
+    <link rel="alternate" hreflang="en" href="https://longgilstudio.com/">
+    <link rel="alternate" hreflang="vi" href="https://longgilstudio.com/?lang=vi">
+    <link rel="alternate" hreflang="fr" href="https://longgilstudio.com/?lang=fr">
+    <link rel="alternate" hreflang="it" href="https://longgilstudio.com/?lang=it">
+    <link rel="alternate" hreflang="de" href="https://longgilstudio.com/?lang=de">
+    <link rel="alternate" hreflang="es" href="https://longgilstudio.com/?lang=es">
+    <link rel="alternate" hreflang="pl" href="https://longgilstudio.com/?lang=pl">
+    <link rel="alternate" hreflang="pt-BR" href="https://longgilstudio.com/?lang=pt-BR">
+    <link rel="alternate" hreflang="pt-PT" href="https://longgilstudio.com/?lang=pt-PT">
+    <link rel="alternate" hreflang="ko" href="https://longgilstudio.com/?lang=ko">
+    <link rel="alternate" hreflang="ru" href="https://longgilstudio.com/?lang=ru">
+    <link rel="alternate" hreflang="ja" href="https://longgilstudio.com/?lang=ja">
+    <link rel="alternate" hreflang="tr" href="https://longgilstudio.com/?lang=tr">
+    <link rel="alternate" hreflang="zh-CN" href="https://longgilstudio.com/?lang=zh-CN">
+    <link rel="alternate" hreflang="zh-TW" href="https://longgilstudio.com/?lang=zh-TW">
     <link rel="dns-prefetch" href="https://fonts.googleapis.com">
     <link rel="alternate" type="text/markdown" href="https://longgilstudio.com/index.md" title="Homepage Markdown">
     <link rel="alternate" type="text/markdown" href="https://longgilstudio.com/llms.txt" title="LLMs.txt">
@@ -135,6 +151,7 @@
     <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.purged.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alatsi&family=Exo+2:wght@300;400;500;600;700&display=swap">
     <link rel="stylesheet" href="assets/css/index-styles.css">
+    <link rel="stylesheet" href="assets/css/lgs-i18n.css">
 </head>
 
 <body style="background: var(--bs-body-color);">
@@ -142,9 +159,7 @@
         <div class="lgs-promo-banner" id="lgsPromoBanner" role="region" aria-label="GilongWorld Steam Announcement">
             <div class="lgs-promo-inner">
                 <span class="lgs-promo-badge">★ STEAM</span>
-                <span class="lgs-promo-text"
-                    data-vi="GilongWorld — Game Hành động Nhập vai Sci-Fi Việt Nam đã có mặt trên Steam!"
-                    data-en="GilongWorld — Our homegrown Sci-Fi Action RPG is officially on Steam!">GilongWorld — Game Hành động Nhập vai Sci-Fi Việt Nam đã có mặt trên Steam!</span>
+                <span class="lgs-promo-text" data-i18n="banner.home">GilongWorld — Our homegrown Sci-Fi Action RPG is officially on Steam!</span>
                 <a class="lgs-banner-cta"
                     href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=top_banner&amp;utm_campaign=steam_wishlist"
                     target="_blank" rel="noopener noreferrer">
@@ -155,7 +170,7 @@
                     <span>Wishlist GilongWorld on Steam →</span>
                 </a>
             </div>
-            <button type="button" class="lgs-promo-close" id="lgsPromoClose" aria-label="Dismiss announcement" onclick="dismissPromoBanner()">&times;</button>
+            <button type="button" class="lgs-promo-close" id="lgsPromoClose" aria-label="Dismiss announcement" data-i18n-aria="banner.dismiss_aria" onclick="dismissPromoBanner()">&times;</button>
         </div>
         <nav class="navbar navbar-dark navbar-expand-lg bg-white portfolio-navbar gradient"
             style="background: url(&quot;assets/img/nature/Banner%20(3).svg&quot;);box-shadow: 0px 0px 10px 7px #050a30;">
@@ -164,10 +179,8 @@
                     <img src="assets/img/nature/LGSTUDIO2_sim_870x100.webp" alt="Long Gil Studio" class="brand-logo" width="296" height="34" decoding="async">
                 </a>
                 <div class="d-flex align-items-center d-lg-none">
-                    <button class="btn language-toggle me-2" type="button" onclick="toggleLanguage()" id="langToggleMobile">
-                        🌐 VI
-                    </button>
-                    <button data-bs-toggle="collapse" class="navbar-toggler collapsed" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span
+                    <div class="me-2" data-lgs-switcher></div>
+                    <button data-bs-toggle="collapse" class="navbar-toggler collapsed" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" data-i18n-aria="nav.toggle_aria"><span
                             class="visually-hidden">Toggle navigation</span><span
                             class="navbar-toggler-icon"></span></button>
                 </div>
@@ -175,32 +188,27 @@
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item"><a class="nav-link active" href="index.html"
                                 style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                                data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
+                                data-i18n="nav.home">Home</a></li>
                         <li class="nav-item"><a class="nav-link" href="https://gilongworld.com/"
-                                style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                                data-vi="GilongWorld" data-en="GilongWorld">GilongWorld</a></li>
+                                style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);">GilongWorld</a></li>
                         <li class="nav-item d-none"><a class="nav-link" href="cv.html"
                                 style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                                data-vi="Giới thiệu" data-en="About me">Giới thiệu</a></li>
+                                data-i18n="nav.about">About me</a></li>
                         <li class="nav-item"><a class="nav-link" href="https://devlog.longgilstudio.com" target="_blank"
                                 style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                                data-vi="Nhật ký" data-en="Blog">Nhật ký</a></li>
+                                data-i18n="nav.blog">Blog</a></li>
                         <li class="nav-item"><a class="nav-link" href="hire-me.html"
                                 style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                                data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
+                                data-i18n="nav.contact">Contact</a></li>
                     </ul>
-                    <!-- Desktop language toggle - outside of mobile collapse menu -->
-                    <div class="d-none d-lg-block ms-3">
-                        <button class="btn language-toggle" type="button" onclick="toggleLanguage()" id="langToggleDesktop">
-                            🌐 VI
-                        </button>
-                    </div>
+                    <!-- Desktop language switcher -->
+                    <div class="d-none d-lg-block ms-3" data-lgs-switcher></div>
                 </div>
             </div>
         </nav>
     </header>
     <main class="page lanidng-page">
-        <h1 class="visually-hidden" data-vi="Long Gil Studio — Nhà phát triển Game AAA Indie tại Việt Nam" data-en="Long Gil Studio — AAA Indie Game Developer from Vietnam">Long Gil Studio — AAA Indie Game Developer from Vietnam</h1>
+        <h1 class="visually-hidden" data-i18n="home.h1">Long Gil Studio — AAA Indie Game Developer from Vietnam</h1>
         <section class="portfolio-block block-intro" style="margin-top: 0px;padding-top: 0px;">
             <div class="container"
                 style="background: url(&quot;assets/img/Background_avatar2_1320x320.svg&quot;) bottom / cover, #050a30;box-shadow: 0px 0px 10px 7px #050a30;">
@@ -208,10 +216,7 @@
                     style="background: url(&quot;assets/img/avatars/logo-LGS.webp&quot;) center / cover;"></div>
                 <div class="about-me">
                     <p style="color: var(--bs-gray-100);font-family: 'Exo 2', 'Segoe UI', 'Open Sans', 'Roboto', sans-serif;font-weight: 500;font-size: 22px;letter-spacing: 0.3px;line-height: 1.6;text-shadow: 0px 0px 10px var(--bs-primary);"
-                        data-vi="Chào mừng đến với Long Gil Studio! Nơi kết hợp chất lượng AAA với sự sáng tạo indie — 'Game AAA Indie'."
-                        data-en="Welcome to Long Gil Studio! Founded with the ambition to blend AAA quality with indie creativity — 'AAA Indie Game.'">
-                        Chào mừng đến với Long Gil Studio! Nơi kết hợp chất lượng AAA với sự sáng tạo indie — 'Game AAA
-                        Indie'.</p>
+                        data-i18n="home.hero.welcome">Welcome to Long Gil Studio! Founded with the ambition to blend AAA quality with indie creativity — 'AAA Indie Game.'</p>
                     <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; align-items: center;">
                         <a class="lgs-steam-cta"
                             href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=hero_cta&amp;utm_campaign=steam_wishlist"
@@ -226,11 +231,9 @@
                             <span>Wishlist GilongWorld on Steam</span>
                         </a>
                         <a class="btn" role="button" href="https://gilongworld.com/"
-                            style="font-family: Alatsi, sans-serif;background: linear-gradient(135deg, #1e3c72, #2a5298);color: white;border: 2px solid #4a90e2;box-shadow: 0px 0px 15px rgba(74, 144, 226, 0.5);text-shadow: 0px 0px 5px rgba(0,0,0,0.3);transition: all 0.3s ease;padding: 8px 24px;font-size: 16px;font-weight: 500;border-radius: 25px;min-width: auto;"
-                            data-vi="GilongWorld" data-en="GilongWorld">GilongWorld</a>
+                            style="font-family: Alatsi, sans-serif;background: linear-gradient(135deg, #1e3c72, #2a5298);color: white;border: 2px solid #4a90e2;box-shadow: 0px 0px 15px rgba(74, 144, 226, 0.5);text-shadow: 0px 0px 5px rgba(0,0,0,0.3);transition: all 0.3s ease;padding: 8px 24px;font-size: 16px;font-weight: 500;border-radius: 25px;min-width: auto;">GilongWorld</a>
                         <a class="btn" role="button" href="https://discord.gg/DbzpYe5T2P" target="_blank"
-                            style="font-family: Alatsi, sans-serif;background: linear-gradient(135deg, #1e3c72, #2a5298);color: white;border: 2px solid #4a90e2;box-shadow: 0px 0px 15px rgba(74, 144, 226, 0.5);text-shadow: 0px 0px 5px rgba(0,0,0,0.3);transition: all 0.3s ease;padding: 8px 24px;font-size: 16px;font-weight: 500;border-radius: 25px;min-width: auto;"
-                            data-vi="Discord" data-en="Discord">Discord</a>
+                            style="font-family: Alatsi, sans-serif;background: linear-gradient(135deg, #1e3c72, #2a5298);color: white;border: 2px solid #4a90e2;box-shadow: 0px 0px 15px rgba(74, 144, 226, 0.5);text-shadow: 0px 0px 5px rgba(0,0,0,0.3);transition: all 0.3s ease;padding: 8px 24px;font-size: 16px;font-weight: 500;border-radius: 25px;min-width: auto;">Discord</a>
                     </div>
                 </div>
             </div>
@@ -254,7 +257,7 @@
                             <div class="lgs-showcase-bar">
                                 <div class="lgs-showcase-meta">
                                     <h3>GilongWorld</h3>
-                                    <p data-vi="Game Hành động Nhập vai Sci-Fi • Windows PC" data-en="Sci-Fi Action RPG • Windows PC">Game Hành động Nhập vai Sci-Fi • Windows PC</p>
+                                    <p data-i18n="home.showcase.subtitle">Sci-Fi Action RPG • Windows PC</p>
                                 </div>
                                 <a class="lgs-steam-cta"
                                     href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=showcase_card&amp;utm_campaign=steam_wishlist"
@@ -278,14 +281,10 @@
                             </div>
                             <div class="photo-details"
                                 style="background: url(&quot;assets/img/Element%20(306%20×%20350%20px).svg&quot;) center / cover;">
-                                <h2 style="font-family: Alatsi, sans-serif;color: var(--bs-warning);text-shadow: 0px 0px 10px var(--bs-primary);"
-                                    data-vi="Fruit Dodgeball" data-en="Fruit Dodgeball">Fruit Dodgeball</h2>
+                                <h2 style="font-family: Alatsi, sans-serif;color: var(--bs-warning);text-shadow: 0px 0px 10px var(--bs-primary);">Fruit Dodgeball</h2>
                                 <p class="project-description"
                                     style="font-size: 18px;height: 180px;margin: 0px;text-shadow: 0px 0px 10px var(--bs-primary);"
-                                    data-vi="Fruit Dodgeball là trò chơi điện tử trong đó người chơi sẽ điều khiển quả bóng bay, va chạm, và tránh chướng ngại vật để ghi điểm."
-                                    data-en="Fruit Dodgeball is a video game where players control a flying ball, collide, and avoid obstacles to score points.">
-                                    Fruit Dodgeball là trò chơi điện tử trong đó người chơi sẽ điều khiển quả bóng bay,
-                                    va chạm, và tránh chướng ngại vật để ghi điểm.</p>
+                                    data-i18n="home.projects.fd.desc">Fruit Dodgeball is a video game where players control a flying ball, collide, and avoid obstacles to score points.</p>
                                 <div style="display: flex; gap: 10px; justify-content: center; padding: 10px;">
                                     <a href="https://play.google.com/store/apps/details?id=com.tenHoGil.FruitDodgeball"
                                         target="_blank" class="app-store-btn">Google Play</a>
@@ -300,14 +299,10 @@
                             <div class="photo-details"
                                 style="background: url(&quot;assets/img/Element%20(306%20×%20350%20px).svg&quot;) center / cover;">
                                 <h2 style="font-family: Alatsi, sans-serif;color: var(--bs-yellow);text-shadow: 0px 0px 10px var(--bs-primary);"
-                                    data-vi="TKB - Đăng ký HP" data-en="Schedule - Course Registration">TKB - Đăng ký HP
-                                </h2>
+                                    data-i18n="home.projects.khht.title">Schedule - Course Registration</h2>
                                 <p class="project-description"
                                     style="font-size: 18px;height: 180px;margin: 0px;text-shadow: 0px 0px 10px var(--bs-primary);"
-                                    data-vi="Là ứng dụng nhằm hỗ trợ sinh viên trong việc lập thời khóa biểu để đăng ký học phần."
-                                    data-en="An application designed to assist students in creating schedules for course registration.">
-                                    Là ứng dụng nhằm hỗ trợ sinh viên trong việc lập thời khóa biểu để đăng ký học phần.
-                                </p>
+                                    data-i18n="home.projects.khht.desc">An application designed to assist students in creating schedules for course registration.</p>
                                 <div style="display: flex; gap: 10px; justify-content: center; padding: 10px;">
                                     <a href="https://play.google.com/store/apps/details?id=com.Gilong.KHHT"
                                         target="_blank" class="app-store-btn">Google Play</a>
@@ -321,14 +316,10 @@
                                 style="background-image: url(&quot;assets/img/logo_cute_hide.webp&quot;);"></div>
                             <div class="photo-details"
                                 style="background: url(&quot;assets/img/Element%20(306%20×%20350%20px).svg&quot;) center / cover;">
-                                <h2 style="font-family: Alatsi, sans-serif;color: var(--bs-yellow);text-shadow: 0px 0px 10px var(--bs-primary);"
-                                    data-vi="Cute Hide: Query-chan" data-en="Cute Hide: Query-chan">Cute Hide:
-                                    Query-chan</h2>
+                                <h2 style="font-family: Alatsi, sans-serif;color: var(--bs-yellow);text-shadow: 0px 0px 10px var(--bs-primary);">Cute Hide: Query-chan</h2>
                                 <p class="project-description"
                                     style="font-size: 18px;height: 180px;margin: 0px;text-shadow: 0px 0px 10px var(--bs-primary);"
-                                    data-vi="Trò chơi trốn tìm 'cute' với nhân vật chính Query-chan"
-                                    data-en="A 'cute' hide-and-seek game featuring the main character Query-chan">Trò
-                                    chơi trốn tìm "cute" với nhân vật chính Query-chan</p>
+                                    data-i18n="home.projects.cute.desc">A 'cute' hide-and-seek game featuring the main character Query-chan</p>
                                 <div style="display: flex; gap: 10px; justify-content: center; padding: 10px;">
                                     <a href="https://play.google.com/store/apps/details?id=com.Gilong.CuteHide"
                                         target="_blank" class="app-store-btn">Google Play</a>
@@ -344,8 +335,7 @@
             <div class="container">
                 <div class="heading">
                     <h2 style="font-family: Alatsi, sans-serif;color: var(--bs-yellow);text-shadow: 0px 0px 10px var(--bs-primary);"
-                        data-vi="Câu Hỏi Thường Gặp (FAQ)" data-en="Frequently Asked Questions (FAQ)">Câu Hỏi Thường Gặp
-                        (FAQ)</h2>
+                        data-i18n="home.faq.heading">Frequently Asked Questions (FAQ)</h2>
                 </div>
                 <div class="accordion" id="faqAccordion">
                     <div class="accordion-item"
@@ -354,18 +344,13 @@
                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                 data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne"
                                 style="background-color: transparent; color: var(--bs-cyan); font-family: Alatsi, sans-serif; font-weight: bold; box-shadow: none;">
-                                <span data-vi="Long Gil Studio là gì?" data-en="What is Long Gil Studio?">Long Gil
-                                    Studio là gì?</span>
+                                <span data-i18n="home.faq.q1">What is Long Gil Studio?</span>
                             </button>
                         </h3>
                         <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
                             data-bs-parent="#faqAccordion">
                             <div class="accordion-body" style="color: var(--bs-gray-300);"
-                                data-vi="Long Gil Studio là studio phát triển game độc lập (Indie) tại Việt Nam do Huỳnh Long Gil sáng lập, với khát vọng kết hợp chất lượng AAA vào sự sáng tạo của game Indie."
-                                data-en="Long Gil Studio is an independent game development studio in Vietnam founded by Huynh Long Gil, with the ambition of blending AAA quality into the creativity of Indie games.">
-                                Long Gil Studio là studio phát triển game độc lập (Indie) tại Việt Nam do Huỳnh Long Gil
-                                sáng lập, với khát vọng kết hợp chất lượng AAA vào sự sáng tạo của game Indie.
-                            </div>
+                                data-i18n="home.faq.a1">Long Gil Studio is an independent game development studio in Vietnam founded by Huynh Long Gil, with the ambition of blending AAA quality into the creativity of Indie games.</div>
                         </div>
                     </div>
                     <div class="accordion-item"
@@ -374,20 +359,13 @@
                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                 data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo"
                                 style="background-color: transparent; color: var(--bs-cyan); font-family: Alatsi, sans-serif; font-weight: bold; box-shadow: none;">
-                                <span data-vi="GilongWorld là tựa game như thế nào?"
-                                    data-en="What kind of game is GilongWorld?">GilongWorld là tựa game như thế
-                                    nào?</span>
+                                <span data-i18n="home.faq.q2">What kind of game is GilongWorld?</span>
                             </button>
                         </h3>
                         <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
                             data-bs-parent="#faqAccordion">
                             <div class="accordion-body" style="color: var(--bs-gray-300);"
-                                data-vi="GilongWorld là tựa game Hành động Nhập vai (Action RPG) bối cảnh Sci-Fi ấn tượng. Người chơi sẽ làm chủ nghệ thuật luyện dược, giả kim, thuần hóa sinh vật kỳ bí và xây dựng căn cứ vững chắc để sinh tồn trong một thế giới đầy rẫy hiểm nguy."
-                                data-en="GilongWorld is an immersive Sci-Fi Action RPG. Players will master the art of alchemy and potion crafting, tame mysterious creatures, and build formidable bases to survive a perilous world.">
-                                GilongWorld là tựa game Hành động Nhập vai (Action RPG) bối cảnh Sci-Fi ấn tượng. Người
-                                chơi sẽ làm chủ nghệ thuật luyện dược, giả kim, thuần hóa sinh vật kỳ bí và xây dựng căn
-                                cứ vững chắc để sinh tồn trong một thế giới đầy rẫy hiểm nguy.
-                            </div>
+                                data-i18n="home.faq.a2">GilongWorld is an immersive Sci-Fi Action RPG. Players will master the art of alchemy and potion crafting, tame mysterious creatures, and build formidable bases to survive a perilous world.</div>
                         </div>
                     </div>
                     <div class="accordion-item"
@@ -396,19 +374,13 @@
                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                 data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree"
                                 style="background-color: transparent; color: var(--bs-cyan); font-family: Alatsi, sans-serif; font-weight: bold; box-shadow: none;">
-                                <span data-vi="Chữ &quot;AAA&quot; trong AAA Indie Game có nghĩa là gì?"
-                                    data-en="What does &quot;AAA&quot; stand for in AAA Indie Game?">Chữ "AAA" trong AAA
-                                    Indie Game có nghĩa là gì?</span>
+                                <span data-i18n="home.faq.q3">What does "AAA" stand for in AAA Indie Game?</span>
                             </button>
                         </h3>
                         <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
                             data-bs-parent="#faqAccordion">
                             <div class="accordion-body" style="color: var(--bs-gray-300);"
-                                data-vi="Theo một cách giải thích vui vẻ thì AAA là:&lt;br&gt;- &lt;b&gt;A&lt;/b&gt;lone (Làm game một mình)&lt;br&gt;- &lt;b&gt;A&lt;/b&gt; Lot of bugs (Rất nhiều bug)&lt;br&gt;- &lt;b&gt;A&lt;/b&gt;ll-in"
-                                data-en="In a humorous way, AAA stands for:&lt;br&gt;- &lt;b&gt;A&lt;/b&gt;lone (Solo developer)&lt;br&gt;- &lt;b&gt;A&lt;/b&gt; Lot of bugs&lt;br&gt;- &lt;b&gt;A&lt;/b&gt;ll-in">
-                                Theo một cách giải thích vui vẻ thì AAA là:<br>- <b>A</b>lone (Làm game một mình)<br>-
-                                <b>A</b> Lot of bugs (Rất nhiều bug)<br>- <b>A</b>ll-in
-                            </div>
+                                data-i18n-html="home.faq.a3">In a humorous way, AAA stands for:<br>- <b>A</b>lone (Solo developer)<br>- <b>A</b> Lot of bugs<br>- <b>A</b>ll-in</div>
                         </div>
                     </div>
                 </div>
@@ -419,15 +391,14 @@
         <div class="container">
             <div class="links"><a href="hire-me.html"
                     style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="Liên hệ" data-en="Contact">Liên hệ</a><a href="#"
+                    data-i18n="nav.contact">Contact</a><a href="#"
+                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;">Huynh Long Gil</a><a href="cv.html"
                     style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="Huỳnh Long Gil" data-en="Huynh Long Gil">Huỳnh Long Gil</a><a href="cv.html"
+                    data-i18n="nav.about">About me</a><a href="/developers"
                     style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="Giới thiệu" data-en="About me">Giới thiệu</a><a href="/developers"
+                    data-i18n="nav.developers">Developers</a><a href="/docs"
                     style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="Developers" data-en="Developers">Developers</a><a href="/docs"
-                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
-                    data-vi="API Docs" data-en="API Docs">API Docs</a></div>
+                    data-i18n="nav.api_docs">API Docs</a></div>
             <div class="social-icons" style="display: flex; justify-content: center; align-items: center;"><a
                     href="https://www.facebook.com/LongGilStudio" target="_blank" aria-label="Facebook"
                     style="background: rgb(5,10,48); display: inline-flex; align-items: center; justify-content: center; vertical-align: middle;"><svg
@@ -454,41 +425,8 @@
         </div>
     </footer>
     <script src="assets/bootstrap/js/bootstrap.min.js" defer></script>
+    <script src="assets/js/lgs-i18n.js" defer></script>
     <script>
-        let currentLanguage = 'vi';
-
-        function toggleLanguage() {
-            currentLanguage = currentLanguage === 'vi' ? 'en' : 'vi';
-
-            const elements = document.querySelectorAll('[data-vi][data-en]');
-            elements.forEach(element => {
-                const newText = element.getAttribute(`data-${currentLanguage}`);
-                if (newText) {
-                    if (newText.includes('<')) {
-                        element.innerHTML = newText;
-                    } else {
-                        element.textContent = newText;
-                    }
-                }
-            });
-
-            const toggleBtnMobile = document.getElementById('langToggleMobile');
-            const toggleBtnDesktop = document.getElementById('langToggleDesktop');
-            const buttonText = currentLanguage === 'vi' ? '🌐 VI' : '🌐 EN';
-
-            if (toggleBtnMobile) toggleBtnMobile.textContent = buttonText;
-            if (toggleBtnDesktop) toggleBtnDesktop.textContent = buttonText;
-
-            localStorage.setItem('preferredLanguage', currentLanguage);
-        }
-
-        (function () {
-            const savedLanguage = localStorage.getItem('preferredLanguage') || 'en';
-            if (savedLanguage !== currentLanguage) {
-                toggleLanguage();
-            }
-        })();
-
         const BANNER_DISMISSED_KEY = 'lgs_steam_banner_dismissed_v1';
 
         function syncHeaderOffset() {

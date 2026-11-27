@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-i18n-title="links.meta.title" data-i18n-desc="links.meta.desc">
 
 <head>
     <meta charset="utf-8">
@@ -72,6 +72,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Alatsi&family=Exo+2:wght@300;400;500;600&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/links-styles.css">
+    <link rel="stylesheet" href="assets/css/lgs-i18n.css">
 </head>
 
 <body class="links-page">
@@ -79,10 +80,8 @@
     <div class="links-bg" aria-hidden="true"></div>
 
     <div class="links-container">
-        <!-- Language Toggle -->
-        <button class="links-lang-toggle" onclick="toggleLanguage()" id="langToggle" aria-label="Toggle language">
-            🌐 VI
-        </button>
+        <!-- Language Switcher -->
+        <div class="links-lang-slot" data-lgs-switcher></div>
 
         <!-- Profile Header -->
         <header class="links-profile">
@@ -91,25 +90,24 @@
                     width="96" height="96" fetchpriority="high" decoding="async">
             </a>
             <h1 class="links-name">Long Gil Studio</h1>
-            <p class="links-tagline" data-vi="AAA (Alone, A lot of bugs, All-in) Indie Game Developer 🇻🇳"
-                data-en="AAA (Alone, A lot of bugs, All-in) Indie Game Developer 🇻🇳">AAA (Alone, A lot of bugs, All-in) Indie Game Developer 🇻🇳</p>
+            <p class="links-tagline" data-i18n="links.tagline">AAA (Alone, A lot of bugs, All-in) Indie Game Developer 🇻🇳</p>
         </header>
 
         <!-- Steam CTA -->
-        <a class="links-cta" href="https://store.steampowered.com/app/4615990/GilongWorld?utm_source=website&utm_medium=referral&utm_campaign=links_page" target="_blank" rel="noopener">
+        <a class="links-cta" href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=links_page&amp;utm_campaign=steam_wishlist" target="_blank" rel="noopener noreferrer">
             <!-- Steam Icon -->
-            <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true">
                 <path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z"/>
             </svg>
             <span class="links-cta-text">
-                <span class="links-cta-sub" data-vi="Thêm vào Wishlist ngay" data-en="Add to Wishlist now">Thêm vào Wishlist ngay</span>
-                <span data-vi="GilongWorld trên Steam" data-en="GilongWorld on Steam">GilongWorld trên Steam</span>
+                <span class="links-cta-sub" data-i18n="links.steam_eyebrow">Add to Wishlist now</span>
+                <span>Wishlist GilongWorld on Steam</span>
             </span>
         </a>
 
         <!-- ===== GAME & STORE ===== -->
         <div class="links-section">
-            <h2 class="links-section-title" data-vi="🎮 Game & Cửa hàng" data-en="🎮 Game & Store">🎮 Game & Cửa hàng</h2>
+            <h2 class="links-section-title" data-i18n="links.sec.games">🎮 Game &amp; Store</h2>
             <div class="links-grid">
 
                 <!-- Steam Developer -->
@@ -118,7 +116,7 @@
                         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z"/></svg>
                     </span>
                     <span class="link-text">
-                        <span class="link-text-label" data-vi="Trang nhà phát triển Steam" data-en="Steam Developer Page">Trang nhà phát triển Steam</span>
+                        <span class="link-text-label" data-i18n="links.steam_dev">Steam Developer Page</span>
                     </span>
                     <span class="link-arrow">→</span>
                 </a>
@@ -161,7 +159,7 @@
 
         <!-- ===== WEBSITE & BLOG ===== -->
         <div class="links-section">
-            <h2 class="links-section-title" data-vi="🌐 Website & Blog" data-en="🌐 Website & Blog">🌐 Website & Blog</h2>
+            <h2 class="links-section-title" data-i18n="links.sec.web">🌐 Website &amp; Blog</h2>
             <div class="links-grid">
 
                 <!-- Website -->
@@ -171,7 +169,7 @@
                     </span>
                     <span class="link-text">
                         <span class="link-text-label">longgilstudio.com</span>
-                        <span class="link-text-sub" data-vi="Trang chủ chính thức" data-en="Official website">Trang chủ chính thức</span>
+                        <span class="link-text-sub" data-i18n="links.official_site">Official website</span>
                     </span>
                     <span class="link-arrow">→</span>
                 </a>
@@ -183,7 +181,7 @@
                     </span>
                     <span class="link-text">
                         <span class="link-text-label">gilongworld.com</span>
-                        <span class="link-text-sub" data-vi="Trang game GilongWorld" data-en="GilongWorld game page">Trang game GilongWorld</span>
+                        <span class="link-text-sub" data-i18n="links.game_page">GilongWorld game page</span>
                     </span>
                     <span class="link-arrow">→</span>
                 </a>
@@ -194,8 +192,8 @@
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
                     </span>
                     <span class="link-text">
-                        <span class="link-text-label">Blog & Devlog</span>
-                        <span class="link-text-sub" data-vi="Nhật ký phát triển game" data-en="Game development journal">Nhật ký phát triển game</span>
+                        <span class="link-text-label">Blog &amp; Devlog</span>
+                        <span class="link-text-sub" data-i18n="links.devlog_sub">Game development journal</span>
                     </span>
                     <span class="link-arrow">→</span>
                 </a>
@@ -205,7 +203,7 @@
 
         <!-- ===== VIDEO & SOCIAL ===== -->
         <div class="links-section">
-            <h2 class="links-section-title" data-vi="📺 Video & Mạng xã hội" data-en="📺 Video & Social">📺 Video & Mạng xã hội</h2>
+            <h2 class="links-section-title" data-i18n="links.sec.social">📺 Video &amp; Social</h2>
             <div class="links-grid">
 
                 <!-- YouTube -->
@@ -227,7 +225,7 @@
                     </span>
                     <span class="link-text">
                         <span class="link-text-label">Discord</span>
-                        <span class="link-text-sub" data-vi="Tham gia cộng đồng" data-en="Join the community">Tham gia cộng đồng</span>
+                        <span class="link-text-sub" data-i18n="links.discord_sub">Join the community</span>
                     </span>
                     <span class="link-arrow">→</span>
                 </a>
@@ -297,7 +295,7 @@
 
         <!-- ===== PROFESSIONAL ===== -->
         <div class="links-section">
-            <h2 class="links-section-title" data-vi="💼 Chuyên nghiệp" data-en="💼 Professional">💼 Chuyên nghiệp</h2>
+            <h2 class="links-section-title" data-i18n="links.sec.pro">💼 Professional</h2>
             <div class="links-grid">
 
                 <!-- LinkedIn -->
@@ -371,7 +369,7 @@
 
         <!-- ===== SUPPORT ===== -->
         <div class="links-section">
-            <h2 class="links-section-title" data-vi="☕ Ủng hộ chúng tôi" data-en="☕ Support Us">☕ Ủng hộ chúng tôi</h2>
+            <h2 class="links-section-title" data-i18n="links.sec.support">☕ Support Us</h2>
             <div class="links-grid">
 
                 <!-- Ko-fi -->
@@ -381,7 +379,7 @@
                     </span>
                     <span class="link-text">
                         <span class="link-text-label">Ko-fi</span>
-                        <span class="link-text-sub" data-vi="Mời chúng tôi một ly cà phê" data-en="Buy us a coffee">Mời chúng tôi một ly cà phê</span>
+                        <span class="link-text-sub" data-i18n="links.kofi_sub">Buy us a coffee</span>
                     </span>
                     <span class="link-arrow">→</span>
                 </a>
@@ -393,7 +391,7 @@
                     </span>
                     <span class="link-text">
                         <span class="link-text-label">Patreon</span>
-                        <span class="link-text-sub" data-vi="Trở thành người ủng hộ" data-en="Become a supporter">Trở thành người ủng hộ</span>
+                        <span class="link-text-sub" data-i18n="links.patreon_sub">Become a supporter</span>
                     </span>
                     <span class="link-arrow">→</span>
                 </a>
@@ -403,41 +401,12 @@
 
         <!-- Footer -->
         <footer class="links-footer">
-            <p>© 2025 Long Gil Studio · <a href="https://longgilstudio.com" data-vi="Quay lại trang chủ" data-en="Back to homepage">Quay lại trang chủ</a></p>
+            <p>© 2025 Long Gil Studio · <a href="https://longgilstudio.com" data-i18n="links.back_home">Back to homepage</a></p>
         </footer>
 
     </div>
 
-    <!-- Language Toggle Script -->
-    <script>
-        let currentLanguage = 'vi';
-
-        function toggleLanguage() {
-            currentLanguage = currentLanguage === 'vi' ? 'en' : 'vi';
-
-            const elements = document.querySelectorAll('[data-vi][data-en]');
-            elements.forEach(element => {
-                const newText = element.getAttribute(`data-${currentLanguage}`);
-                if (newText) {
-                    element.innerHTML = newText;
-                }
-            });
-
-            const toggleBtn = document.getElementById('langToggle');
-            if (toggleBtn) {
-                toggleBtn.innerHTML = currentLanguage === 'vi' ? '🌐 VI' : '🌐 EN';
-            }
-
-            localStorage.setItem('preferredLanguage', currentLanguage);
-        }
-
-        (function () {
-            const savedLanguage = localStorage.getItem('preferredLanguage') || 'en';
-            if (savedLanguage !== currentLanguage) {
-                toggleLanguage();
-            }
-        })();
-    </script>
+    <script src="assets/js/lgs-i18n.js" defer></script>
 </body>
 
 </html>

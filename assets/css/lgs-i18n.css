@@ -1,0 +1,235 @@
+/* ==========================================================================
+   Long Gil Studio — 15-Language Switcher & Multi-Script Layout Styles
+   Mirrors devlog.longgilstudio.com switcher UX within #050a30 / cyan theme
+   ========================================================================== */
+
+.lgs-lang-switcher {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 3px;
+    border-radius: 999px;
+    background: rgba(5, 10, 48, 0.78);
+    border: 1px solid rgba(90, 163, 240, 0.42);
+    box-shadow: 0 2px 10px rgba(2, 5, 26, 0.48);
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.lgs-lang-dropdown-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    border: 1px solid rgba(138, 180, 248, 0.45);
+    background: linear-gradient(135deg, #2b59a2 0%, #3b76d4 100%);
+    color: #ffffff !important;
+    font-family: 'Exo 2', 'Segoe UI', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 1.1;
+    cursor: pointer;
+    white-space: nowrap;
+    text-decoration: none !important;
+    transition: background 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+}
+
+.lgs-lang-dropdown-btn:hover,
+.lgs-lang-dropdown-btn:focus-visible,
+.lgs-lang-switcher.is-open .lgs-lang-dropdown-btn {
+    background: linear-gradient(135deg, #3569bd 0%, #4c8bf5 100%);
+    border-color: #8bf3ff;
+    box-shadow: 0 0 12px rgba(67, 231, 255, 0.48);
+    outline: none;
+}
+
+.lgs-lang-trigger-flag {
+    font-size: 12px;
+    line-height: 1;
+}
+
+.lgs-lang-trigger-label {
+    letter-spacing: 0.3px;
+}
+
+.lgs-lang-caret {
+    display: inline-block;
+    font-size: 10px;
+    opacity: 0.92;
+    transition: transform 0.18s ease;
+}
+
+.lgs-lang-switcher.is-open .lgs-lang-caret {
+    transform: rotate(180deg);
+}
+
+.lgs-lang-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 7px);
+    right: 0;
+    min-width: 234px;
+    max-height: 360px;
+    overflow-y: auto;
+    padding: 6px;
+    border-radius: 12px;
+    background: #141824;
+    border: 1px solid rgba(90, 163, 240, 0.36);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.72), 0 0 18px rgba(13, 202, 240, 0.12);
+    z-index: 1080;
+    display: none;
+    flex-direction: column;
+    gap: 2px;
+    color-scheme: dark;
+}
+
+.lgs-lang-switcher.is-open .lgs-lang-dropdown-menu {
+    display: flex;
+}
+
+.lgs-lang-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    padding: 7px 10px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #c9d1d9;
+    font-family: 'Exo 2', 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Microsoft JhengHei', 'Malgun Gothic', 'Hiragino Sans', 'Yu Gothic', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.25;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.lgs-lang-option:hover,
+.lgs-lang-option:focus-visible {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    outline: none;
+}
+
+.lgs-lang-option.is-active {
+    background: rgba(59, 130, 246, 0.22);
+    color: #8ab4f8;
+    font-weight: 700;
+}
+
+.lgs-lang-option-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.lgs-lang-option-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.lgs-lang-option-code {
+    font-size: 11px;
+    font-weight: 700;
+    opacity: 0.72;
+    flex-shrink: 0;
+}
+
+.lgs-lang-option.is-active .lgs-lang-option-code {
+    opacity: 1;
+    color: #8ab4f8;
+}
+
+/* Links.html top-right mount */
+.links-lang-slot {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 50;
+}
+
+/* Prevent navbar wrapping or card clipping on verbose languages (DE, RU, PL, FR, ES) */
+.portfolio-navbar .navbar-nav .nav-link {
+    white-space: nowrap;
+}
+
+@media (min-width: 992px) and (max-width: 1399.98px) {
+    .portfolio-navbar .navbar-nav .nav-item {
+        padding-right: 0.35rem !important;
+    }
+
+    .portfolio-navbar .navbar-nav .nav-link {
+        padding-left: 0.72rem !important;
+        padding-right: 0.72rem !important;
+        font-size: 15.5px !important;
+    }
+}
+
+.photo-details .project-description {
+    height: auto !important;
+    min-height: 180px;
+}
+
+/* Multi-script font fallback for Cyrillic, Korean, Japanese & Chinese */
+:root:lang(ru) h1,
+:root:lang(ru) h2,
+:root:lang(ru) h3,
+:root:lang(ru) .nav-link,
+:root:lang(ru) .btn,
+:root:lang(ko) h1,
+:root:lang(ko) h2,
+:root:lang(ko) h3,
+:root:lang(ko) .nav-link,
+:root:lang(ko) .btn,
+:root:lang(ja) h1,
+:root:lang(ja) h2,
+:root:lang(ja) h3,
+:root:lang(ja) .nav-link,
+:root:lang(ja) .btn,
+:root:lang(zh-CN) h1,
+:root:lang(zh-CN) h2,
+:root:lang(zh-CN) h3,
+:root:lang(zh-CN) .nav-link,
+:root:lang(zh-CN) .btn,
+:root:lang(zh-TW) h1,
+:root:lang(zh-TW) h2,
+:root:lang(zh-TW) h3,
+:root:lang(zh-TW) .nav-link,
+:root:lang(zh-TW) .btn {
+    font-family: 'Exo 2', 'Segoe UI', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', 'Malgun Gothic', 'PingFang SC', 'Microsoft YaHei', 'PingFang TC', 'Microsoft JhengHei', sans-serif !important;
+}
+
+@media (max-width: 576px) {
+    .lgs-lang-switcher {
+        padding: 2px;
+    }
+
+    .lgs-lang-dropdown-btn {
+        padding: 4px 8px;
+        font-size: 11px;
+        gap: 4px;
+    }
+
+    .lgs-lang-dropdown-menu {
+        min-width: 220px;
+        max-width: calc(100vw - 24px);
+    }
+
+    .links-lang-slot {
+        top: 14px;
+        right: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lgs-lang-dropdown-btn,
+    .lgs-lang-caret,
+    .lgs-lang-option {
+        transition: none;
+    }
+}
