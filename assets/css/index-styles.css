@@ -444,3 +444,417 @@
     content-visibility: auto;
     contain-intrinsic-size: 0 320px;
 }
+
+/* ==========================================================================
+   Unified Fixed Header, Promo Banner & Steam Wishlist CTA
+   ========================================================================== */
+
+.lgs-fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1030;
+    display: flex;
+    flex-direction: column;
+}
+
+.lgs-fixed-header .portfolio-navbar {
+    position: relative;
+}
+
+.lgs-promo-banner {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(90deg, #02051a 0%, #0a1f5c 50%, #02051a 100%);
+    border-bottom: 1px solid rgba(67, 231, 255, 0.38);
+    box-shadow: 0 2px 12px rgba(2, 5, 26, 0.75);
+    color: #f8f9fa;
+    font-family: 'Exo 2', sans-serif;
+    font-size: 13.5px;
+    line-height: 1.3;
+    padding: 6px 12px;
+}
+
+.lgs-promo-banner[hidden] {
+    display: none !important;
+}
+
+.lgs-promo-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding-right: 30px;
+    min-height: 26px;
+}
+
+.lgs-promo-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-family: Alatsi, sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #ffc107;
+    background: rgba(255, 193, 7, 0.12);
+    border: 1px solid rgba(255, 193, 7, 0.45);
+    border-radius: 999px;
+    padding: 2px 9px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.lgs-promo-text {
+    color: #e9f6ff;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.lgs-banner-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: Alatsi, sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 4px 13px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #0d2b52 0%, #19538c 55%, #1ca7ab 100%);
+    border: 1px solid #43e7ff;
+    box-shadow: 0 0 12px rgba(67, 231, 255, 0.4);
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+}
+
+.lgs-banner-cta:hover,
+.lgs-banner-cta:focus-visible {
+    color: #ffffff;
+    text-decoration: none;
+    background: linear-gradient(135deg, #123a6d 0%, #1f67ad 55%, #23c4c9 100%);
+    border-color: #9bf6ff;
+    box-shadow: 0 0 18px rgba(67, 231, 255, 0.78);
+    transform: translateY(-1px);
+    outline: none;
+}
+
+.lgs-promo-close {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: rgba(248, 249, 250, 0.72);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    line-height: 1;
+    padding: 0;
+    cursor: pointer;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.lgs-promo-close:hover,
+.lgs-promo-close:focus-visible {
+    color: #ffffff;
+    background: rgba(67, 231, 255, 0.14);
+    border-color: rgba(67, 231, 255, 0.4);
+    outline: none;
+}
+
+/* Header height offset compensation */
+.lgs-fixed-header + main.page {
+    padding-top: calc(var(--lgs-header-offset, 80px) + 12px);
+}
+
+main.lgs-doc-main {
+    padding-top: calc(var(--lgs-header-offset, 78px) + 20px) !important;
+    padding-bottom: 60px;
+    max-width: 980px;
+}
+
+@media (min-width: 576px) {
+    .lgs-fixed-header + main.page {
+        padding-top: calc(var(--lgs-header-offset, 96px) + 14px);
+    }
+}
+
+@media (min-width: 992px) {
+    .lgs-fixed-header + main.page {
+        padding-top: calc(var(--lgs-header-offset, 116px) + 14px);
+    }
+
+    main.lgs-doc-main {
+        padding-top: calc(var(--lgs-header-offset, 118px) + 22px) !important;
+    }
+}
+
+/* Primary Steam Wishlist CTA (avoids .btn:hover !important conflict) */
+.lgs-steam-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    font-family: Alatsi, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.35px;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 9px 22px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #091e3a 0%, #144272 52%, #1b6ca8 100%);
+    border: 2px solid #43e7ff;
+    box-shadow: 0 0 18px rgba(67, 231, 255, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    white-space: nowrap;
+}
+
+.lgs-steam-cta:hover,
+.lgs-steam-cta:focus-visible {
+    color: #ffffff;
+    text-decoration: none;
+    background: linear-gradient(135deg, #0f2c59 0%, #1b5a96 50%, #1ca7ab 100%);
+    border-color: #8bf3ff;
+    box-shadow: 0 0 26px rgba(67, 231, 255, 0.82), 0 4px 12px rgba(5, 10, 48, 0.6);
+    transform: translateY(-2px);
+    outline: none;
+}
+
+.lgs-steam-cta:active {
+    transform: translateY(0);
+}
+
+.lgs-steam-cta .lgs-star-icon {
+    color: #ffc107;
+    filter: drop-shadow(0 0 5px rgba(255, 193, 7, 0.65));
+    flex-shrink: 0;
+}
+
+.lgs-steam-cta .lgs-steam-icon,
+.lgs-banner-cta .lgs-steam-icon {
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+/* Homepage Featured GilongWorld Showcase Card */
+.lgs-showcase-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 2px solid var(--bs-cyan);
+    border-radius: 10px;
+    overflow: hidden;
+    background: #050a30;
+    box-shadow: 0px 0px 10px 7px #050a30;
+}
+
+.lgs-showcase-media {
+    display: block;
+    flex: 1 1 auto;
+    overflow: hidden;
+    min-height: 280px;
+}
+
+.lgs-showcase-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease;
+    display: block;
+}
+
+.lgs-showcase-media:hover img {
+    transform: scale(1.025);
+}
+
+.lgs-showcase-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 18px;
+    background: linear-gradient(180deg, rgba(5, 10, 48, 0.94) 0%, #030722 100%);
+    border-top: 1px solid rgba(67, 231, 255, 0.4);
+}
+
+.lgs-showcase-meta h3 {
+    font-family: Alatsi, sans-serif;
+    font-size: 1.25rem;
+    color: var(--bs-yellow);
+    margin: 0 0 2px 0;
+    text-shadow: 0 0 10px var(--bs-primary);
+}
+
+.lgs-showcase-meta p {
+    font-family: 'Exo 2', sans-serif;
+    font-size: 0.9rem;
+    color: var(--bs-gray-300);
+    margin: 0;
+}
+
+/* Developer & Docs Callout Card */
+.lgs-dev-callout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 22px;
+    background: linear-gradient(135deg, rgba(13, 202, 240, 0.08) 0%, rgba(30, 60, 114, 0.26) 100%);
+    border: 1px solid rgba(67, 231, 255, 0.65);
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(13, 202, 240, 0.12);
+}
+
+.lgs-dev-callout-copy {
+    flex: 1 1 320px;
+    min-width: 0;
+}
+
+.lgs-dev-callout-tag {
+    display: inline-block;
+    font-family: Alatsi, sans-serif;
+    font-size: 11.5px;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+    color: #ffc107;
+    margin-bottom: 4px;
+}
+
+.lgs-dev-callout-title {
+    font-family: Alatsi, sans-serif;
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin: 0 0 4px 0;
+}
+
+.lgs-dev-callout-desc {
+    font-size: 0.95rem;
+    color: var(--bs-gray-300);
+    margin: 0;
+}
+
+.lgs-dev-callout-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.lgs-secondary-pill {
+    font-family: Alatsi, sans-serif;
+    font-size: 14.5px;
+    color: #e9f6ff;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 25px;
+    background: rgba(30, 60, 114, 0.45);
+    border: 1px solid #4a90e2;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.lgs-secondary-pill:hover,
+.lgs-secondary-pill:focus-visible {
+    color: #ffffff;
+    text-decoration: none;
+    background: rgba(42, 82, 152, 0.72);
+    border-color: #6cb4ff;
+    box-shadow: 0 0 14px rgba(74, 144, 226, 0.45);
+    transform: translateY(-1px);
+    outline: none;
+}
+
+/* Mobile overflow fix for inline code & URLs on /developers and /docs */
+.lgs-doc-main code {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.lgs-doc-main pre code {
+    overflow-wrap: normal;
+    word-break: normal;
+}
+
+/* Mobile collapsible menu backdrop inside fixed header */
+@media (max-width: 991.98px) {
+    .lgs-fixed-header .navbar-collapse {
+        background: rgba(5, 10, 48, 0.96);
+        border: 1px solid rgba(67, 231, 255, 0.25);
+        margin-top: 6px;
+        padding: 8px 12px;
+        border-radius: 8px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .lgs-promo-text {
+        display: none;
+    }
+
+    .lgs-promo-inner {
+        justify-content: center;
+        gap: 8px;
+        padding-right: 26px;
+    }
+}
+
+@media (max-width: 576px) {
+    .lgs-steam-cta {
+        font-size: 14.5px;
+        padding: 8px 18px;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .lgs-dev-callout {
+        padding: 16px;
+    }
+
+    .lgs-showcase-bar {
+        padding: 12px 14px;
+    }
+}
+
+@media (max-width: 370px) {
+    .lgs-promo-badge {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lgs-banner-cta,
+    .lgs-promo-close,
+    .lgs-steam-cta,
+    .lgs-showcase-media img,
+    .lgs-secondary-pill {
+        transition: none;
+    }
+
+    .lgs-banner-cta:hover,
+    .lgs-steam-cta:hover,
+    .lgs-showcase-media:hover img,
+    .lgs-secondary-pill:hover {
+        transform: none;
+    }
+}

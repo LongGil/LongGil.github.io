@@ -138,47 +138,67 @@
 </head>
 
 <body style="background: var(--bs-body-color);">
-    <nav class="navbar navbar-dark navbar-expand-lg fixed-top bg-white portfolio-navbar gradient"
-        style="background: url(&quot;assets/img/nature/Banner%20(3).svg&quot;);box-shadow: 0px 0px 10px 7px #050a30;">
-        <div class="container">
-            <a class="navbar-brand logo" href="index.html">
-                <img src="assets/img/nature/LGSTUDIO2_sim_870x100.webp" alt="Long Gil Studio" class="brand-logo" width="296" height="34" decoding="async">
-            </a>
-            <div class="d-flex align-items-center d-lg-none">
-                <button class="btn language-toggle me-2" onclick="toggleLanguage()" id="langToggleMobile">
-                    🌐 VI
-                </button>
-                <button data-bs-toggle="collapse" class="navbar-toggler collapsed" data-bs-target="#navbarNav"><span
-                        class="visually-hidden">Toggle navigation</span><span
-                        class="navbar-toggler-icon"></span></button>
+    <header class="lgs-fixed-header fixed-top" id="lgsFixedHeader">
+        <div class="lgs-promo-banner" id="lgsPromoBanner" role="region" aria-label="GilongWorld Steam Announcement">
+            <div class="lgs-promo-inner">
+                <span class="lgs-promo-badge">★ STEAM</span>
+                <span class="lgs-promo-text"
+                    data-vi="GilongWorld — Game Hành động Nhập vai Sci-Fi Việt Nam đã có mặt trên Steam!"
+                    data-en="GilongWorld — Our homegrown Sci-Fi Action RPG is officially on Steam!">GilongWorld — Game Hành động Nhập vai Sci-Fi Việt Nam đã có mặt trên Steam!</span>
+                <a class="lgs-banner-cta"
+                    href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=top_banner&amp;utm_campaign=steam_wishlist"
+                    target="_blank" rel="noopener noreferrer">
+                    <svg class="lgs-steam-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M.329 10.333A8.01 8.01 0 0 0 7.99 16C12.414 16 16 12.418 16 8s-3.586-8-8.009-8A8.006 8.006 0 0 0 0 7.468l.003.006 4.304 1.769A2.2 2.2 0 0 1 5.62 8.88l1.96-2.844-.001-.04a3.046 3.046 0 0 1 3.042-3.043 3.046 3.046 0 0 1 3.042 3.043 3.047 3.047 0 0 1-3.111 3.044l-2.804 2a2.223 2.223 0 0 1-3.075 2.11 2.22 2.22 0 0 1-1.312-1.568L.33 10.333Z"/>
+                        <path d="M4.868 12.683a1.715 1.715 0 0 0 1.318-3.165 1.7 1.7 0 0 0-1.263-.02l1.023.424a1.261 1.261 0 1 1-.97 2.33l-.99-.41a1.7 1.7 0 0 0 .882.84Zm3.726-6.687a2.03 2.03 0 0 0 2.027 2.029 2.03 2.03 0 0 0 2.027-2.029 2.03 2.03 0 0 0-2.027-2.027 2.03 2.03 0 0 0-2.027 2.027m2.03-1.527a1.524 1.524 0 1 1-.002 3.048 1.524 1.524 0 0 1 .002-3.048"/>
+                    </svg>
+                    <span>Wishlist GilongWorld on Steam →</span>
+                </a>
             </div>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link active" href="index.html"
-                            style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
-                    <li class="nav-item"><a class="nav-link" href="https://gilongworld.com/"
-                            style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="GilongWorld" data-en="GilongWorld">GilongWorld</a></li>
-                    <li class="nav-item d-none"><a class="nav-link" href="cv.html"
-                            style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Giới thiệu" data-en="About me">Giới thiệu</a></li>
-                    <li class="nav-item"><a class="nav-link" href="https://devlog.longgilstudio.com" target="_blank"
-                            style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Nhật ký" data-en="Blog">Nhật ký</a></li>
-                    <li class="nav-item"><a class="nav-link" href="hire-me.html"
-                            style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
-                            data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
-                </ul>
-                <!-- Desktop language toggle - outside of mobile collapse menu -->
-                <div class="d-none d-lg-block ms-3">
-                    <button class="btn language-toggle" onclick="toggleLanguage()" id="langToggleDesktop">
+            <button type="button" class="lgs-promo-close" id="lgsPromoClose" aria-label="Dismiss announcement" onclick="dismissPromoBanner()">&times;</button>
+        </div>
+        <nav class="navbar navbar-dark navbar-expand-lg bg-white portfolio-navbar gradient"
+            style="background: url(&quot;assets/img/nature/Banner%20(3).svg&quot;);box-shadow: 0px 0px 10px 7px #050a30;">
+            <div class="container">
+                <a class="navbar-brand logo" href="index.html">
+                    <img src="assets/img/nature/LGSTUDIO2_sim_870x100.webp" alt="Long Gil Studio" class="brand-logo" width="296" height="34" decoding="async">
+                </a>
+                <div class="d-flex align-items-center d-lg-none">
+                    <button class="btn language-toggle me-2" type="button" onclick="toggleLanguage()" id="langToggleMobile">
                         🌐 VI
                     </button>
+                    <button data-bs-toggle="collapse" class="navbar-toggler collapsed" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span
+                            class="visually-hidden">Toggle navigation</span><span
+                            class="navbar-toggler-icon"></span></button>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html"
+                                style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
+                                data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="https://gilongworld.com/"
+                                style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
+                                data-vi="GilongWorld" data-en="GilongWorld">GilongWorld</a></li>
+                        <li class="nav-item d-none"><a class="nav-link" href="cv.html"
+                                style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
+                                data-vi="Giới thiệu" data-en="About me">Giới thiệu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="https://devlog.longgilstudio.com" target="_blank"
+                                style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
+                                data-vi="Nhật ký" data-en="Blog">Nhật ký</a></li>
+                        <li class="nav-item"><a class="nav-link" href="hire-me.html"
+                                style="font-weight: bold;font-family: Alatsi, sans-serif;text-shadow: 0px 0px 10px var(--bs-cyan);"
+                                data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
+                    </ul>
+                    <!-- Desktop language toggle - outside of mobile collapse menu -->
+                    <div class="d-none d-lg-block ms-3">
+                        <button class="btn language-toggle" type="button" onclick="toggleLanguage()" id="langToggleDesktop">
+                            🌐 VI
+                        </button>
+                    </div>
                 </div>
             </div>
-        </div>
-    </nav>
+        </nav>
+    </header>
     <main class="page lanidng-page">
         <h1 class="visually-hidden" data-vi="Long Gil Studio — Nhà phát triển Game AAA Indie tại Việt Nam" data-en="Long Gil Studio — AAA Indie Game Developer from Vietnam">Long Gil Studio — AAA Indie Game Developer from Vietnam</h1>
         <section class="portfolio-block block-intro" style="margin-top: 0px;padding-top: 0px;">
@@ -192,7 +212,19 @@
                         data-en="Welcome to Long Gil Studio! Founded with the ambition to blend AAA quality with indie creativity — 'AAA Indie Game.'">
                         Chào mừng đến với Long Gil Studio! Nơi kết hợp chất lượng AAA với sự sáng tạo indie — 'Game AAA
                         Indie'.</p>
-                    <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+                    <div style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; align-items: center;">
+                        <a class="lgs-steam-cta"
+                            href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=hero_cta&amp;utm_campaign=steam_wishlist"
+                            target="_blank" rel="noopener noreferrer">
+                            <svg class="lgs-steam-icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                                <path d="M.329 10.333A8.01 8.01 0 0 0 7.99 16C12.414 16 16 12.418 16 8s-3.586-8-8.009-8A8.006 8.006 0 0 0 0 7.468l.003.006 4.304 1.769A2.2 2.2 0 0 1 5.62 8.88l1.96-2.844-.001-.04a3.046 3.046 0 0 1 3.042-3.043 3.046 3.046 0 0 1 3.042 3.043 3.047 3.047 0 0 1-3.111 3.044l-2.804 2a2.223 2.223 0 0 1-3.075 2.11 2.22 2.22 0 0 1-1.312-1.568L.33 10.333Z"/>
+                                <path d="M4.868 12.683a1.715 1.715 0 0 0 1.318-3.165 1.7 1.7 0 0 0-1.263-.02l1.023.424a1.261 1.261 0 1 1-.97 2.33l-.99-.41a1.7 1.7 0 0 0 .882.84Zm3.726-6.687a2.03 2.03 0 0 0 2.027 2.029 2.03 2.03 0 0 0 2.027-2.029 2.03 2.03 0 0 0-2.027-2.027 2.03 2.03 0 0 0-2.027 2.027m2.03-1.527a1.524 1.524 0 1 1-.002 3.048 1.524 1.524 0 0 1 .002-3.048"/>
+                            </svg>
+                            <svg class="lgs-star-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                                <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                            </svg>
+                            <span>Wishlist GilongWorld on Steam</span>
+                        </a>
                         <a class="btn" role="button" href="https://gilongworld.com/"
                             style="font-family: Alatsi, sans-serif;background: linear-gradient(135deg, #1e3c72, #2a5298);color: white;border: 2px solid #4a90e2;box-shadow: 0px 0px 15px rgba(74, 144, 226, 0.5);text-shadow: 0px 0px 5px rgba(0,0,0,0.3);transition: all 0.3s ease;padding: 8px 24px;font-size: 16px;font-weight: 500;border-radius: 25px;min-width: auto;"
                             data-vi="GilongWorld" data-en="GilongWorld">GilongWorld</a>
@@ -204,24 +236,40 @@
             </div>
             <div class="container py-4 py-xl-5">
                 <div class="row row-cols-1 row-cols-md-2">
-                    <div class="col">
+                    <div class="col mb-3 mb-md-0">
                         <div class="visually-hidden">
                             <h2>GilongWorld — Sci-Fi Action RPG</h2>
                             <p>GilongWorld is an upcoming homegrown Sci-Fi Action RPG developed in Vietnam by Long Gil Studio. Players master the art of alchemy and potion crafting, tame mysterious creatures, build sci-fi bases, and survive in a dangerous, immersive world on Windows PC (Steam).</p>
                             <p>Developer Portal &amp; Public API Documentation: <a href="/developers">Developer Portal (/developers)</a> | <a href="/docs">API Documentation (/docs)</a> | <a href="/api">REST API v1 (/api)</a> | <a href="/openapi.json">OpenAPI 3.1 Spec (/openapi.json)</a> | <a href="/AGENTS.md">Agent Instructions (/AGENTS.md)</a>. Official CLI Tool: <code>npx @longgilstudio/cli info</code>, <code>npm install -g @longgilstudio/cli</code>, <code>pip install longgilstudio</code>, <code>brew install longgilstudio/tap/lgs</code>.</p>
                         </div>
-                        <a href="https://gilongworld.com" target="_blank" title="Go to GilongWorld.com">
-                            <picture>
-                                <source media="(max-width: 767px)" srcset="assets/img/nature/Vertical_Capsule_748x896.webp">
-                                <source media="(min-width: 768px)" srcset="assets/img/nature/Screenshot20250421.webp">
-                                <img class="rounded w-100 h-100 fit-cover"
-                                    style="min-height: 300px;box-shadow: 0px 0px 10px 7px #050a30; border: 2px solid var(--bs-cyan); transition: transform 0.3s;"
-                                    src="assets/img/nature/Screenshot20250421.webp" alt="GilongWorld Game Screenshot"
-                                    width="1920" height="1200" fetchpriority="high" decoding="async"
-                                    onmouseover="this.style.transform='scale(1.02)'"
-                                    onmouseout="this.style.transform='scale(1)'">
-                            </picture>
-                        </a>
+                        <div class="lgs-showcase-card">
+                            <a class="lgs-showcase-media" href="https://gilongworld.com" target="_blank" rel="noopener noreferrer" title="Go to GilongWorld.com">
+                                <picture>
+                                    <source media="(max-width: 767px)" srcset="assets/img/nature/Vertical_Capsule_748x896.webp">
+                                    <source media="(min-width: 768px)" srcset="assets/img/nature/Screenshot20250421.webp">
+                                    <img src="assets/img/nature/Screenshot20250421.webp" alt="GilongWorld Game Screenshot"
+                                        width="1920" height="1200" fetchpriority="high" decoding="async">
+                                </picture>
+                            </a>
+                            <div class="lgs-showcase-bar">
+                                <div class="lgs-showcase-meta">
+                                    <h3>GilongWorld</h3>
+                                    <p data-vi="Game Hành động Nhập vai Sci-Fi • Windows PC" data-en="Sci-Fi Action RPG • Windows PC">Game Hành động Nhập vai Sci-Fi • Windows PC</p>
+                                </div>
+                                <a class="lgs-steam-cta"
+                                    href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=showcase_card&amp;utm_campaign=steam_wishlist"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <svg class="lgs-steam-icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                                        <path d="M.329 10.333A8.01 8.01 0 0 0 7.99 16C12.414 16 16 12.418 16 8s-3.586-8-8.009-8A8.006 8.006 0 0 0 0 7.468l.003.006 4.304 1.769A2.2 2.2 0 0 1 5.62 8.88l1.96-2.844-.001-.04a3.046 3.046 0 0 1 3.042-3.043 3.046 3.046 0 0 1 3.042 3.043 3.047 3.047 0 0 1-3.111 3.044l-2.804 2a2.223 2.223 0 0 1-3.075 2.11 2.22 2.22 0 0 1-1.312-1.568L.33 10.333Z"/>
+                                        <path d="M4.868 12.683a1.715 1.715 0 0 0 1.318-3.165 1.7 1.7 0 0 0-1.263-.02l1.023.424a1.261 1.261 0 1 1-.97 2.33l-.99-.41a1.7 1.7 0 0 0 .882.84Zm3.726-6.687a2.03 2.03 0 0 0 2.027 2.029 2.03 2.03 0 0 0 2.027-2.029 2.03 2.03 0 0 0-2.027-2.027 2.03 2.03 0 0 0-2.027 2.027m2.03-1.527a1.524 1.524 0 1 1-.002 3.048 1.524 1.524 0 0 1 .002-3.048"/>
+                                    </svg>
+                                    <svg class="lgs-star-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                    </svg>
+                                    <span>Wishlist GilongWorld on Steam</span>
+                                </a>
+                            </div>
+                        </div>
                     </div>
                     <div class="col d-flex flex-column justify-content-center p-4">
                         <div class="photo-card" style="margin-bottom: 10px;box-shadow: 0px 0px 10px 7px #050a30;">
@@ -439,6 +487,41 @@
             if (savedLanguage !== currentLanguage) {
                 toggleLanguage();
             }
+        })();
+
+        const BANNER_DISMISSED_KEY = 'lgs_steam_banner_dismissed_v1';
+
+        function syncHeaderOffset() {
+            const header = document.getElementById('lgsFixedHeader');
+            if (!header) return;
+            let height = header.offsetHeight;
+            const navCollapse = document.getElementById('navbarNav');
+            if (navCollapse && window.innerWidth < 992 && (navCollapse.classList.contains('show') || navCollapse.classList.contains('collapsing'))) {
+                height -= navCollapse.offsetHeight;
+            }
+            document.documentElement.style.setProperty('--lgs-header-offset', Math.max(0, Math.round(height)) + 'px');
+        }
+
+        function dismissPromoBanner() {
+            const banner = document.getElementById('lgsPromoBanner');
+            if (banner) banner.hidden = true;
+            try { sessionStorage.setItem(BANNER_DISMISSED_KEY, '1'); } catch (e) {}
+            syncHeaderOffset();
+        }
+
+        (function initHeaderBanner() {
+            const banner = document.getElementById('lgsPromoBanner');
+            try {
+                if (banner && sessionStorage.getItem(BANNER_DISMISSED_KEY) === '1') {
+                    banner.hidden = true;
+                }
+            } catch (e) {}
+            syncHeaderOffset();
+            const header = document.getElementById('lgsFixedHeader');
+            if (header && typeof ResizeObserver !== 'undefined') {
+                new ResizeObserver(syncHeaderOffset).observe(header);
+            }
+            window.addEventListener('resize', syncHeaderOffset);
         })();
     </script>
 </body>

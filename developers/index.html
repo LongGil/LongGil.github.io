@@ -23,31 +23,74 @@
 </head>
 
 <body style="background: #050a30; color: #f8f9fa; font-family: 'Exo 2', sans-serif;">
-    <nav class="navbar navbar-dark navbar-expand-lg fixed-top bg-white portfolio-navbar gradient"
-        style="background: url(&quot;/assets/img/nature/Banner%20(3).svg&quot;);box-shadow: 0px 0px 10px 7px #050a30;">
-        <div class="container">
-            <a class="navbar-brand logo" href="/index.html">
-                <img src="/assets/img/nature/LGSTUDIO2_sim_870x100.webp" alt="Long Gil Studio" class="brand-logo" width="296" height="34" decoding="async">
-            </a>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="/index.html" style="font-weight: bold;font-family: Alatsi, sans-serif;">Home</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="/developers" style="font-weight: bold;font-family: Alatsi, sans-serif;">Developers</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/docs" style="font-weight: bold;font-family: Alatsi, sans-serif;">API Docs</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/openapi.json" style="font-weight: bold;font-family: Alatsi, sans-serif;">OpenAPI</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/llms.txt" style="font-weight: bold;font-family: Alatsi, sans-serif;">llms.txt</a></li>
-                </ul>
+    <header class="lgs-fixed-header fixed-top" id="lgsFixedHeader">
+        <div class="lgs-promo-banner" id="lgsPromoBanner" role="region" aria-label="GilongWorld Steam Announcement">
+            <div class="lgs-promo-inner">
+                <span class="lgs-promo-badge">★ STEAM</span>
+                <span class="lgs-promo-text">GilongWorld (Steam App ID: 4615990) — Our homegrown Sci-Fi Action RPG is officially on Steam!</span>
+                <a class="lgs-banner-cta"
+                    href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=developers_banner&amp;utm_campaign=steam_wishlist"
+                    target="_blank" rel="noopener noreferrer">
+                    <svg class="lgs-steam-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M.329 10.333A8.01 8.01 0 0 0 7.99 16C12.414 16 16 12.418 16 8s-3.586-8-8.009-8A8.006 8.006 0 0 0 0 7.468l.003.006 4.304 1.769A2.2 2.2 0 0 1 5.62 8.88l1.96-2.844-.001-.04a3.046 3.046 0 0 1 3.042-3.043 3.046 3.046 0 0 1 3.042 3.043 3.047 3.047 0 0 1-3.111 3.044l-2.804 2a2.223 2.223 0 0 1-3.075 2.11 2.22 2.22 0 0 1-1.312-1.568L.33 10.333Z"/>
+                        <path d="M4.868 12.683a1.715 1.715 0 0 0 1.318-3.165 1.7 1.7 0 0 0-1.263-.02l1.023.424a1.261 1.261 0 1 1-.97 2.33l-.99-.41a1.7 1.7 0 0 0 .882.84Zm3.726-6.687a2.03 2.03 0 0 0 2.027 2.029 2.03 2.03 0 0 0 2.027-2.029 2.03 2.03 0 0 0-2.027-2.027 2.03 2.03 0 0 0-2.027 2.027m2.03-1.527a1.524 1.524 0 1 1-.002 3.048 1.524 1.524 0 0 1 .002-3.048"/>
+                    </svg>
+                    <span>Wishlist GilongWorld on Steam →</span>
+                </a>
             </div>
+            <button type="button" class="lgs-promo-close" id="lgsPromoClose" aria-label="Dismiss announcement" onclick="dismissPromoBanner()">&times;</button>
         </div>
-    </nav>
+        <nav class="navbar navbar-dark navbar-expand-lg bg-white portfolio-navbar gradient"
+            style="background: url(&quot;/assets/img/nature/Banner%20(3).svg&quot;);box-shadow: 0px 0px 10px 7px #050a30;">
+            <div class="container">
+                <a class="navbar-brand logo" href="/index.html">
+                    <img src="/assets/img/nature/LGSTUDIO2_sim_870x100.webp" alt="Long Gil Studio" class="brand-logo" width="296" height="34" decoding="async">
+                </a>
+                <button data-bs-toggle="collapse" class="navbar-toggler collapsed d-lg-none" type="button" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="/index.html" style="font-weight: bold;font-family: Alatsi, sans-serif;">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="/developers" style="font-weight: bold;font-family: Alatsi, sans-serif;">Developers</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/docs" style="font-weight: bold;font-family: Alatsi, sans-serif;">API Docs</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/openapi.json" style="font-weight: bold;font-family: Alatsi, sans-serif;">OpenAPI</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/llms.txt" style="font-weight: bold;font-family: Alatsi, sans-serif;">llms.txt</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-    <main class="container" style="padding-top: 100px; padding-bottom: 60px; max-width: 980px;">
-        <header class="mb-5">
+    <main class="container lgs-doc-main">
+        <header class="mb-4">
             <h1 style="font-family: Alatsi, sans-serif; color: var(--bs-cyan);">Long Gil Studio Developer Portal &amp; Agent Hub</h1>
             <p style="font-size: 1.15rem; color: var(--bs-gray-300);">
                 Welcome to the official Developer Portal for <strong>Long Gil Studio</strong>. Integrate AI agents, scripts, and developer tools with our REST API v1, OpenAPI 3.1 specification, interactive sandbox environment, and official CLI tool.
             </p>
         </header>
+
+        <section class="lgs-dev-callout mb-5" aria-label="Featured Project GilongWorld">
+            <div class="lgs-dev-callout-copy">
+                <span class="lgs-dev-callout-tag">★ Flagship Title • Steam App ID 4615990</span>
+                <h2 class="lgs-dev-callout-title">GilongWorld — Homegrown Sci-Fi Action RPG</h2>
+                <p class="lgs-dev-callout-desc">Built by Long Gil Studio in Vietnam. Support our Triple-I indie journey on Windows PC (Steam) or query live metadata via <code>GET /v1/projects.json</code>.</p>
+            </div>
+            <div class="lgs-dev-callout-actions">
+                <a class="lgs-steam-cta"
+                    href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=developers_cta&amp;utm_campaign=steam_wishlist"
+                    target="_blank" rel="noopener noreferrer">
+                    <svg class="lgs-steam-icon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M.329 10.333A8.01 8.01 0 0 0 7.99 16C12.414 16 16 12.418 16 8s-3.586-8-8.009-8A8.006 8.006 0 0 0 0 7.468l.003.006 4.304 1.769A2.2 2.2 0 0 1 5.62 8.88l1.96-2.844-.001-.04a3.046 3.046 0 0 1 3.042-3.043 3.046 3.046 0 0 1 3.042 3.043 3.047 3.047 0 0 1-3.111 3.044l-2.804 2a2.223 2.223 0 0 1-3.075 2.11 2.22 2.22 0 0 1-1.312-1.568L.33 10.333Z"/>
+                        <path d="M4.868 12.683a1.715 1.715 0 0 0 1.318-3.165 1.7 1.7 0 0 0-1.263-.02l1.023.424a1.261 1.261 0 1 1-.97 2.33l-.99-.41a1.7 1.7 0 0 0 .882.84Zm3.726-6.687a2.03 2.03 0 0 0 2.027 2.029 2.03 2.03 0 0 0 2.027-2.029 2.03 2.03 0 0 0-2.027-2.027 2.03 2.03 0 0 0-2.027 2.027m2.03-1.527a1.524 1.524 0 1 1-.002 3.048 1.524 1.524 0 0 1 .002-3.048"/>
+                    </svg>
+                    <svg class="lgs-star-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                        <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                    </svg>
+                    <span>Wishlist GilongWorld on Steam</span>
+                </a>
+            </div>
+        </section>
 
         <!-- 1. Quickstart Guide -->
         <section id="quickstart" class="mb-5 p-4" style="background: rgba(255,255,255,0.04); border: 1px solid var(--bs-cyan); border-radius: 12px;">
@@ -193,6 +236,43 @@ curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs &amp;&amp; node lgs.mj
                 out.textContent = 'Error: ' + err.message;
             }
         }
+    </script>
+    <script src="/assets/bootstrap/js/bootstrap.min.js" defer></script>
+    <script>
+        const BANNER_DISMISSED_KEY = 'lgs_steam_banner_dismissed_v1';
+
+        function syncHeaderOffset() {
+            const header = document.getElementById('lgsFixedHeader');
+            if (!header) return;
+            let height = header.offsetHeight;
+            const navCollapse = document.getElementById('navbarNav');
+            if (navCollapse && window.innerWidth < 992 && (navCollapse.classList.contains('show') || navCollapse.classList.contains('collapsing'))) {
+                height -= navCollapse.offsetHeight;
+            }
+            document.documentElement.style.setProperty('--lgs-header-offset', Math.max(0, Math.round(height)) + 'px');
+        }
+
+        function dismissPromoBanner() {
+            const banner = document.getElementById('lgsPromoBanner');
+            if (banner) banner.hidden = true;
+            try { sessionStorage.setItem(BANNER_DISMISSED_KEY, '1'); } catch (e) {}
+            syncHeaderOffset();
+        }
+
+        (function initHeaderBanner() {
+            const banner = document.getElementById('lgsPromoBanner');
+            try {
+                if (banner && sessionStorage.getItem(BANNER_DISMISSED_KEY) === '1') {
+                    banner.hidden = true;
+                }
+            } catch (e) {}
+            syncHeaderOffset();
+            const header = document.getElementById('lgsFixedHeader');
+            if (header && typeof ResizeObserver !== 'undefined') {
+                new ResizeObserver(syncHeaderOffset).observe(header);
+            }
+            window.addEventListener('resize', syncHeaderOffset);
+        })();
     </script>
 </body>
 
