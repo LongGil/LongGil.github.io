@@ -83,5 +83,6 @@ In a humorous way, AAA stands for: **A**lone (Solo developer), **A** Lot of bugs
 - [Facebook](https://www.facebook.com/LongGilStudio)
 - [GitHub](https://github.com/LongGilStudio)
 - [Itch.io](https://longgilstudio.itch.io/)
-- [X (Twitter)](https://x.com/GilHuynhLong)
+- [X (Twitter) - Studio](https://x.com/LongGilStudio)
+- [X (Twitter) - Founder](https://x.com/GilHuynhLong)
 - [Instagram](https://www.instagram.com/longgilstudio)
