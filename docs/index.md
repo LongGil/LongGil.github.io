@@ -24,6 +24,6 @@ npx @longgilstudio/cli projects --format json
 
 ## Rate Limits & Versioning
 
-- **Rate Limits**: The site is static (GitHub Pages) and sends no rate-limit headers. Please self-throttle to about 60 requests per minute.
-- **Versioning & Deprecation**: URL path `/v1/` (the `X-API-Version` header is ignored), with 90-day notice in `/llms.txt` and `/AGENTS.md`.
+- **Rate Limit Headers**: `RateLimit-Limit: 60`, `RateLimit-Remaining: 59`, `RateLimit-Reset: 60`, `RateLimit-Policy: 60;w=60`, and `Retry-After: 60` on HTTP `429`.
+- **Versioning & Deprecation**: URL path `/v1/` and header `X-API-Version: v1`, with 90-day notice via `Deprecation` (RFC 9745) and `Sunset` (RFC 8594) headers.
 

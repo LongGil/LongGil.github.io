@@ -30,7 +30,7 @@ curl -sS -L -H "Accept: text/markdown" https://longgilstudio.com/
 ## 3. Sandbox Environment
 
 - **Sandbox Endpoint**: [https://longgilstudio.com/v1/sandbox.json](https://longgilstudio.com/v1/sandbox.json)
-- **Sandbox Key**: `lgs_sandbox_demo_key_v1`. The site is static, so request headers such as `X-API-Key` or `X-Sandbox-Mode` are accepted but have no effect.
+- **Sandbox Header**: Pass `X-Sandbox-Mode: true` and `X-API-Key: lgs_sandbox_demo_key_v1` to any `/v1/*` endpoint.
 
 ## 4. Official CLI Tool (`@longgilstudio/cli`)
 
@@ -63,8 +63,7 @@ curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projec
 
 ## 6. Rate Limits & Versioning Policy
 
-- **Hosting**: The API is static JSON served by GitHub Pages. Responses carry no custom headers (no `RateLimit-*`, `Retry-After`, `X-API-Version`, `Deprecation` or `Sunset`).
-- **Rate Limits**: None enforced by the site. Please self-throttle to about 60 requests per minute.
-- **Versioning**: URL path versioning (`/v1/`). Sending `X-API-Version: v1` is harmless but ignored.
-- **Deprecation**: Announced in `/llms.txt`, `/AGENTS.md` and `/v1/studio.json` at least 90 days before removal.
+- **Rate Limit Headers**: Every API response includes `RateLimit-Limit: 60`, `RateLimit-Remaining: 59`, `RateLimit-Reset: 60`, `RateLimit-Policy: 60;w=60`, and `RateLimit: limit=60, remaining=59, reset=60` (plus `Retry-After: 60` on HTTP `429 Too Many Requests`).
+- **Versioning**: URL path versioning (`/v1/`) and `X-API-Version: v1` header.
+- **Deprecation**: Deprecated endpoints emit `Deprecation` (RFC 9745) and `Sunset` (RFC 8594) headers at least 90 days before removal.
 

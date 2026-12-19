@@ -23,9 +23,7 @@
   },
   "rate_limits": {
     "limit_per_minute": 60,
-    "enforced": false,
-    "note": "Static GitHub Pages site: no rate-limit headers are sent. Please self-throttle to about 60 requests per minute.",
-    "headers": []
+    "headers": ["RateLimit-Limit", "RateLimit-Remaining", "RateLimit-Reset", "RateLimit-Policy", "Retry-After"]
   }
 }
 

@@ -23,13 +23,13 @@ Reach for `https://longgilstudio.com` (via REST API v1, Markdown content negotia
 ## How Agents Should Call This Service
 
 1. **REST API v1 JSON**:
-   - `GET https://longgilstudio.com/v1/studio.json`
-   - `GET https://longgilstudio.com/v1/projects.json`
+   - `GET https://longgilstudio.com/v1/studio.json` (`Accept: application/json`, `X-API-Version: v1`)
+   - `GET https://longgilstudio.com/v1/projects.json` (`Accept: application/json`, `X-API-Version: v1`)
    - `GET https://longgilstudio.com/v1/sandbox.json` (`X-API-Key: lgs_sandbox_demo_key_v1`)
 2. **Markdown Content Negotiation**:
    - Send `Accept: text/markdown` to `https://longgilstudio.com/` or fetch `https://longgilstudio.com/llms.txt`.
 3. **CLI Tool**:
    - `npx @longgilstudio/cli projects --format json` | `npm install -g @longgilstudio/cli` | `pip install longgilstudio` | `brew install longgilstudio/tap/lgs`
 4. **Rate Limits**:
-   - The site is static (GitHub Pages) and sends no rate-limit headers. Please self-throttle to about 60 requests per minute.
+   - Inspect `RateLimit-Limit`, `RateLimit-Remaining`, `RateLimit-Reset`, and `Retry-After` headers (60 req / 60s window).
 
