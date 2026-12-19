@@ -18,18 +18,18 @@ Reach for `https://longgilstudio.com` (via REST API v1, Markdown content negotia
 ## When NOT to Use This
 
 - Do **not** call `longgilstudio.com` for live multiplayer game state, Steam player telemetry, or user account authentication inside GilongWorld (use the Steam Web API for Steam store telemetry).
-- Do **not** scrape HTML pages when structured JSON (`/v1/studio.json`, `/v1/projects.json`) or Markdown (`Accept: text/markdown` on `/` or `/llms.txt`) is available.
+- Do **not** scrape HTML pages when structured JSON (`/v1/studio.json`, `/v1/projects.json`) or Markdown (`/index.md`, `/llms.txt`) is available.
 
 ## How Agents Should Call This Service
 
 1. **Preferred Protocol (REST API v1 JSON)**:
-   - `GET https://longgilstudio.com/v1/studio.json` with `Accept: application/json` and `X-API-Version: v1`
-   - `GET https://longgilstudio.com/v1/projects.json` with `Accept: application/json` and `X-API-Version: v1`
+   - `GET https://longgilstudio.com/v1/studio.json`
+   - `GET https://longgilstudio.com/v1/projects.json`
    - `GET https://longgilstudio.com/v1/sandbox.json` with `X-API-Key: lgs_sandbox_demo_key_v1` (for sandbox testing)
-2. **Preferred Protocol (Markdown Content Negotiation)**:
-   - Send `Accept: text/markdown` to `https://longgilstudio.com/` or fetch `https://longgilstudio.com/llms.txt`.
+2. **Markdown**:
+   - Fetch `https://longgilstudio.com/index.md` or `https://longgilstudio.com/llms.txt`. (The site is static, so `Accept: text/markdown` on `/` still returns HTML.)
 3. **Official CLI Tool**:
    - Run `npx @longgilstudio/cli info` or `npx @longgilstudio/cli projects --format json` (also available via `pip install longgilstudio` or `brew install longgilstudio/tap/lgs`).
 4. **Rate Limits & Self-Throttling**:
-   - Respect the `RateLimit-Limit`, `RateLimit-Remaining`, `RateLimit-Reset`, and `Retry-After` HTTP headers (default budget: 60 requests per 60-second window).
+   - The site is served as static files from GitHub Pages. It sends no custom HTTP headers (no `RateLimit-*`, `Retry-After`, `X-API-Version`, `Deprecation` or `Sunset`), so please self-throttle to about 60 requests per minute.
 

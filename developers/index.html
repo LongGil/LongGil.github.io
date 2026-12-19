@@ -135,7 +135,7 @@ curl -sS -L -H "Accept: text/markdown" https://longgilstudio.com/</code></pre>
         <section id="sandbox" class="mb-5 p-4" style="background: rgba(255,255,255,0.04); border: 1px solid var(--bs-cyan); border-radius: 12px;">
             <h2 style="font-family: Alatsi, sans-serif; color: var(--bs-yellow);" data-i18n="dev.s3.title">3. Sandbox Environment &amp; Live API Explorer</h2>
             <p>
-                Agents and developers can test integrations safely against our sandbox endpoint (<code>https://longgilstudio.com/v1/sandbox.json</code>) or by sending the <code>X-Sandbox-Mode: true</code> header to any endpoint.
+                Agents and developers can test integrations safely against our sandbox endpoint (<code>https://longgilstudio.com/v1/sandbox.json</code>. The site is static, so request headers such as <code>X-API-Key</code> or <code>X-Sandbox-Mode</code> are accepted but have no effect.
             </p>
             <div class="mb-3">
                 <label for="sandboxEndpoint" class="form-label"><strong>Select Endpoint to Test:</strong></label>
@@ -153,7 +153,7 @@ curl -sS -L -H "Accept: text/markdown" https://longgilstudio.com/</code></pre>
                     </button>
                 </div>
             </div>
-            <pre id="sandboxOutput" style="background: #02051a; color: #20c997; padding: 15px; border-radius: 8px; max-height: 320px; overflow: auto;"><code>// Click "Run Sandbox Request" to inspect live response headers and JSON body.
+            <pre id="sandboxOutput" style="background: #02051a; color: #20c997; padding: 15px; border-radius: 8px; max-height: 320px; overflow: auto;"><code>// Click "Run Sandbox Request" to inspect the live response.
 {
   "sandbox": "ready",
   "endpoint": "https://longgilstudio.com/v1/sandbox.json",
@@ -197,18 +197,11 @@ curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs &amp;&amp; node lgs.mj
                 <li><code>GET <a href="/openapi.json" style="color: var(--bs-cyan);">/openapi.json</a></code> &amp; <code><a href="/api/openapi.yaml" style="color: var(--bs-cyan);">/api/openapi.yaml</a></code> — OpenAPI 3.1.0 specifications.</li>
                 <li><code>GET <a href="/llms.txt" style="color: var(--bs-cyan);">/llms.txt</a></code> &amp; <code><a href="/AGENTS.md" style="color: var(--bs-cyan);">/AGENTS.md</a></code> — Agent instructions and when-to-use guidance.</li>
             </ul>
-            <h3 style="font-size: 1.15rem; color: var(--bs-cyan);">Rate Limit Response Headers (IETF RateLimit)</h3>
-            <p>All responses emit standard RFC rate-limit headers so agents can self-throttle in real time:</p>
-            <ul>
-                <li><code>RateLimit-Limit: 60</code> / <code>X-RateLimit-Limit: 60</code> — Maximum requests allowed per 60-second window.</li>
-                <li><code>RateLimit-Remaining: 59</code> / <code>X-RateLimit-Remaining: 59</code> — Remaining requests in the current window.</li>
-                <li><code>RateLimit-Reset: 60</code> / <code>X-RateLimit-Reset: 60</code> — Seconds until the rate-limit window resets.</li>
-                <li><code>RateLimit-Policy: 60;w=60</code> &amp; <code>RateLimit: limit=60, remaining=59, reset=60</code></li>
-                <li><code>Retry-After: 60</code> — Returned alongside HTTP <code>429 Too Many Requests</code> when limits are exceeded.</li>
-            </ul>
+            <h3 style="font-size: 1.15rem; color: var(--bs-cyan);">Rate Limits</h3>
+            <p>The API is static JSON served by GitHub Pages. Responses carry no custom headers (no <code>RateLimit-*</code>, <code>Retry-After</code>, <code>X-API-Version</code>, <code>Deprecation</code> or <code>Sunset</code>) and the site enforces no rate limit. Please self-throttle to about 60 requests per minute.</p>
             <h3 style="font-size: 1.15rem; color: var(--bs-cyan);">Versioning &amp; Deprecation Policy</h3>
             <p class="mb-0">
-                Endpoints are versioned via URL path (<code>/v1/</code>) and header (<code>X-API-Version: v1</code>). Deprecated endpoints include <code>Deprecation</code> (RFC 9745) and <code>Sunset</code> (RFC 8594) headers at least <strong>90 days</strong> before removal.
+                Endpoints are versioned by URL path (<code>/v1/</code>); the <code>X-API-Version</code> request header is ignored. Deprecations are announced in <a href="/llms.txt" style="color: var(--bs-cyan);">/llms.txt</a>, <a href="/AGENTS.md" style="color: var(--bs-cyan);">/AGENTS.md</a> and <code>/v1/studio.json</code> at least <strong>90 days</strong> before removal.
             </p>
         </section>
     </main>
@@ -232,9 +225,7 @@ curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs &amp;&amp; node lgs.mj
                 const hdrs = [
                     'HTTP Status: ' + resp.status,
                     'Content-Type: ' + (resp.headers.get('content-type') || 'application/json'),
-                    'X-API-Version: ' + (resp.headers.get('x-api-version') || 'v1'),
-                    'RateLimit-Limit: ' + (resp.headers.get('ratelimit-limit') || '60'),
-                    'RateLimit-Remaining: ' + (resp.headers.get('ratelimit-remaining') || '59')
+                    'Cache-Control: ' + (resp.headers.get('cache-control') || '(none)')
                 ].join('\n');
                 out.textContent = hdrs + '\n\n' + text;
             } catch (err) {

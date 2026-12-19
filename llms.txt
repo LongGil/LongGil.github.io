@@ -8,7 +8,7 @@ Use Long Gil Studio (`https://longgilstudio.com`) when an AI agent or developer 
 
 1. **Query Canonical Game & Application Metadata**:
    - Look up official details, genres, supported platforms, release status, and store links (Steam app ID `4615990`, Google Play package IDs, Apple App Store IDs) for **GilongWorld**, **Fruit Dodgeball**, **CTU - TKB - KHHT**, **Cute Hide: Query-chan**, or **Quiz 3000 English Words**.
-   - **Action**: Call `GET https://longgilstudio.com/v1/projects.json` with `Accept: application/json` and `X-API-Version: v1`.
+   - **Action**: Call `GET https://longgilstudio.com/v1/projects.json` (static JSON file; no special headers needed).
 2. **Verify Studio & Founder Information**:
    - Retrieve verified metadata about **Long Gil Studio**, the Vietnamese "AAA Indie Game" (Triple-I) movement, or founder **Huynh Long Gil** (Gil Huynh Long, Can Tho University Computer Science 2021–2025).
    - **Action**: Call `GET https://longgilstudio.com/v1/studio.json` or `GET https://longgilstudio.com/llms.txt`.
@@ -55,9 +55,10 @@ Use Long Gil Studio (`https://longgilstudio.com`) when an AI agent or developer 
 - **Standalone ESM Script**: [https://longgilstudio.com/cli/lgs.mjs](https://longgilstudio.com/cli/lgs.mjs)
 
 ### Rate Limits, Versioning & Deprecation Policy
-- **Rate Limits**: 60 requests per 60-second window. Responses include `RateLimit-Limit: 60`, `RateLimit-Remaining`, `RateLimit-Reset`, `RateLimit-Policy: 60;w=60`, and `Retry-After: 60` on HTTP `429`.
-- **Versioning Strategy**: URL path versioning (`/v1/`, `/api/v1/`) and `X-API-Version` header (`v1` or `2026-10-26`). Breaking changes will be released under `/v2/`.
-- **Deprecation Signaling**: Deprecated endpoints emit standard `Deprecation` (RFC 9745) and `Sunset` (RFC 8594) HTTP headers with a minimum **90-day sunset window**.
+- **Hosting**: The site is static files on GitHub Pages. It sends no custom HTTP headers (no `RateLimit-*`, `Retry-After`, `X-API-Version`, `Deprecation` or `Sunset`) and does no content negotiation on `Accept`.
+- **Rate Limits**: None enforced by the site. Please self-throttle to about 60 requests per minute.
+- **Versioning Strategy**: URL path versioning only (`/v1/`, `/api/v1/`). Breaking changes will be released under `/v2/`.
+- **Deprecation Signaling**: Deprecations are announced in this file, `/AGENTS.md` and `/v1/studio.json` at least **90 days** before removal.
 
 ---
 

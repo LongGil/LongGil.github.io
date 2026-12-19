@@ -130,7 +130,7 @@ brew install longgilstudio/tap/lgs</code></pre>
         <section class="mb-4 p-4" style="background: rgba(255,255,255,0.04); border: 1px solid var(--bs-cyan); border-radius: 12px;">
             <h2 style="font-family: Alatsi, sans-serif; color: var(--bs-yellow);" data-i18n="docs.s3.title">Rate Limit &amp; Versioning Headers</h2>
             <p class="mb-0">
-                Responses include <code>RateLimit-Limit: 60</code>, <code>RateLimit-Remaining: 59</code>, <code>RateLimit-Reset: 60</code>, <code>RateLimit-Policy: 60;w=60</code>, <code>X-API-Version: v1</code>, and <code>Deprecation: false</code> (plus <code>Retry-After: 60</code> on HTTP <code>429</code>).
+                The API is static JSON served by GitHub Pages, so responses carry no custom headers (no <code>RateLimit-*</code>, <code>X-API-Version</code> or <code>Deprecation</code>). Please self-throttle to about 60 requests per minute. Versioning is by URL path (<code>/v1/</code>), and deprecations are announced in <a href="/llms.txt" style="color: var(--bs-cyan);">/llms.txt</a> at least 90 days ahead.
             </p>
         </section>
     </main>

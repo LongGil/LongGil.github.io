@@ -4,7 +4,7 @@
   "deprecation": {
     "deprecated": false,
     "sunset": null,
-    "policy": "All breaking changes are introduced under a new major URL prefix (e.g., /v2/). Deprecated endpoints emit RFC 9745 Deprecation and RFC 8594 Sunset HTTP headers at least 90 days prior to retirement.",
+    "policy": "All breaking changes are introduced under a new major URL prefix (e.g., /v2/). Deprecations are announced in this file, /llms.txt and /AGENTS.md at least 90 days prior to retirement. The site is static (GitHub Pages) and sends no Deprecation or Sunset HTTP headers.",
     "policy_url": "https://longgilstudio.com/openapi.json"
   },
   "studio": {
