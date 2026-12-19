@@ -19,7 +19,7 @@
       "GET https://longgilstudio.com/v1/sandbox.json"
     ],
     "markdown_negotiation": "Send 'Accept: text/markdown' to https://longgilstudio.com/",
-    "cli": "npx @longgilstudio/cli projects --format json"
+    "cli": "curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json"
   },
   "rate_limits": {
     "limit_per_minute": 60,

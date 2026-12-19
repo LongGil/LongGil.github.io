@@ -167,18 +167,16 @@ curl -sS -L -H "Accept: text/markdown" https://longgilstudio.com/</code></pre>
             <p>
                 Script interactions with Long Gil Studio from terminal environments or autonomous coding agents without writing boilerplate HTTP requests.
             </p>
-            <h3 style="font-size: 1.15rem; color: var(--bs-cyan);">Installation &amp; Usage (npm / PyPI / Homebrew)</h3>
-            <pre style="background: #02051a; color: #0dcaf0; padding: 15px; border-radius: 8px; overflow-x: auto;"><code># Run directly via npx (Node.js / npm)
-npx @longgilstudio/cli info
-npx @longgilstudio/cli projects --format json
+            <h3 style="font-size: 1.15rem; color: var(--bs-cyan);">Installation &amp; Usage (Node.js 18+)</h3>
+            <pre style="background: #02051a; color: #0dcaf0; padding: 15px; border-radius: 8px; overflow-x: auto;"><code># Download the standalone ESM script from longgilstudio.com
+curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs
 
-# Or install globally via npm, PyPI, or Homebrew
-npm install -g @longgilstudio/cli
-pip install longgilstudio
-brew install longgilstudio/tap/lgs
-
-# Direct standalone Node.js ESM script from longgilstudio.com
-curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs &amp;&amp; node lgs.mjs projects</code></pre>
+# Run it
+node lgs.mjs info
+node lgs.mjs projects --format json</code></pre>
+            <p>
+                The CLI is not published to npm or PyPI. Its source is in the <a href="https://github.com/LongGil/LongGil.github.io/tree/main/cli"><code>cli/</code> folder</a> of this site's repository.
+            </p>
             <p class="mb-0">
                 CLI Package Manifest: <a href="/cli/package.json" style="color: var(--bs-cyan);">/cli/package.json</a> |
                 Standalone CLI Script: <a href="/cli/lgs.mjs" style="color: var(--bs-cyan);">/cli/lgs.mjs</a> |
