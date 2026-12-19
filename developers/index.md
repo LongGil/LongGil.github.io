@@ -34,20 +34,15 @@ curl -sS -L -H "Accept: text/markdown" https://longgilstudio.com/
 
 ## 4. Official CLI Tool (`@longgilstudio/cli`)
 
-Agents and developers can script interactions with Long Gil Studio using our CLI tool:
+Agents and developers can script interactions with Long Gil Studio using our CLI tool. It is not published to npm or PyPI; the source lives in the [`cli/` folder](https://github.com/LongGil/LongGil.github.io/tree/main/cli) of this site's repository.
 
 ```bash
-# Run via npx (npm)
-npx @longgilstudio/cli info
-npx @longgilstudio/cli projects --format json
+# Download the standalone ESM script (requires Node.js 18+)
+curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs
 
-# Install via npm, PyPI, or Homebrew
-npm install -g @longgilstudio/cli
-pip install longgilstudio
-brew install longgilstudio/tap/lgs
-
-# Or run the standalone ESM script directly
-curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects
+# Run it
+node lgs.mjs info
+node lgs.mjs projects --format json
 ```
 
 - **CLI Package Manifest**: [https://longgilstudio.com/cli/package.json](https://longgilstudio.com/cli/package.json)

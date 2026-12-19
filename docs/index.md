@@ -18,8 +18,8 @@ curl -sS https://longgilstudio.com/v1/projects.json -H "Accept: application/json
 # 3. Sandbox environment
 curl -sS https://longgilstudio.com/v1/sandbox.json -H "X-API-Key: lgs_sandbox_demo_key_v1"
 
-# 4. CLI usage
-npx @longgilstudio/cli projects --format json
+# 4. CLI usage (Node.js 18+, not published to npm or PyPI)
+curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json
 ```
 
 ## Rate Limits & Versioning

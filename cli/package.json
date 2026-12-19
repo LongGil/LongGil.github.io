@@ -10,7 +10,8 @@
   "homepage": "https://longgilstudio.com/developers",
   "repository": {
     "type": "git",
-    "url": "https://github.com/LongGilStudio/LongGil.github.io.git"
+    "url": "git+https://github.com/LongGil/LongGil.github.io.git",
+    "directory": "cli"
   },
   "keywords": [
     "longgilstudio",

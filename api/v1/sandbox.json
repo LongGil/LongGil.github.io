@@ -13,9 +13,10 @@
   "cli": {
     "name": "@longgilstudio/cli",
     "binary": "lgs",
-    "npm": "npx @longgilstudio/cli",
-    "pypi": "pip install longgilstudio",
-    "homebrew": "brew install longgilstudio/tap/lgs",
+    "usage": "curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json",
+    "requires": "Node.js 18+",
+    "source": "https://github.com/LongGil/LongGil.github.io/tree/main/cli",
+    "published_to_registries": false,
     "script_url": "https://longgilstudio.com/cli/lgs.mjs"
   },
   "endpoints": {
