@@ -29,7 +29,7 @@ Reach for `https://longgilstudio.com` (via REST API v1, Markdown content negotia
 2. **Markdown Content Negotiation**:
    - Send `Accept: text/markdown` to `https://longgilstudio.com/` or fetch `https://longgilstudio.com/llms.txt`.
 3. **CLI Tool**:
-   - `curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json` (Node.js 18+; not published to npm or PyPI; source: https://github.com/LongGil/LongGil.github.io/tree/main/cli)
+   - `npx @longgilstudio/cli projects --format json` | `npm install -g @longgilstudio/cli` | `curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json` (Node.js 18+; source: https://github.com/LongGil/LongGil.github.io/tree/main/cli)
 4. **Rate Limits**:
    - Inspect `RateLimit-Limit`, `RateLimit-Remaining`, `RateLimit-Reset`, and `Retry-After` headers (60 req / 60s window).
 

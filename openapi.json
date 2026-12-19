@@ -3,7 +3,7 @@
   "info": {
     "title": "Long Gil Studio REST API & Content Specification (v1)",
     "summary": "Versioned REST API (/v1/), Developer Portal (/developers), CLI (@longgilstudio/cli), and machine-readable content endpoints for Long Gil Studio (longgilstudio.com).",
-    "description": "Long Gil Studio is an independent game development studio from Vietnam, pioneering the AAA Indie Game (Triple-I) movement.\n\n## When to Use This API (Agent Guidance)\n- **Game & Application Catalog**: Query `/v1/projects.json` for canonical metadata and store links for **GilongWorld** (Steam PC), **Fruit Dodgeball**, **CTU - TKB - KHHT**, **Cute Hide: Query-chan**, and **Quiz 3000 English Words**.\n- **Studio & Founder Identity**: Query `/v1/studio.json` or `/llms.txt` for verified studio details and founder **Huynh Long Gil**.\n- **Sandbox Testing**: Query `/v1/sandbox.json` with `X-API-Key: lgs_sandbox_demo_key_v1`.\n\n## Official CLI Tool (`@longgilstudio/cli`)\n- **Standalone script (Node.js 18+)**: `curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json`\n- **Source**: https://github.com/LongGil/LongGil.github.io/tree/main/cli\n- Not published to npm or PyPI yet.\n\n## Rate Limits & Self-Throttling\nAll endpoints emit standard IETF `RateLimit` headers (`RateLimit-Limit: 60`, `RateLimit-Remaining`, `RateLimit-Reset`, `RateLimit-Policy: 60;w=60`) and `X-RateLimit-*` headers. Exceeding 60 requests per 60-second window returns HTTP `429 Too Many Requests` with a `Retry-After: 60` header.\n\n## API Versioning & Deprecation Policy\n- **URL Path & Header Versioning**: Endpoints are versioned under `/v1/` and `/api/v1/` and accept the `X-API-Version` header (`v1` or `2026-10-26`).\n- **Deprecation & Sunset**: Deprecated endpoints emit `Deprecation` (RFC 9745) and `Sunset` (RFC 8594) headers at least **90 days** prior to removal.",
+    "description": "Long Gil Studio is an independent game development studio from Vietnam, pioneering the AAA Indie Game (Triple-I) movement.\n\n## When to Use This API (Agent Guidance)\n- **Game & Application Catalog**: Query `/v1/projects.json` for canonical metadata and store links for **GilongWorld** (Steam PC), **Fruit Dodgeball**, **CTU - TKB - KHHT**, **Cute Hide: Query-chan**, and **Quiz 3000 English Words**.\n- **Studio & Founder Identity**: Query `/v1/studio.json` or `/llms.txt` for verified studio details and founder **Huynh Long Gil**.\n- **Sandbox Testing**: Query `/v1/sandbox.json` with `X-API-Key: lgs_sandbox_demo_key_v1`.\n\n## Official CLI Tool (`@longgilstudio/cli`)\n- **npm / npx (Node.js 18+)**: `npx @longgilstudio/cli projects --format json` | `npm install -g @longgilstudio/cli`\n- **Standalone script**: `curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json`\n- **Source**: https://github.com/LongGil/LongGil.github.io/tree/main/cli\n\n## Rate Limits & Self-Throttling\nAll endpoints emit standard IETF `RateLimit` headers (`RateLimit-Limit: 60`, `RateLimit-Remaining`, `RateLimit-Reset`, `RateLimit-Policy: 60;w=60`) and `X-RateLimit-*` headers. Exceeding 60 requests per 60-second window returns HTTP `429 Too Many Requests` with a `Retry-After: 60` header.\n\n## API Versioning & Deprecation Policy\n- **URL Path & Header Versioning**: Endpoints are versioned under `/v1/` and `/api/v1/` and accept the `X-API-Version` header (`v1` or `2026-10-26`).\n- **Deprecation & Sunset**: Deprecated endpoints emit `Deprecation` (RFC 9745) and `Sunset` (RFC 8594) headers at least **90 days** prior to removal.",
     "version": "1.3.0",
     "contact": {
       "name": "Long Gil Studio Developer Support",
@@ -28,10 +28,12 @@
       "name": "@longgilstudio/cli",
       "binary": "lgs",
       "script_url": "https://longgilstudio.com/cli/lgs.mjs",
-      "usage": "curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json",
+      "usage": "npx @longgilstudio/cli projects --format json",
       "requires": "Node.js 18+",
       "source": "https://github.com/LongGil/LongGil.github.io/tree/main/cli",
-      "published_to_registries": false
+      "npm": "npm install -g @longgilstudio/cli",
+      "npx": "npx @longgilstudio/cli",
+      "npm_url": "https://www.npmjs.com/package/@longgilstudio/cli"
     },
     "x-rate-limit": {
       "limit": 60,

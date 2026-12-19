@@ -7,7 +7,7 @@ Long Gil Studio is an independent game development studio from Vietnam founded b
 Reach for `https://longgilstudio.com` when an AI agent or developer tool needs to:
 - **Query Game & App Catalogs**: Call `GET https://longgilstudio.com/v1/projects.json` for structured metadata and store links for **GilongWorld** (Steam PC), **Fruit Dodgeball**, **CTU - TKB - KHHT**, **Cute Hide: Query-chan**, and **Quiz 3000 English Words**.
 - **Verify Studio & Founder Profile**: Call `GET https://longgilstudio.com/v1/studio.json` or `GET https://longgilstudio.com/llms.txt` for verified details on Long Gil Studio and founder Huynh Long Gil.
-- **Script via Official CLI**: Run `curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json` (Node.js 18+; not published to npm or PyPI).
+- **Script via Official CLI**: Run `npx @longgilstudio/cli projects --format json` (Node.js 18+) or `npm install -g @longgilstudio/cli`.
 
 ## Featured Project: GilongWorld
 
@@ -65,7 +65,7 @@ In a humorous way, AAA stands for: **A**lone (Solo developer), **A** Lot of bugs
 - **Projects Catalog (JSON v1)**: [https://longgilstudio.com/v1/projects.json](https://longgilstudio.com/v1/projects.json)
 - **Sandbox Endpoint (JSON v1)**: [https://longgilstudio.com/v1/sandbox.json](https://longgilstudio.com/v1/sandbox.json)
 - **OpenAPI 3.1 Specification**: [https://longgilstudio.com/openapi.json](https://longgilstudio.com/openapi.json)
-- **Official CLI (`@longgilstudio/cli`)**: [https://longgilstudio.com/cli/lgs.mjs](https://longgilstudio.com/cli/lgs.mjs), run with `node lgs.mjs info` (Node.js 18+; source: https://github.com/LongGil/LongGil.github.io/tree/main/cli)
+- **Official CLI (`@longgilstudio/cli`)**: `npx @longgilstudio/cli info` | `npm install -g @longgilstudio/cli` | standalone script [https://longgilstudio.com/cli/lgs.mjs](https://longgilstudio.com/cli/lgs.mjs), run with `node lgs.mjs info` (Node.js 18+; source: https://github.com/LongGil/LongGil.github.io/tree/main/cli)
 - **LLMs.txt**: [https://longgilstudio.com/llms.txt](https://longgilstudio.com/llms.txt)
 - **XML Sitemap**: [https://longgilstudio.com/sitemap.xml](https://longgilstudio.com/sitemap.xml)
 
