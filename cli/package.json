@@ -4,14 +4,23 @@
   "description": "Official CLI tool for Long Gil Studio REST API v1 — query studio metadata, games catalog (GilongWorld, Fruit Dodgeball, CTU-KHHT, Cute Hide, Quiz 3000), and OpenAPI specs.",
   "type": "module",
   "bin": {
-    "lgs": "./lgs.mjs",
-    "longgilstudio": "./lgs.mjs"
+    "lgs": "lgs.mjs",
+    "longgilstudio": "lgs.mjs"
+  },
+  "files": [
+    "lgs.mjs"
+  ],
+  "engines": {
+    "node": ">=18"
   },
   "homepage": "https://longgilstudio.com/developers",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/LongGil/LongGil.github.io.git",
     "directory": "cli"
+  },
+  "bugs": {
+    "url": "https://github.com/LongGil/LongGil.github.io/issues"
   },
   "keywords": [
     "longgilstudio",
@@ -21,6 +30,8 @@
     "indie-game"
   ],
   "author": "Huynh Long Gil <info@longgilstudio.com>",
-  "license": "MIT"
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
 }
-
