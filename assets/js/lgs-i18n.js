@@ -25,8 +25,8 @@
 
     var TRANSLATIONS = {
         en: {
-            'banner.home': 'GilongWorld \u2014 Our homegrown Sci-Fi Action RPG is officially on Steam!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Our homegrown Sci-Fi Action RPG is officially on Steam!',
+            'banner.home': 'GilongWorld \u2014 Our homegrown Sci-Fi Action RPG is coming to Steam. Wishlist it now!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Our homegrown Sci-Fi Action RPG is coming to Steam. Wishlist it now!',
             'banner.dismiss_aria': 'Dismiss announcement',
             'nav.home': 'Home',
             'nav.about': 'About me',
@@ -138,8 +138,8 @@
         },
 
         vi: {
-            'banner.home': 'GilongWorld \u2014 Game H\u00E0nh \u0111\u1ED9ng Nh\u1EADp vai Sci-Fi Vi\u1EC7t Nam \u0111\u00E3 c\u00F3 m\u1EB7t tr\u00EAn Steam!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Game H\u00E0nh \u0111\u1ED9ng Nh\u1EADp vai Sci-Fi Vi\u1EC7t Nam \u0111\u00E3 c\u00F3 m\u1EB7t tr\u00EAn Steam!',
+            'banner.home': 'GilongWorld \u2014 Game H\u00E0nh \u0111\u1ED9ng Nh\u1EADp vai Sci-Fi Vi\u1EC7t Nam s\u1EAFp ra m\u1EAFt tr\u00EAn Steam. Th\u00EAm v\u00E0o Wishlist ngay!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Game H\u00E0nh \u0111\u1ED9ng Nh\u1EADp vai Sci-Fi Vi\u1EC7t Nam s\u1EAFp ra m\u1EAFt tr\u00EAn Steam. Th\u00EAm v\u00E0o Wishlist ngay!',
             'banner.dismiss_aria': '\u0110\u00F3ng th\u00F4ng b\u00E1o',
             'nav.home': 'Trang ch\u1EE7',
             'nav.about': 'Gi\u1EDBi thi\u1EC7u',
@@ -251,8 +251,8 @@
         },
 
         fr: {
-            'banner.home': 'GilongWorld \u2014 Notre Action-RPG Sci-Fi ind\u00E9pendant est officiellement sur Steam !',
-            'banner.dev': 'GilongWorld (Steam App ID : 4615990) \u2014 Notre Action-RPG Sci-Fi ind\u00E9pendant est officiellement sur Steam !',
+            'banner.home': 'GilongWorld \u2014 Notre Action-RPG Sci-Fi ind\u00E9pendant arrive sur Steam. Ajoutez-le \u00E0 votre liste de souhaits !',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Notre Action-RPG Sci-Fi ind\u00E9pendant arrive sur Steam. Ajoutez-le \u00E0 votre liste de souhaits !',
             'banner.dismiss_aria': "Fermer l'annonce",
             'nav.home': 'Accueil',
             'nav.about': '\u00C0 propos',
@@ -364,8 +364,8 @@
         },
 
         it: {
-            'banner.home': 'GilongWorld \u2014 Il nostro Action-RPG Sci-Fi indipendente \u00E8 ufficialmente su Steam!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Il nostro Action-RPG Sci-Fi indipendente \u00E8 ufficialmente su Steam!',
+            'banner.home': 'GilongWorld \u2014 Il nostro Action-RPG Sci-Fi indipendente arriva su Steam. Aggiungilo alla lista dei desideri!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Il nostro Action-RPG Sci-Fi indipendente arriva su Steam. Aggiungilo alla lista dei desideri!',
             'banner.dismiss_aria': 'Chiudi annuncio',
             'nav.home': 'Home',
             'nav.about': 'Chi sono',
@@ -477,8 +477,8 @@
         },
 
         de: {
-            'banner.home': 'GilongWorld \u2014 Unser Sci-Fi-Action-RPG aus Vietnam ist offiziell auf Steam!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Unser Sci-Fi-Action-RPG aus Vietnam ist offiziell auf Steam!',
+            'banner.home': 'GilongWorld \u2014 Unser Sci-Fi-Action-RPG aus Vietnam erscheint bald auf Steam. Jetzt auf die Wunschliste!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Unser Sci-Fi-Action-RPG aus Vietnam erscheint bald auf Steam. Jetzt auf die Wunschliste!',
             'banner.dismiss_aria': 'Hinweis schlie\u00DFen',
             'nav.home': 'Startseite',
             'nav.about': '\u00DCber mich',
@@ -590,8 +590,8 @@
         },
 
         es: {
-            'banner.home': '\u00A1GilongWorld \u2014 Nuestro Action-RPG de ciencia ficci\u00F3n ya est\u00E1 oficialmente en Steam!',
-            'banner.dev': '\u00A1GilongWorld (Steam App ID: 4615990) \u2014 Nuestro Action-RPG de ciencia ficci\u00F3n ya est\u00E1 en Steam!',
+            'banner.home': 'GilongWorld \u2014 Nuestro Action-RPG de ciencia ficci\u00F3n llega pronto a Steam. \u00A1A\u00F1\u00E1delo a tu lista de deseados!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Nuestro Action-RPG de ciencia ficci\u00F3n llega pronto a Steam. \u00A1A\u00F1\u00E1delo a tu lista de deseados!',
             'banner.dismiss_aria': 'Cerrar anuncio',
             'nav.home': 'Inicio',
             'nav.about': 'Sobre m\u00ED',
@@ -703,8 +703,8 @@
         },
 
         pl: {
-            'banner.home': 'GilongWorld \u2014 Nasze autorskie Sci-Fi Action RPG jest ju\u017C oficjalnie na Steam!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Nasze autorskie Sci-Fi Action RPG jest ju\u017C na Steam!',
+            'banner.home': 'GilongWorld \u2014 Nasze autorskie Sci-Fi Action RPG wkr\u00F3tce na Steam. Dodaj do listy \u017Cycze\u0144!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Nasze autorskie Sci-Fi Action RPG wkr\u00F3tce na Steam. Dodaj do listy \u017Cycze\u0144!',
             'banner.dismiss_aria': 'Zamknij powiadomienie',
             'nav.home': 'G\u0142\u00F3wna',
             'nav.about': 'O mnie',
@@ -816,8 +816,8 @@
         },
 
         'pt-BR': {
-            'banner.home': 'GilongWorld \u2014 Nosso Action-RPG Sci-Fi indie j\u00E1 est\u00E1 oficialmente no Steam!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Nosso Action-RPG Sci-Fi indie j\u00E1 est\u00E1 no Steam!',
+            'banner.home': 'GilongWorld \u2014 Nosso Action-RPG Sci-Fi indie est\u00E1 chegando ao Steam. Adicione \u00E0 lista de desejos!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Nosso Action-RPG Sci-Fi indie est\u00E1 chegando ao Steam. Adicione \u00E0 lista de desejos!',
             'banner.dismiss_aria': 'Fechar aviso',
             'nav.home': 'In\u00EDcio',
             'nav.about': 'Sobre mim',
@@ -929,8 +929,8 @@
         },
 
         'pt-PT': {
-            'banner.home': 'GilongWorld \u2014 O nosso Action-RPG Sci-Fi independente j\u00E1 est\u00E1 oficialmente no Steam!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 O nosso Action-RPG Sci-Fi independente j\u00E1 est\u00E1 no Steam!',
+            'banner.home': 'GilongWorld \u2014 O nosso Action-RPG Sci-Fi independente est\u00E1 a chegar ao Steam. Adicione \u00E0 lista de desejos!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 O nosso Action-RPG Sci-Fi independente est\u00E1 a chegar ao Steam. Adicione \u00E0 lista de desejos!',
             'banner.dismiss_aria': 'Fechar an\u00FAncio',
             'nav.home': 'In\u00EDcio',
             'nav.about': 'Sobre mim',
@@ -1042,8 +1042,8 @@
         },
 
         ko: {
-            'banner.home': 'GilongWorld \u2014 \uC6B0\uB9AC\uC758 SF \uC561\uC158 RPG\uAC00 Steam\uC5D0 \uACF5\uC2DD \uB4F1\uB85D\uB418\uC5C8\uC2B5\uB2C8\uB2E4!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 SF \uC561\uC158 RPG\uAC00 Steam\uC5D0 \uACF5\uC2DD \uB4F1\uB85D\uB418\uC5C8\uC2B5\uB2C8\uB2E4!',
+            'banner.home': 'GilongWorld \u2014 \uC6B0\uB9AC\uC758 SF \uC561\uC158 RPG\uAC00 Steam\uC5D0 \uACE7 \uCD9C\uC2DC\uB429\uB2C8\uB2E4. \uC9C0\uAE08 \uCC1C\uD558\uC138\uC694!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 \uC6B0\uB9AC\uC758 SF \uC561\uC158 RPG\uAC00 Steam\uC5D0 \uACE7 \uCD9C\uC2DC\uB429\uB2C8\uB2E4. \uC9C0\uAE08 \uCC1C\uD558\uC138\uC694!',
             'banner.dismiss_aria': '\uACF5\uC9C0 \uB2EB\uAE30',
             'nav.home': '\uD648',
             'nav.about': '\uC18C\uAC1C',
@@ -1155,8 +1155,8 @@
         },
 
         ru: {
-            'banner.home': 'GilongWorld \u2014 \u041D\u0430\u0448\u0430 \u0430\u0432\u0442\u043E\u0440\u0441\u043A\u0430\u044F \u043D\u0430\u0443\u0447\u043D\u043E-\u0444\u0430\u043D\u0442\u0430\u0441\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F Action-RPG \u0443\u0436\u0435 \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u043E \u0432 Steam!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 \u041D\u0430\u0448\u0430 Sci-Fi Action-RPG \u0443\u0436\u0435 \u0432 Steam!',
+            'banner.home': 'GilongWorld \u2014 \u041D\u0430\u0448\u0430 \u0430\u0432\u0442\u043E\u0440\u0441\u043A\u0430\u044F \u043D\u0430\u0443\u0447\u043D\u043E-\u0444\u0430\u043D\u0442\u0430\u0441\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F Action-RPG \u0441\u043A\u043E\u0440\u043E \u0432\u044B\u0439\u0434\u0435\u0442 \u0432 Steam. \u0414\u043E\u0431\u0430\u0432\u044C\u0442\u0435 \u0432 \u0441\u043F\u0438\u0441\u043E\u043A \u0436\u0435\u043B\u0430\u0435\u043C\u043E\u0433\u043E!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 \u041D\u0430\u0448\u0430 \u0430\u0432\u0442\u043E\u0440\u0441\u043A\u0430\u044F \u043D\u0430\u0443\u0447\u043D\u043E-\u0444\u0430\u043D\u0442\u0430\u0441\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F Action-RPG \u0441\u043A\u043E\u0440\u043E \u0432\u044B\u0439\u0434\u0435\u0442 \u0432 Steam. \u0414\u043E\u0431\u0430\u0432\u044C\u0442\u0435 \u0432 \u0441\u043F\u0438\u0441\u043E\u043A \u0436\u0435\u043B\u0430\u0435\u043C\u043E\u0433\u043E!',
             'banner.dismiss_aria': '\u0417\u0430\u043A\u0440\u044B\u0442\u044C \u043E\u0431\u044A\u044F\u0432\u043B\u0435\u043D\u0438\u0435',
             'nav.home': '\u0413\u043B\u0430\u0432\u043D\u0430\u044F',
             'nav.about': '\u041E\u0431\u043E \u043C\u043D\u0435',
@@ -1268,8 +1268,8 @@
         },
 
         ja: {
-            'banner.home': 'GilongWorld \u2014 \u30D9\u30C8\u30CA\u30E0\u767A\u306ESci-Fi\u30A2\u30AF\u30B7\u30E7\u30F3RPG\u304CSteam\u306B\u6B63\u5F0F\u767B\u5834\uFF01',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Sci-Fi\u30A2\u30AF\u30B7\u30E7\u30F3RPG\u304CSteam\u306B\u6B63\u5F0F\u767B\u5834\uFF01',
+            'banner.home': 'GilongWorld \u2014 \u30D9\u30C8\u30CA\u30E0\u767A\u306ESci-Fi\u30A2\u30AF\u30B7\u30E7\u30F3RPG\u304CSteam\u306B\u8FD1\u65E5\u767B\u5834\u3002\u4ECA\u3059\u3050\u30A6\u30A3\u30C3\u30B7\u30E5\u30EA\u30B9\u30C8\u306B\u8FFD\u52A0\uFF01',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 \u30D9\u30C8\u30CA\u30E0\u767A\u306ESci-Fi\u30A2\u30AF\u30B7\u30E7\u30F3RPG\u304CSteam\u306B\u8FD1\u65E5\u767B\u5834\u3002\u4ECA\u3059\u3050\u30A6\u30A3\u30C3\u30B7\u30E5\u30EA\u30B9\u30C8\u306B\u8FFD\u52A0\uFF01',
             'banner.dismiss_aria': '\u304A\u77E5\u3089\u305B\u3092\u9589\u3058\u308B',
             'nav.home': '\u30DB\u30FC\u30E0',
             'nav.about': '\u7D39\u4ECB',
@@ -1381,8 +1381,8 @@
         },
 
         tr: {
-            'banner.home': 'GilongWorld \u2014 Ba\u011F\u0131ms\u0131z Bilim Kurgu Aksiyon RPG oyunumuz resmen Steam\u2019de!',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Bilim Kurgu Aksiyon RPG oyunumuz resmen Steam\u2019de!',
+            'banner.home': 'GilongWorld \u2014 Ba\u011F\u0131ms\u0131z Bilim Kurgu Aksiyon RPG oyunumuz yak\u0131nda Steam\u2019de. Hemen istek listene ekle!',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 Ba\u011F\u0131ms\u0131z Bilim Kurgu Aksiyon RPG oyunumuz yak\u0131nda Steam\u2019de. Hemen istek listene ekle!',
             'banner.dismiss_aria': 'Duyuruyu kapat',
             'nav.home': 'Ana Sayfa',
             'nav.about': 'Hakk\u0131mda',
@@ -1494,8 +1494,8 @@
         },
 
         'zh-CN': {
-            'banner.home': 'GilongWorld \u2014 \u6211\u4EEC\u81EA\u4E3B\u5F00\u53D1\u7684\u79D1\u5E7B\u52A8\u4F5C RPG \u5DF2\u6B63\u5F0F\u767B\u9646 Steam\uFF01',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 \u79D1\u5E7B\u52A8\u4F5C RPG \u5DF2\u6B63\u5F0F\u767B\u9646 Steam\uFF01',
+            'banner.home': 'GilongWorld \u2014 \u6211\u4EEC\u81EA\u4E3B\u5F00\u53D1\u7684\u79D1\u5E7B\u52A8\u4F5C RPG \u5373\u5C06\u767B\u9646 Steam\uFF0C\u7ACB\u5373\u52A0\u5165\u613F\u671B\u5355\uFF01',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 \u6211\u4EEC\u81EA\u4E3B\u5F00\u53D1\u7684\u79D1\u5E7B\u52A8\u4F5C RPG \u5373\u5C06\u767B\u9646 Steam\uFF0C\u7ACB\u5373\u52A0\u5165\u613F\u671B\u5355\uFF01',
             'banner.dismiss_aria': '\u5173\u95ED\u516C\u544A',
             'nav.home': '\u9996\u9875',
             'nav.about': '\u5173\u4E8E\u6211',
@@ -1607,8 +1607,8 @@
         },
 
         'zh-TW': {
-            'banner.home': 'GilongWorld \u2014 \u6211\u5011\u81EA\u4E3B\u958B\u767C\u7684\u79D1\u5E7B\u52D5\u4F5C RPG \u5DF2\u6B63\u5F0F\u767B\u9678 Steam\uFF01',
-            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 \u79D1\u5E7B\u52D5\u4F5C RPG \u5DF2\u6B63\u5F0F\u767B\u9678 Steam\uFF01',
+            'banner.home': 'GilongWorld \u2014 \u6211\u5011\u81EA\u4E3B\u958B\u767C\u7684\u79D1\u5E7B\u52D5\u4F5C RPG \u5373\u5C07\u767B\u9678 Steam\uFF0C\u7ACB\u5373\u52A0\u5165\u9858\u671B\u6E05\u55AE\uFF01',
+            'banner.dev': 'GilongWorld (Steam App ID: 4615990) \u2014 \u6211\u5011\u81EA\u4E3B\u958B\u767C\u7684\u79D1\u5E7B\u52D5\u4F5C RPG \u5373\u5C07\u767B\u9678 Steam\uFF0C\u7ACB\u5373\u52A0\u5165\u9858\u671B\u6E05\u55AE\uFF01',
             'banner.dismiss_aria': '\u95DC\u9589\u516C\u544A',
             'nav.home': '\u9996\u9801',
             'nav.about': '\u95DC\u65BC\u6211',
