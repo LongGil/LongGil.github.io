@@ -1,0 +1,43 @@
+name: GilongWorld progress log
+
+# Rebuilds the "GilongWorld Progress Log" board on the homepage from the
+# devlog feed every Monday 08:00 Vietnam time, and on demand from the Actions tab.
+on:
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: progress-log
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the board from the devlog
+        env:
+          # Set the repository variable DEVLOG_FEED_URL if the feed is not at a usual path.
+          DEVLOG_FEED_URL: ${{ vars.DEVLOG_FEED_URL }}
+        run: python scripts/update_progress_log.py
+
+      - name: Commit if the board changed
+        run: |
+          if git diff --quiet -- index.html assets/data/gilongworld-progress.json; then
+            echo "No new devlog posts this week."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add index.html assets/data/gilongworld-progress.json
+          git commit -m "Update GilongWorld progress log from devlog"
+          git push

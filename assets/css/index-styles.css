@@ -916,3 +916,119 @@ main.lgs-doc-main {
         transform: none;
     }
 }
+
+/* Homepage GilongWorld Progress Log (content generated weekly from the devlog) */
+.lgs-progress-card {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 18px 20px;
+    border: 1px solid var(--bs-cyan);
+    border-radius: 10px;
+    background: rgba(5, 10, 48, 0.85);
+    box-shadow: 0px 0px 10px 7px #050a30;
+    color: var(--bs-gray-100);
+    font-family: 'Exo 2', 'Segoe UI', 'Open Sans', 'Roboto', sans-serif;
+    text-align: left;
+}
+
+.lgs-progress-status {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.lgs-progress-pill {
+    display: inline-block;
+    padding: 4px 12px;
+    border: 1px solid rgba(67, 231, 255, 0.5);
+    border-radius: 999px;
+    font-size: 14px;
+    color: var(--bs-cyan);
+}
+
+.lgs-progress-pill strong {
+    color: var(--bs-yellow);
+}
+
+.lgs-progress .lgs-progress-card .lgs-progress-intro,
+.lgs-progress .lgs-progress-card .lgs-progress-empty {
+    margin: 0 0 12px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--bs-gray-300);
+}
+
+.lgs-progress-list {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+    border-left: 2px solid rgba(67, 231, 255, 0.4);
+}
+
+.lgs-progress-week {
+    position: relative;
+    padding: 0 0 14px 18px;
+}
+
+.lgs-progress-week::before {
+    content: '';
+    position: absolute;
+    left: -7px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--bs-yellow);
+    box-shadow: 0 0 8px var(--bs-primary);
+}
+
+.lgs-progress-week-label {
+    font-family: Alatsi, sans-serif;
+    color: var(--bs-yellow);
+    margin-bottom: 4px;
+}
+
+.lgs-progress-posts {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.lgs-progress-posts li {
+    margin-bottom: 10px;
+}
+
+.lgs-progress-posts a {
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.lgs-progress-posts a:hover {
+    color: var(--bs-cyan);
+    text-decoration: underline;
+}
+
+.lgs-progress-posts time {
+    margin-left: 6px;
+    font-size: 13px;
+    color: var(--bs-gray-400);
+}
+
+.lgs-progress .lgs-progress-card .lgs-progress-posts p {
+    margin: 2px 0 0;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--bs-gray-300);
+}
+
+.lgs-progress-more {
+    font-family: Alatsi, sans-serif;
+    color: var(--bs-cyan);
+    text-decoration: none;
+}
+
+.lgs-progress-more:hover {
+    text-decoration: underline;
+}
