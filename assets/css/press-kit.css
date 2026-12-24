@@ -1,0 +1,644 @@
+/* ==========================================================================
+   Long Gil Studio — Official Press Kit & Brand Book Styles
+   Color C1 (Bio-Teal Dark-First) + Light Preview + @media print PDF
+   ========================================================================== */
+
+.pk-main {
+    padding-top: calc(var(--lgs-header-offset, 118px) + 28px);
+    padding-bottom: 64px;
+    max-width: 1080px;
+}
+
+.pk-hero {
+    background:
+        radial-gradient(ellipse 75% 60% at 50% 0%, rgba(28, 167, 171, 0.22) 0%, transparent 70%),
+        linear-gradient(180deg, #131f22 0%, #0b1214 100%);
+    border: 1px solid var(--border-subtle);
+    border-radius: 18px;
+    padding: 40px 28px;
+    margin-bottom: 32px;
+    box-shadow: var(--shadow-elevated);
+}
+
+[data-theme="light"] .pk-hero {
+    background:
+        radial-gradient(ellipse 75% 60% at 50% 0%, rgba(17, 110, 113, 0.1) 0%, transparent 70%),
+        #ffffff;
+    border-color: var(--border-subtle);
+    box-shadow: 0 6px 24px rgba(11, 18, 20, 0.08);
+}
+
+.pk-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--badge-warm);
+    background: rgba(217, 155, 56, 0.14);
+    border: 1px solid rgba(230, 180, 90, 0.45);
+    border-radius: 999px;
+    padding: 4px 12px;
+    margin-bottom: 14px;
+}
+
+[data-theme="light"] .pk-eyebrow {
+    background: rgba(124, 77, 0, 0.08);
+    border-color: rgba(124, 77, 0, 0.35);
+    color: #7c4d00;
+}
+
+.pk-hero h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+}
+
+.pk-hero h1 span {
+    color: var(--text-accent);
+}
+
+.pk-hero-sub {
+    font-size: 1.08rem;
+    line-height: 1.65;
+    color: var(--text-secondary);
+    max-width: 760px;
+    margin-bottom: 22px;
+}
+
+.pk-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.pk-section {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.25);
+}
+
+[data-theme="light"] .pk-section {
+    box-shadow: 0 4px 18px rgba(11, 18, 20, 0.06);
+}
+
+.pk-section-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 16px;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.pk-section-header h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.65rem;
+    line-height: 1.3;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.pk-section-kicker {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--text-accent);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.pk-facts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+}
+
+.pk-fact-card {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+.pk-fact-label {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-accent);
+    margin-bottom: 4px;
+}
+
+.pk-fact-value {
+    font-size: 0.96rem;
+    color: var(--text-primary);
+    line-height: 1.45;
+    word-break: break-word;
+}
+
+.pk-bio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.pk-bio-card {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pk-bio-card h3 {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.pk-bio-card p {
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: var(--text-secondary);
+    margin: 0;
+    flex: 1 1 auto;
+}
+
+.pk-copy-btn {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--action-bg);
+    color: var(--action-ink);
+    border: 1px solid var(--lgs-teal-300);
+    border-radius: 999px;
+    padding: 5px 13px;
+    font-family: var(--font-body);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.pk-copy-btn:hover,
+.pk-copy-btn:focus-visible {
+    background: var(--action-bg-hover);
+    color: var(--action-ink);
+    transform: translateY(-1px);
+    outline: none;
+}
+
+.pk-copy-btn--sm {
+    padding: 3px 10px;
+    font-size: 11.5px;
+}
+
+/* 3-Tier Endorsed Brand */
+.pk-brand-tiers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+}
+
+.pk-tier-card {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-top: 3px solid var(--lgs-teal-500);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.pk-tier-card--founder {
+    border-top-color: var(--lgs-botanical);
+}
+
+.pk-tier-card--game {
+    border-top-color: var(--lgs-amber-spore);
+}
+
+.pk-tier-badge {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-accent);
+    margin-bottom: 6px;
+}
+
+.pk-tier-card h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.35rem;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.pk-tier-card p {
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.pk-tier-card a {
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pk-tier-card a:hover {
+    text-decoration: underline;
+}
+
+/* Swatches */
+.pk-swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.pk-swatch-card {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.pk-swatch-color {
+    height: 82px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--border-subtle);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+.pk-wcag-pill {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(11, 18, 20, 0.78);
+    color: #e9f2f2;
+    letter-spacing: 0.04em;
+}
+
+.pk-swatch-body {
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pk-swatch-name {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.pk-swatch-meta {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+}
+
+/* Typography Specimen */
+.pk-type-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 16px;
+}
+
+.pk-type-card {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.pk-type-role {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-accent);
+    margin-bottom: 6px;
+}
+
+.pk-type-sample-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.65rem;
+    line-height: 1.3;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.pk-type-sample-body {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.pk-type-note {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Logo Clearspace & Dos/Donts */
+.pk-clearspace-demo {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 36px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.pk-clearspace-box {
+    position: relative;
+    padding: 28px 34px;
+    border: 2px dashed rgba(79, 209, 213, 0.65);
+    background: rgba(28, 167, 171, 0.07);
+    border-radius: 10px;
+}
+
+[data-theme="light"] .pk-clearspace-box {
+    border-color: rgba(17, 110, 113, 0.6);
+    background: #0b1214;
+}
+
+.pk-clearspace-tag {
+    position: absolute;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-accent);
+    top: 4px;
+    left: 10px;
+}
+
+[data-theme="light"] .pk-clearspace-tag {
+    color: #4fd1d5;
+}
+
+.pk-dos-donts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.pk-rule-card {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 16px 18px;
+}
+
+.pk-rule-card--do {
+    border-left: 4px solid #2e6f56;
+}
+
+.pk-rule-card--dont {
+    border-left: 4px solid #dc3545;
+}
+
+.pk-rule-card h3 {
+    font-size: 0.98rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.pk-rule-card ul {
+    margin: 0;
+    padding-left: 18px;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    line-height: 1.65;
+}
+
+/* Assets */
+.pk-asset-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 14px;
+}
+
+.pk-asset-card {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.pk-asset-preview {
+    height: 126px;
+    background: #0b1214;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.pk-asset-preview img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.pk-asset-body {
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1 1 auto;
+}
+
+.pk-asset-title {
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.pk-asset-meta {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.pk-slot-note {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px dashed var(--border-strong);
+    background: rgba(28, 167, 171, 0.08);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Cross-link Game Press Kit */
+.pk-game-callout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background:
+        linear-gradient(135deg, rgba(217, 155, 56, 0.14) 0%, rgba(19, 31, 34, 0.96) 100%);
+    border: 1px solid rgba(230, 180, 90, 0.45);
+    border-radius: 16px;
+    padding: 24px 26px;
+    margin-bottom: 24px;
+}
+
+[data-theme="light"] .pk-game-callout {
+    background: linear-gradient(135deg, rgba(217, 155, 56, 0.12) 0%, #ffffff 100%);
+    border-color: rgba(124, 77, 0, 0.35);
+}
+
+.pk-game-callout h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin: 0 0 6px 0;
+}
+
+.pk-game-callout p {
+    color: var(--text-secondary);
+    margin: 0;
+    max-width: 620px;
+}
+
+.pk-toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #1ca7ab;
+    color: #0b1214;
+    border: 1px solid #4fd1d5;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    z-index: 2000;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.pk-toast.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media print {
+    @page {
+        margin: 14mm;
+    }
+
+    :root,
+    [data-theme="dark"],
+    [data-theme="light"] {
+        --bg-canvas: #ffffff !important;
+        --bg-surface: #ffffff !important;
+        --text-primary: #0f1c1e !important;
+        --text-secondary: #455a5e !important;
+        --text-accent: #0c5254 !important;
+        --border-subtle: #c8d8d6 !important;
+    }
+
+    body,
+    .lgs-body {
+        background: #ffffff !important;
+        color: #0f1c1e !important;
+    }
+
+    .lgs-fixed-header,
+    .pk-toolbar,
+    .pk-copy-btn,
+    .pk-toast,
+    .page-footer {
+        display: none !important;
+    }
+
+    .pk-main {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+        max-width: 100% !important;
+    }
+
+    .pk-hero,
+    .pk-section,
+    .pk-swatch-card,
+    .pk-type-card,
+    .pk-tier-card,
+    .pk-bio-card,
+    .pk-asset-card,
+    .pk-rule-card,
+    .pk-game-callout {
+        background: #ffffff !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .pk-swatch-color,
+    .pk-asset-preview,
+    .pk-clearspace-box {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    a {
+        color: #0c5254 !important;
+    }
+}

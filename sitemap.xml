@@ -26,6 +26,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://longgilstudio.com/press-kit/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://longgilstudio.com/design-tokens.json</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://longgilstudio.com/links.html</loc>
     <lastmod>2026-08-09</lastmod>
     <priority>0.7</priority>

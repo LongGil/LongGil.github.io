@@ -14,8 +14,10 @@
     "headquarters": "Ca Mau, Vietnam",
     "email": "info@longgilstudio.com",
     "url": "https://longgilstudio.com/",
+    "steam_developer_url": "https://store.steampowered.com/developer/longgilstudio",
     "founder": {
-      "name": "Huynh Long Gil",
+      "name": "Huỳnh Long Gil",
+      "ascii_name": "Huynh Long Gil",
       "alternate_name": "Gil Huynh Long",
       "role": "Founder & Lead Game Developer",
       "education": "Can Tho University — B.S. in Computer Science (2021–2025)",
@@ -25,6 +27,8 @@
   "endpoints": {
     "self": "https://longgilstudio.com/v1/studio.json",
     "projects": "https://longgilstudio.com/v1/projects.json",
+    "press_kit": "https://longgilstudio.com/press-kit/",
+    "design_tokens": "https://longgilstudio.com/design-tokens.json",
     "openapi_json": "https://longgilstudio.com/openapi.json",
     "openapi_yaml": "https://longgilstudio.com/api/openapi.yaml",
     "llms_txt": "https://longgilstudio.com/llms.txt",

@@ -1,0 +1,236 @@
+{
+  "$schema": "https://design-tokens.org/2025.10/schema.json",
+  "name": "Long Gil Studio Design Tokens",
+  "version": "1.0.0",
+  "description": "Official 3-tier W3C DTCG 2025.10 design tokens for Long Gil Studio (longgilstudio.com), Devlog (devlog.longgilstudio.com), and GilongWorld (gilongworld.com). Locked preset: Color C1 (Bio-Teal Dark-First) + Typography T0.",
+  "primitive": {
+    "color": {
+      "teal-500": {
+        "$type": "color",
+        "$value": "#1ca7ab",
+        "$description": "Signature Bio-Teal brand accent. Use #0b1214 dark ink on top (6.45:1 AA). Never pair with #ffffff (2.93:1 FAIL).",
+        "$extensions": {
+          "oklch": "oklch(66.33% 0.1080 198.02)",
+          "rgb": "28, 167, 171",
+          "cmyk": "84, 2, 0, 33",
+          "pantone": "320 C / 7467 C (approx)"
+        }
+      },
+      "teal-300": {
+        "$type": "color",
+        "$value": "#4fd1d5",
+        "$description": "Bio-Glow highlight for links, icons, and hover fills on dark surfaces (10.27:1 AAA on #0b1214).",
+        "$extensions": {
+          "oklch": "oklch(79.88% 0.0955 196.46)",
+          "rgb": "79, 209, 213",
+          "cmyk": "63, 2, 0, 16",
+          "pantone": "319 C (approx)"
+        }
+      },
+      "teal-200": {
+        "$type": "color",
+        "$value": "#8be5e8",
+        "$description": "Soft bioluminescent tint for subtle borders and secondary highlights on dark surfaces.",
+        "$extensions": {
+          "oklch": "oklch(88.24% 0.0680 195.80)",
+          "rgb": "139, 229, 232",
+          "cmyk": "40, 1, 0, 9",
+          "pantone": "317 C (approx)"
+        }
+      },
+      "teal-700": {
+        "$type": "color",
+        "$value": "#116e71",
+        "$description": "Deep Bio-Teal action fill for light surfaces with #ffffff ink (6.01:1 AA).",
+        "$extensions": {
+          "oklch": "oklch(48.95% 0.0750 198.80)",
+          "rgb": "17, 110, 113",
+          "cmyk": "85, 3, 0, 56",
+          "pantone": "322 C (approx)"
+        }
+      },
+      "teal-800": {
+        "$type": "color",
+        "$value": "#0c5254",
+        "$description": "Abyssal Teal for high-contrast links and hover fills on light/print surfaces (8.93:1 AAA on #ffffff).",
+        "$extensions": {
+          "oklch": "oklch(39.40% 0.0595 199.10)",
+          "rgb": "12, 82, 84",
+          "cmyk": "86, 2, 0, 67",
+          "pantone": "323 C (approx)"
+        }
+      },
+      "obsidian": {
+        "$type": "color",
+        "$value": "#0b1214",
+        "$description": "Primary dark canvas and dark ink color on #1ca7ab / #4fd1d5 actions.",
+        "$extensions": {
+          "oklch": "oklch(17.50% 0.0150 205.00)",
+          "rgb": "11, 18, 20",
+          "cmyk": "45, 10, 0, 92",
+          "pantone": "Black 6 C (approx)"
+        }
+      },
+      "moss-slate": {
+        "$type": "color",
+        "$value": "#131f22",
+        "$description": "Primary elevated card and navigation surface in dark mode.",
+        "$extensions": {
+          "oklch": "oklch(22.80% 0.0190 205.00)",
+          "rgb": "19, 31, 34",
+          "cmyk": "44, 9, 0, 87",
+          "pantone": "5463 C (approx)"
+        }
+      },
+      "deep-slate": {
+        "$type": "color",
+        "$value": "#1a2a2e",
+        "$description": "Secondary elevated surface and hover state in dark mode.",
+        "$extensions": {
+          "oklch": "oklch(27.20% 0.0220 205.00)",
+          "rgb": "26, 42, 46",
+          "cmyk": "43, 9, 0, 82",
+          "pantone": "5467 C (approx)"
+        }
+      },
+      "botanical": {
+        "$type": "color",
+        "$value": "#2e6f56",
+        "$description": "Secondary botanical accent for education/alchemy tags (#ffffff ink = 5.77:1 AA).",
+        "$extensions": {
+          "oklch": "oklch(49.50% 0.0780 162.00)",
+          "rgb": "46, 111, 86",
+          "cmyk": "59, 0, 23, 56",
+          "pantone": "7726 C (approx)"
+        }
+      },
+      "amber-spore": {
+        "$type": "color",
+        "$value": "#d99b38",
+        "$description": "Warm accent for badges, highlights, and key callouts (7.58:1 AAA on #0b1214).",
+        "$extensions": {
+          "oklch": "oklch(72.50% 0.1400 72.00)",
+          "rgb": "217, 155, 56",
+          "cmyk": "0, 29, 74, 15",
+          "pantone": "1375 C (approx)"
+        }
+      },
+      "mineral-paper": {
+        "$type": "color",
+        "$value": "#f4f8f7",
+        "$description": "Primary light/print canvas for Devlog light mode and Brand Book PDF.",
+        "$extensions": {
+          "oklch": "oklch(97.50% 0.0060 190.00)",
+          "rgb": "244, 248, 247",
+          "cmyk": "2, 0, 0, 3",
+          "pantone": "7541 C (approx)"
+        }
+      },
+      "ink-light-primary": {
+        "$type": "color",
+        "$value": "#0f1c1e",
+        "$description": "Primary text on light surfaces (16.28:1 AAA on #f4f8f7).",
+        "$extensions": { "rgb": "15, 28, 30" }
+      },
+      "ink-light-secondary": {
+        "$type": "color",
+        "$value": "#455a5e",
+        "$description": "Secondary muted text on light surfaces (6.82:1 AA on #f4f8f7).",
+        "$extensions": { "rgb": "69, 90, 94" }
+      },
+      "ink-dark-primary": {
+        "$type": "color",
+        "$value": "#e9f2f2",
+        "$description": "Primary text on dark surfaces (16.61:1 AAA on #0b1214).",
+        "$extensions": { "rgb": "233, 242, 242" }
+      },
+      "ink-dark-secondary": {
+        "$type": "color",
+        "$value": "#9ab0b3",
+        "$description": "Secondary muted text on dark surfaces (8.31:1 AAA on #0b1214).",
+        "$extensions": { "rgb": "154, 176, 179" }
+      }
+    },
+    "typography": {
+      "studio-display": {
+        "$type": "fontFamily",
+        "$value": ["Alatsi", "Exo 2", "Segoe UI", "sans-serif"],
+        "$description": "Display font for longgilstudio.com. Strictly font-weight: 400 to prevent faux-bold muddying Vietnamese diacritics."
+      },
+      "studio-body": {
+        "$type": "fontFamily",
+        "$value": ["Exo 2", "Segoe UI", "Open Sans", "Roboto", "sans-serif"],
+        "$description": "Primary body and UI font for longgilstudio.com (weights 300, 400, 500, 600, 700)."
+      },
+      "devlog-heading": {
+        "$type": "fontFamily",
+        "$value": ["Exo 2", "Source Sans Pro", "Microsoft Yahei", "sans-serif"],
+        "$description": "Replaces broken Lato (no Vietnamese subset) and unloaded Oswald on devlog.longgilstudio.com."
+      },
+      "devlog-body": {
+        "$type": "fontFamily",
+        "$value": ["Source Sans Pro", "Microsoft Yahei", "sans-serif"],
+        "$description": "Reading font for long-form technical articles on devlog.longgilstudio.com."
+      },
+      "game-display": {
+        "$type": "fontFamily",
+        "$value": ["Cormorant SC", "serif"],
+        "$description": "Flagship IP display font for gilongworld.com (weights 400, 600, 700)."
+      },
+      "game-body": {
+        "$type": "fontFamily",
+        "$value": ["Inter", "sans-serif"],
+        "$description": "Flagship IP UI/body font for gilongworld.com (weights 300, 400, 500, 600, 700 bundled via @fontsource/inter)."
+      }
+    }
+  },
+  "semantic": {
+    "dark": {
+      "bg-canvas": { "$type": "color", "$value": "{primitive.color.obsidian}" },
+      "bg-surface": { "$type": "color", "$value": "{primitive.color.moss-slate}" },
+      "bg-surface-elevated": { "$type": "color", "$value": "{primitive.color.deep-slate}" },
+      "text-primary": { "$type": "color", "$value": "{primitive.color.ink-dark-primary}" },
+      "text-secondary": { "$type": "color", "$value": "{primitive.color.ink-dark-secondary}" },
+      "text-accent": { "$type": "color", "$value": "{primitive.color.teal-300}" },
+      "action-bg": { "$type": "color", "$value": "{primitive.color.teal-500}" },
+      "action-bg-hover": { "$type": "color", "$value": "{primitive.color.teal-300}" },
+      "action-ink": { "$type": "color", "$value": "{primitive.color.obsidian}" },
+      "badge-warm": { "$type": "color", "$value": "{primitive.color.amber-spore}" },
+      "border-subtle": { "$type": "color", "$value": "rgba(139, 229, 232, 0.16)" },
+      "border-strong": { "$type": "color", "$value": "rgba(79, 209, 213, 0.42)" }
+    },
+    "light": {
+      "bg-canvas": { "$type": "color", "$value": "{primitive.color.mineral-paper}" },
+      "bg-surface": { "$type": "color", "$value": "#ffffff" },
+      "text-primary": { "$type": "color", "$value": "{primitive.color.ink-light-primary}" },
+      "text-secondary": { "$type": "color", "$value": "{primitive.color.ink-light-secondary}" },
+      "text-accent": { "$type": "color", "$value": "{primitive.color.teal-800}" },
+      "action-bg": { "$type": "color", "$value": "{primitive.color.teal-700}" },
+      "action-bg-hover": { "$type": "color", "$value": "{primitive.color.teal-800}" },
+      "action-ink": { "$type": "color", "$value": "#ffffff" },
+      "badge-warm": { "$type": "color", "$value": "#7c4d00" },
+      "border-subtle": { "$type": "color", "$value": "#d6e4e2" },
+      "border-strong": { "$type": "color", "$value": "rgba(17, 110, 113, 0.45)" }
+    }
+  },
+  "wcag": {
+    "standard": "WCAG 2.2 AA/AAA",
+    "forbiddenPairs": [
+      { "fg": "#ffffff", "bg": "#1ca7ab", "ratio": 2.93, "reason": "Fails AA normal & large text" },
+      { "fg": "#ffffff", "bg": "#23c4c9", "ratio": 2.14, "reason": "Fails AA normal & large text" }
+    ],
+    "verifiedPairs": [
+      { "pair": "#e9f2f2 on #0b1214", "fg": "#e9f2f2", "bg": "#0b1214", "ratio": 16.61, "level": "AAA" },
+      { "pair": "#9ab0b3 on #0b1214", "fg": "#9ab0b3", "bg": "#0b1214", "ratio": 8.31, "level": "AAA" },
+      { "pair": "#4fd1d5 on #0b1214", "fg": "#4fd1d5", "bg": "#0b1214", "ratio": 10.27, "level": "AAA" },
+      { "pair": "#0b1214 on #1ca7ab", "fg": "#0b1214", "bg": "#1ca7ab", "ratio": 6.45, "level": "AA" },
+      { "pair": "#0b1214 on #4fd1d5", "fg": "#0b1214", "bg": "#4fd1d5", "ratio": 10.27, "level": "AAA" },
+      { "pair": "#d99b38 on #0b1214", "fg": "#d99b38", "bg": "#0b1214", "ratio": 7.58, "level": "AAA" },
+      { "pair": "#ffffff on #2e6f56", "fg": "#ffffff", "bg": "#2e6f56", "ratio": 5.77, "level": "AA" },
+      { "pair": "#0f1c1e on #f4f8f7", "fg": "#0f1c1e", "bg": "#f4f8f7", "ratio": 16.28, "level": "AAA" },
+      { "pair": "#455a5e on #f4f8f7", "fg": "#455a5e", "bg": "#f4f8f7", "ratio": 6.82, "level": "AA" },
+      { "pair": "#0c5254 on #ffffff", "fg": "#0c5254", "bg": "#ffffff", "ratio": 8.93, "level": "AAA" },
+      { "pair": "#ffffff on #116e71", "fg": "#ffffff", "bg": "#116e71", "ratio": 6.01, "level": "AA" }
+    ]
+  }
+}

@@ -10,6 +10,17 @@
     <meta name="author" content="Huynh Long Gil">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://longgilstudio.com/developers">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://longgilstudio.com/developers">
+    <meta property="og:title" content="Developer Portal &amp; API Documentation | Long Gil Studio">
+    <meta property="og:description" content="Long Gil Studio Developer Portal &amp; Agent Hub. Access REST API v1 documentation, quickstart guides, API keys, interactive sandbox environment, and the official CLI tool.">
+    <meta property="og:image" content="https://longgilstudio.com/assets/img/nature/logo_GL_nb2.png">
+    <meta property="og:site_name" content="Long Gil Studio">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@LongGilStudio">
+    <meta name="twitter:title" content="Developer Portal &amp; API Documentation | Long Gil Studio">
+    <meta name="twitter:description" content="Long Gil Studio Developer Portal &amp; Agent Hub — REST API v1, OpenAPI 3.1, sandbox &amp; CLI.">
+    <meta name="twitter:image" content="https://longgilstudio.com/assets/img/nature/logo_GL_nb2.png">
     <link rel="alternate" type="text/markdown" href="https://longgilstudio.com/developers/index.md" title="Developer Portal Markdown">
     <link rel="alternate" type="text/markdown" href="https://longgilstudio.com/llms.txt" title="LLMs.txt">
     <link rel="service-desc" type="application/openapi+json" href="https://longgilstudio.com/openapi.json">
@@ -28,7 +39,7 @@
         <div class="lgs-promo-banner" id="lgsPromoBanner" role="region" aria-label="GilongWorld Steam Announcement">
             <div class="lgs-promo-inner">
                 <span class="lgs-promo-badge">★ STEAM</span>
-                <span class="lgs-promo-text" data-i18n="banner.dev">GilongWorld (Steam App ID: 4615990) — Our homegrown Sci-Fi Action RPG is officially on Steam!</span>
+                <span class="lgs-promo-text" data-i18n="banner.dev">GilongWorld (Steam App ID: 4615990) — Our homegrown Sci-Fi Action RPG is coming to Steam. Wishlist it now!</span>
                 <a class="lgs-banner-cta"
                     href="https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&amp;utm_medium=developers_banner&amp;utm_campaign=steam_wishlist"
                     target="_blank" rel="noopener noreferrer">
@@ -192,6 +203,7 @@ node lgs.mjs projects --format json</code></pre>
                 <li><code>GET <a href="/v1/studio.json" style="color: var(--bs-cyan);">/v1/studio.json</a></code> — Studio profile, founder details, versioning &amp; deprecation metadata.</li>
                 <li><code>GET <a href="/v1/projects.json" style="color: var(--bs-cyan);">/v1/projects.json</a></code> — Complete game &amp; application catalog with Steam, Google Play, and App Store links.</li>
                 <li><code>GET <a href="/v1/sandbox.json" style="color: var(--bs-cyan);">/v1/sandbox.json</a></code> — Sandbox environment status and test credentials.</li>
+                <li><code>GET <a href="/design-tokens.json" style="color: var(--bs-cyan);">/design-tokens.json</a></code> — W3C DTCG 2025.10 brand color &amp; typography tokens.</li>
                 <li><code>GET <a href="/openapi.json" style="color: var(--bs-cyan);">/openapi.json</a></code> &amp; <code><a href="/api/openapi.yaml" style="color: var(--bs-cyan);">/api/openapi.yaml</a></code> — OpenAPI 3.1.0 specifications.</li>
                 <li><code>GET <a href="/llms.txt" style="color: var(--bs-cyan);">/llms.txt</a></code> &amp; <code><a href="/AGENTS.md" style="color: var(--bs-cyan);">/AGENTS.md</a></code> — Agent instructions and when-to-use guidance.</li>
             </ul>
@@ -210,6 +222,22 @@ node lgs.mjs projects --format json</code></pre>
             </p>
         </section>
     </main>
+    <footer class="page-footer">
+        <div class="container">
+            <div class="links"><a href="/hire-me.html"
+                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
+                    data-i18n="nav.contact">Contact</a><a href="/cv.html"
+                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;">Huỳnh Long Gil</a><a href="/cv.html"
+                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
+                    data-i18n="nav.about">Founder</a><a href="/press-kit/"
+                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
+                    data-i18n="nav.press_kit">Press Kit</a><a href="/developers"
+                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
+                    data-i18n="nav.developers">Developers</a><a href="/docs"
+                    style="--bs-body-color: #097df2;font-family: Alatsi, sans-serif;font-weight: bold;color: rgb(255,255,255);text-shadow: 0px 0px 10px var(--bs-primary);text-decoration: none;"
+                    data-i18n="nav.api_docs">API Docs</a></div>
+        </div>
+    </footer>
 
     <script>
         async function runSandboxRequest() {

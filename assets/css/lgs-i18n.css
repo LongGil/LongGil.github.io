@@ -233,3 +233,32 @@
         transition: none;
     }
 }
+
+/* Compact desktop navbar so long labels (RU, ES, JA...) and the language switcher stay on screen */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .portfolio-navbar .brand-logo {
+        height: 25px;
+    }
+
+    .portfolio-navbar .navbar-nav .nav-link {
+        font-size: 14px !important;
+        padding: 0.5rem 0.45rem !important;
+        margin: 0 0.05rem !important;
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    .portfolio-navbar .navbar-nav .nav-link {
+        font-size: 16px !important;
+        padding: 0.6rem 0.55rem !important;
+        margin: 0 0.1rem !important;
+    }
+}
+
+@media (min-width: 1400px) and (max-width: 1919.98px) {
+    .portfolio-navbar .navbar-nav .nav-link {
+        font-size: 16px !important;
+        padding: 0.6rem 0.6rem !important;
+        margin: 0 0.1rem !important;
+    }
+}

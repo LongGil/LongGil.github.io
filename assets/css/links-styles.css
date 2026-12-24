@@ -326,6 +326,7 @@ body.links-page {
 .link-icon--indiedb { background: rgba(237, 28, 36, 0.12); color: #ed1c24; }
 .link-icon--website { background: rgba(0, 188, 212, 0.1); color: #00bcd4; }
 .link-icon--blog { background: rgba(255, 193, 7, 0.1); color: #ffc107; }
+.link-icon--press { background: rgba(0, 188, 212, 0.12); color: #00bcd4; }
 
 .link-text {
     position: relative;

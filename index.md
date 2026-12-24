@@ -23,12 +23,12 @@ GilongWorld is an upcoming homegrown Sci-Fi Action RPG. Players master the art o
 ### Fruit Dodgeball
 An arcade game where players control a flying ball, collide, and avoid obstacles to score points.
 - [Google Play](https://play.google.com/store/apps/details?id=com.tenHoGil.FruitDodgeball)
-- [App Store](https://apps.apple.com/do/app/fruit-dodgeball/id6748839575)
+- [App Store](https://apps.apple.com/app/fruit-dodgeball/id6748839575)
 
 ### CTU — Course Registration & Scheduling (TKB - KHHT)
 A course registration, scheduling, and learning helper application for students of Can Tho University.
 - [Google Play](https://play.google.com/store/apps/details?id=com.Gilong.KHHT)
-- [App Store](https://apps.apple.com/do/app/ctu-%C4%91%C4%83ng-k%C3%BD-hp-khht/id6748887877)
+- [App Store](https://apps.apple.com/app/ctu-%C4%91%C4%83ng-k%C3%BD-hp-khht/id6748887877)
 
 ### Cute Hide: Query-chan
 A cute hide-and-seek mobile game featuring the anime character Query-chan.
@@ -51,15 +51,17 @@ In a humorous way, AAA stands for: **A**lone (Solo developer), **A** Lot of bugs
 
 ## About the Founder
 
-- **Name**: Huynh Long Gil (also known as Gil Huynh Long)
+- **Name**: Huỳnh Long Gil (Huynh Long Gil / Gil Huynh Long)
 - **Background**: Computer Science graduate from Can Tho University (Class of 2021–2025). Unity Developer since May 2022.
 - **Skills**: C#, Unity Engine, Software Architecture, Design Patterns, Game Design.
-- **Profile**: [About Me](https://longgilstudio.com/cv.html)
+- **Profile**: [Founder Profile](https://longgilstudio.com/cv.html)
 
 ## Developer Portal, CLI Tool & REST API (v1)
 
 - **Developer Portal & Sandbox**: [https://longgilstudio.com/developers](https://longgilstudio.com/developers)
 - **API Documentation**: [https://longgilstudio.com/docs](https://longgilstudio.com/docs)
+- **Studio Press Kit & Brand Book**: [https://longgilstudio.com/press-kit/](https://longgilstudio.com/press-kit/)
+- **W3C Design Tokens (JSON 2025.10)**: [https://longgilstudio.com/design-tokens.json](https://longgilstudio.com/design-tokens.json)
 - **Agent Instructions**: [https://longgilstudio.com/AGENTS.md](https://longgilstudio.com/AGENTS.md)
 - **Studio Metadata (JSON v1)**: [https://longgilstudio.com/v1/studio.json](https://longgilstudio.com/v1/studio.json)
 - **Projects Catalog (JSON v1)**: [https://longgilstudio.com/v1/projects.json](https://longgilstudio.com/v1/projects.json)
@@ -77,6 +79,7 @@ In a humorous way, AAA stands for: **A**lone (Solo developer), **A** Lot of bugs
 
 ## Links
 
+- [Steam Developer Page](https://store.steampowered.com/developer/longgilstudio)
 - [Devlog & Blog](https://devlog.longgilstudio.com/)
 - [Discord](https://discord.gg/DbzpYe5T2P)
 - [YouTube](https://www.youtube.com/@LongGilStudio)
