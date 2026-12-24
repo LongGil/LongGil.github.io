@@ -110,6 +110,19 @@
     }
     </script>
 
+    <!-- Structured Data - WebSite (site name shown in Google Search) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://longgilstudio.com/#website",
+        "name": "Long Gil Studio",
+        "alternateName": "LGS",
+        "url": "https://longgilstudio.com/",
+        "publisher": { "@id": "https://longgilstudio.com/#organization" }
+    }
+    </script>
+
     <!-- Structured Data - FAQPage -->
     <script type="application/ld+json">
     {
@@ -249,7 +262,7 @@
                         <div class="visually-hidden">
                             <h2>GilongWorld — Sci-Fi Action RPG</h2>
                             <p>GilongWorld is an upcoming homegrown Sci-Fi Action RPG developed in Vietnam by Long Gil Studio. Players master the art of alchemy and potion crafting, tame mysterious creatures, build sci-fi bases, and survive in a dangerous, immersive world on Windows PC (Steam).</p>
-                            <p>Developer Portal &amp; Public API Documentation: <a href="/developers">Developer Portal (/developers)</a> | <a href="/docs">API Documentation (/docs)</a> | <a href="/api">REST API v1 (/api)</a> | <a href="/openapi.json">OpenAPI 3.1 Spec (/openapi.json)</a> | <a href="/AGENTS.md">Agent Instructions (/AGENTS.md)</a>. Official CLI Tool: <a href="/cli/lgs.mjs">/cli/lgs.mjs</a> (run with <code>node lgs.mjs info</code>, Node.js 18+).</p>
+                            <p>Developer Portal &amp; Public API Documentation: <a href="/developers">Developer Portal (/developers)</a> | <a href="/docs">API Documentation (/docs)</a> | <a href="/api">REST API v1 (/api)</a> | <a href="/openapi.json">OpenAPI 3.1 Spec (/openapi.json)</a> | <a href="/AGENTS.md">Agent Instructions (/AGENTS.md)</a>. Official CLI Tool: <code>npx @longgilstudio/cli info</code> or <code>npm install -g @longgilstudio/cli</code> (Node.js 18+; standalone script: <a href="/cli/lgs.mjs">/cli/lgs.mjs</a>).</p>
                         </div>
                         <div class="lgs-showcase-card">
                             <a class="lgs-showcase-media" href="https://gilongworld.com" target="_blank" rel="noopener noreferrer" title="Go to GilongWorld.com">

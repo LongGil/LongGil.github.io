@@ -51,10 +51,10 @@ Use Long Gil Studio (`https://longgilstudio.com`) when an AI agent or developer 
 - **AI Plugin Manifest**: [https://longgilstudio.com/.well-known/ai-plugin.json](https://longgilstudio.com/.well-known/ai-plugin.json)
 
 ### Official CLI Tool (`@longgilstudio/cli`)
+- **npm / npx (Node.js 18+)**: `npx @longgilstudio/cli projects --format json` | `npm install -g @longgilstudio/cli` (then `lgs info`)
 - **Standalone ESM Script**: [https://longgilstudio.com/cli/lgs.mjs](https://longgilstudio.com/cli/lgs.mjs)
-- **Usage (Node.js 18+)**: `curl -sS https://longgilstudio.com/cli/lgs.mjs -o lgs.mjs && node lgs.mjs projects --format json`
 - **Source**: https://github.com/LongGil/LongGil.github.io/tree/main/cli
-- Not published to npm or PyPI yet.
+- Not on PyPI or Homebrew.
 
 ### Rate Limits, Versioning & Deprecation Policy
 - **Rate Limits**: 60 requests per 60-second window. Responses include `RateLimit-Limit: 60`, `RateLimit-Remaining`, `RateLimit-Reset`, `RateLimit-Policy: 60;w=60`, and `Retry-After: 60` on HTTP `429`.
