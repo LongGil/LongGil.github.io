@@ -35,7 +35,6 @@
             'nav.developers': 'Developers',
             'nav.api_docs': 'API Docs',
             'nav.toggle_aria': 'Toggle navigation',
-            'footer.cv': 'CV',
 
             'home.meta.title': 'Long Gil Studio | AAA Indie Game Developer - GilongWorld',
             'home.meta.desc': "Long Gil Studio is an independent game development studio from Vietnam founded with the ambition to blend AAA quality with indie creativity \u2014 pioneering the 'AAA Indie Game' (Triple-I) movement. Currently developing GilongWorld, a homegrown AAA title.",
@@ -178,7 +177,6 @@
             'nav.developers': 'Developers',
             'nav.api_docs': 'T\u00E0i li\u1EC7u API',
             'nav.toggle_aria': 'B\u1EADt/t\u1EAFt menu \u0111i\u1EC1u h\u01B0\u1EDBng',
-            'footer.cv': 'CV',
 
             'home.meta.title': 'Long Gil Studio | Nh\u00E0 ph\u00E1t tri\u1EC3n Game AAA Indie - GilongWorld',
             'home.meta.desc': "Long Gil Studio l\u00E0 studio ph\u00E1t tri\u1EC3n game \u0111\u1ED9c l\u1EADp t\u1EA1i Vi\u1EC7t Nam, k\u1EBFt h\u1EE3p ch\u1EA5t l\u01B0\u1EE3ng AAA v\u1EDBi s\u1EF1 s\u00E1ng t\u1EA1o indie \u2014 ti\u00EAn phong tr\u00E0o l\u01B0u 'Game AAA Indie'. Hi\u1EC7n \u0111ang ph\u00E1t tri\u1EC3n GilongWorld.",
@@ -321,7 +319,6 @@
             'nav.developers': 'D\u00E9veloppeurs',
             'nav.api_docs': 'Docs API',
             'nav.toggle_aria': 'Ouvrir le menu',
-            'footer.cv': 'CV',
 
             'home.meta.title': 'Long Gil Studio | D\u00E9veloppeur de jeux AAA Indie - GilongWorld',
             'home.meta.desc': "Long Gil Studio est un studio ind\u00E9pendant vietnamien qui allie qualit\u00E9 AAA et cr\u00E9ativit\u00E9 indie, pionnier du mouvement 'AAA Indie Game'. D\u00E9veloppeur de GilongWorld.",
@@ -464,7 +461,6 @@
             'nav.developers': 'Sviluppatori',
             'nav.api_docs': 'Documentazione API',
             'nav.toggle_aria': 'Apri/chiudi menu',
-            'footer.cv': 'CV',
 
             'home.meta.title': 'Long Gil Studio | Sviluppatore di giochi AAA Indie - GilongWorld',
             'home.meta.desc': "Long Gil Studio \u00E8 uno studio di sviluppo indipendente in Vietnam nato per unire qualit\u00E0 AAA e creativit\u00E0 indie con GilongWorld.",
@@ -607,7 +603,6 @@
             'nav.developers': 'Entwickler',
             'nav.api_docs': 'API-Doku',
             'nav.toggle_aria': 'Men\u00FC umschalten',
-            'footer.cv': 'Lebenslauf',
 
             'home.meta.title': 'Long Gil Studio | AAA Indie-Spieleentwickler - GilongWorld',
             'home.meta.desc': "Long Gil Studio ist ein unabh\u00E4ngiges Spielestudio aus Vietnam, das AAA-Qualit\u00E4t mit Indie-Kreativit\u00E4t verbindet \u2014 aktuell in Entwicklung: GilongWorld.",
@@ -750,7 +745,6 @@
             'nav.developers': 'Desarrolladores',
             'nav.api_docs': 'Docs API',
             'nav.toggle_aria': 'Mostrar u ocultar men\u00FA',
-            'footer.cv': 'CV',
 
             'home.meta.title': 'Long Gil Studio | Desarrollador de juegos AAA Indie - GilongWorld',
             'home.meta.desc': 'Long Gil Studio es un estudio independiente de Vietnam que fusiona calidad AAA con creatividad indie. Desarrollando GilongWorld.',
@@ -893,7 +887,6 @@
             'nav.developers': 'Deweloperzy',
             'nav.api_docs': 'Dok. API',
             'nav.toggle_aria': 'Prze\u0142\u0105cz nawigacj\u0119',
-            'footer.cv': 'CV',
 
             'home.meta.title': 'Long Gil Studio | Tw\u00F3rca gier AAA Indie - GilongWorld',
             'home.meta.desc': "Long Gil Studio to niezale\u017Cne studio z Wietnamu \u0142\u0105cz\u0105ce jako\u015B\u0107 AAA z kreatywno\u015Bci\u0105 indie. Obecnie tworzy gr\u0119 GilongWorld.",
@@ -1036,7 +1029,6 @@
             'nav.developers': 'Desenvolvedores',
             'nav.api_docs': 'Docs da API',
             'nav.toggle_aria': 'Alternar navega\u00E7\u00E3o',
-            'footer.cv': 'Curr\u00EDculo',
 
             'home.meta.title': 'Long Gil Studio | Desenvolvedor de Jogos AAA Indie - GilongWorld',
             'home.meta.desc': "Long Gil Studio \u00E9 um est\u00FAdio independente do Vietn\u00E3 que une qualidade AAA \u00E0 criatividade indie. Em desenvolvimento: GilongWorld.",
@@ -1179,7 +1171,6 @@
             'nav.developers': 'Programadores',
             'nav.api_docs': 'Docs API',
             'nav.toggle_aria': 'Alternar navega\u00E7\u00E3o',
-            'footer.cv': 'CV',
 
             'home.meta.title': 'Long Gil Studio | Programador de Jogos AAA Indie - GilongWorld',
             'home.meta.desc': 'Long Gil Studio \u00E9 um est\u00FAdio independente do Vietname dedicado a unir qualidade AAA e criatividade indie. Em desenvolvimento: GilongWorld.',
@@ -1322,7 +1313,6 @@
             'nav.developers': '\uAC1C\uBC1C\uC790',
             'nav.api_docs': 'API \uBB38\uC11C',
             'nav.toggle_aria': '\uBA54\uB274 \uC5F4\uAE30/\uB2EB\uAE30',
-            'footer.cv': '\uC774\uB825\uC11C',
 
             'home.meta.title': 'Long Gil Studio | AAA \uC778\uB514 \uAC8C\uC784 \uAC1C\uBC1C\uC0AC - GilongWorld',
             'home.meta.desc': 'Long Gil Studio\uB294 AAA\uAE09 \uD488\uC9C8\uACFC \uC778\uB514\uC758 \uCC3D\uC758\uC131\uC744 \uACB0\uD569\uD558\uB294 \uBCA0\uD2B8\uB0A8 \uB3C5\uB9BD \uAC8C\uC784 \uC2A4\uD29C\uB514\uC624\uC785\uB2C8\uB2E4. \uD604\uC7AC GilongWorld\uB97C \uAC1C\uBC1C \uC911\uC785\uB2C8\uB2E4.',
@@ -1465,7 +1455,6 @@
             'nav.developers': '\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A\u0430\u043C',
             'nav.api_docs': 'API-\u0434\u043E\u043A\u0438',
             'nav.toggle_aria': '\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043C\u0435\u043D\u044E',
-            'footer.cv': '\u0420\u0435\u0437\u044E\u043C\u0435',
 
             'home.meta.title': 'Long Gil Studio | \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u0447\u0438\u043A AAA-\u0438\u043D\u0434\u0438-\u0438\u0433\u0440 - GilongWorld',
             'home.meta.desc': 'Long Gil Studio \u2014 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u0441\u0442\u0443\u0434\u0438\u044F \u0438\u0437 \u0412\u044C\u0435\u0442\u043D\u0430\u043C\u0430, \u043E\u0431\u044A\u0435\u0434\u0438\u043D\u044F\u044E\u0449\u0430\u044F AAA-\u043A\u0430\u0447\u0435\u0441\u0442\u0432\u043E \u0438 \u0438\u043D\u0434\u0438-\u0442\u0432\u043E\u0440\u0447\u0435\u0441\u0442\u0432\u043E. \u0421\u0435\u0439\u0447\u0430\u0441 \u0432 \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0435: GilongWorld.',
@@ -1608,7 +1597,6 @@
             'nav.developers': '\u958B\u767A\u8005\u5411\u3051',
             'nav.api_docs': 'API\u30C9\u30AD\u30E5\u30E1\u30F3\u30C8',
             'nav.toggle_aria': '\u30CA\u30D3\u30B2\u30FC\u30B7\u30E7\u30F3\u5207\u66FF',
-            'footer.cv': '\u7D4C\u6B74',
 
             'home.meta.title': 'Long Gil Studio | AAA\u30A4\u30F3\u30C7\u30A3\u30FC\u30B2\u30FC\u30E0\u958B\u767A - GilongWorld',
             'home.meta.desc': 'Long Gil Studio\u306FAAA\u54C1\u8CEA\u3068\u30A4\u30F3\u30C7\u30A3\u30FC\u306E\u5275\u9020\u6027\u3092\u878D\u5408\u3059\u308B\u30D9\u30C8\u30CA\u30E0\u306E\u72EC\u7ACB\u7CFB\u30B2\u30FC\u30E0\u30B9\u30BF\u30B8\u30AA\u3067\u3059\u3002GilongWorld\u3092\u958B\u767A\u4E2D\u3002',
@@ -1751,7 +1739,6 @@
             'nav.developers': 'Geli\u015Ftiriciler',
             'nav.api_docs': 'API Belgeleri',
             'nav.toggle_aria': 'Men\u00FCy\u00FC a\u00E7/kapat',
-            'footer.cv': '\u00D6zge\u00E7mi\u015F',
 
             'home.meta.title': 'Long Gil Studio | AAA Indie Oyun Geli\u015Ftiricisi - GilongWorld',
             'home.meta.desc': 'Long Gil Studio, AAA kaliteyi indie yarat\u0131c\u0131l\u0131kla bulu\u015Fturan Vietnaml\u0131 ba\u011F\u0131ms\u0131z oyun st\u00FCdyosudur. GilongWorld geli\u015Ftiriliyor.',
@@ -1894,7 +1881,6 @@
             'nav.developers': '\u5F00\u53D1\u8005',
             'nav.api_docs': 'API \u6587\u6863',
             'nav.toggle_aria': '\u5207\u6362\u5BFC\u822A\u83DC\u5355',
-            'footer.cv': '\u7B80\u5386',
 
             'home.meta.title': 'Long Gil Studio | AAA \u72EC\u7ACB\u6E38\u620F\u5F00\u53D1\u5DE5\u4F5C\u5BA4 - GilongWorld',
             'home.meta.desc': 'Long Gil Studio \u662F\u6765\u81EA\u8D8A\u5357\u7684\u72EC\u7ACB\u6E38\u620F\u5DE5\u4F5C\u5BA4\uFF0C\u81F4\u529B\u4E8E\u5C06 AAA \u54C1\u8D28\u4E0E\u72EC\u7ACB\u521B\u610F\u76F8\u7ED3\u5408\uFF0C\u76EE\u524D\u6B63\u5728\u5F00\u53D1 GilongWorld\u3002',
@@ -2037,7 +2023,6 @@
             'nav.developers': '\u958B\u767C\u8005',
             'nav.api_docs': 'API \u6587\u4EF6',
             'nav.toggle_aria': '\u5207\u63DB\u5C0E\u89BD\u9078\u55AE',
-            'footer.cv': '\u5C65\u6B77',
 
             'home.meta.title': 'Long Gil Studio | AAA \u7368\u7ACB\u904A\u6232\u958B\u767C\u5DE5\u4F5C\u5BA4 - GilongWorld',
             'home.meta.desc': 'Long Gil Studio \u662F\u4F86\u81EA\u8D8A\u5357\u7684\u7368\u7ACB\u904A\u6232\u5DE5\u4F5C\u5BA4\uFF0C\u81F4\u529B\u65BC\u5C07 AAA \u54C1\u8CEA\u8207\u7368\u7ACB\u5275\u610F\u76F8\u7D50\u5408\uFF0C\u76EE\u524D\u6B63\u5728\u958B\u767C GilongWorld\u3002',
