@@ -510,7 +510,7 @@
       "get": {
         "operationId": "getRobotsTxt",
         "summary": "Robots.txt",
-        "description": "Standard robots.txt with explicit allow rules for AI agent user-agents.",
+        "description": "robots.txt that allows search and AI answer crawlers and disallows AI model training crawlers.",
         "responses": {
           "200": {
             "description": "Plain text robots directives",
