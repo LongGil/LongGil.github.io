@@ -12,7 +12,7 @@ Reach for `https://longgilstudio.com` when an AI agent or developer tool needs t
 ## Featured Project: GilongWorld
 
 - **Genre**: Sci-Fi Action RPG
-- **Steam**: [GilongWorld on Steam](https://store.steampowered.com/app/4615990/GilongWorld/)
+- **Steam**: [GilongWorld on Steam](https://store.steampowered.com/app/4615990/GilongWorld/?utm_source=longgilstudio&utm_medium=homepage_md&utm_campaign=wishlist)
 - **Website**: [gilongworld.com](https://gilongworld.com)
 - **Platforms**: Windows PC
 
